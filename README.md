@@ -27,7 +27,6 @@
 | Apellidos y Nombres | Código de Alumno |
 |---|---|
 | Barrientos Quispe, Marcelo | U20221E646 |
-| Díaz Ramírez, Alejandro | U202423084 |
 | Geronimo Puma, Kevin Joel | U202423163 |
 | Lino Quispe, Leonardo Miguel | U202422298 |
 | Meza Soza, Alexandra Yamile | U20241b451 |
@@ -36,7 +35,9 @@
 
 </div>
 
----
+
+<div class="page"></div>
+
 
 ## Registro de Versiones del Informe
 
@@ -45,6 +46,7 @@
 | **v.01.Avn1** | 11/09/2026 | Marcelo Barrientos Quispe<br>Alejandro Diaz Ramirez<br>Geronimo Puma, Kevin Joel<br>Leonardo Miguel Lino Quispe<br>Alexandra Yamile Meza Soza | Se agregaron los siguientes tópicos:<br><br>**Capítulo I: Introducción 1.1.Startup Profile**<br>1.1.1. Descripción de la Startup<br>1.1.2. Perfiles de integrantes del equipo<br>1.2. Solution Profile<br>1.2.1 Antecedentes y problemática<br>1.2.2 Lean UX Process.<br>1.2.2.1. Lean UX Problem Statements.<br>1.2.2.2. Lean UX Assumptions.<br>1.2.2.3. Lean UX Hypothesis Statements.<br>1.2.2.4. Lean UX Canvas.<br>1.3. Segmentos objetivo.<br><br>**Capítulo II: Requirements Elicitation & Analysis**<br>2.1. Competidores.<br>2.1.1. Análisis competitivo.<br>2.1.2. Estrategias y tácticas frente a competidores.<br>2.2. Entrevistas.<br>2.2.1. Diseño de entrevistas.<br>2.2.2. Registro de entrevistas.<br>2.2.3. Análisis de entrevistas.<br>2.3. Needfinding.<br>2.3.1. User Personas.<br>2.3.2. User Task Matrix.<br>2.3.3. User Journey Mapping.<br>2.3.4. Empathy Mapping.<br>2.4. Big Picture Event Storming.<br>2.5. Ubiquitous Language.<br><br>**Capítulo III: Requirements Specification**<br>3.1. User Stories.<br>3.2. Impact Mapping<br>3.3. Product Backlog.<br><br>**Capítulo IV: Product Design**<br>4.1. Style Guidelines.<br>4.1.1. General Style Guidelines.<br>4.1.2. Web Style Guidelines.<br>4.2. Information Architecture.<br>4.2.1. Organization Systems.<br>4.2.2. Labeling Systems.<br>4.2.3. SEO Tags and Meta Tags<br>4.2.4. Searching Systems.<br>4.2.5. Navigation Systems.<br>4.3. Landing Page UI Design.<br>4.3.1. Landing Page Wireframe.<br>4.3.2. Landing Page Mock-up.<br>4.4. Web Applications UX/UI Design.<br>4.4.1. Web Applications Wireframes.<br>4.4.2. Web Applications Wireflow Diagrams.<br>4.4.2. Web Applications Mock-ups.<br>4.4.3. Web Applications User Flow Diagrams.<br>4.5. Web Applications Prototyping.<br>4.6. Domain-Driven Software Architecture.<br>4.6.1. Design-Level Event Storming.<br>4.6.2. Software Architecture Context Diagram.<br>4.6.3. Software Architecture Container Diagrams.<br>4.6.4. Software Architecture Components Diagrams.<br>4.7. Software Object-Oriented Design.<br>4.7.1. Class Diagrams.<br>4.8. Database Design.<br>4.8.1. Database Diagrams.<br><br>**Capítulo V: Product Implementation, Validation & Deployment**<br>5.1. Software Configuration Management.<br>5.1.1. Software Development Environment Configuration.<br>5.1.2. Source Code Management.<br>5.1.3. Source Code Style Guide & Conventions.<br>5.1.4. Software Deployment Configuration.<br>5.2. Landing Page, Services & Applications Implementation.<br>5.2.X. Sprint n<br>5.2.X.1. Sprint Planning n.<br>5.2.X.2. Aspect Leaders and Collaborators.<br>5.2.X.3. Sprint Backlog n.<br>5.2.X.4. Development Evidence for Sprint Review.<br>5.2.X.5. Execution Evidence for Sprint Review.<br>5.2.X.6. Services Documentation Evidence for Sprint Review.<br>5.2.X.7. Software Deployment Evidence for Sprint Review.<br>5.2.X.8. Team Collaboration Insights during Sprint.
 | **v.02.TB1** | 12/05/2026 |  Marcelo Barrientos Quispe<br>Alejandro Diaz Ramirez<br>Geronimo Puma, Kevin Joel<br>Leonardo Miguel Lino Quispe<br>Alexandra Yamile Meza Soza  | Se agregaron los siguientes tópicos:<br><br>**Capítulo I: Introducción 1.1.Startup Profile**<br>1.1.1. Descripción de la Startup<br>1.1.2. Perfiles de integrantes del equipo<br>1.2. Solution Profile<br>1.2.1 Antecedentes y problemática<br>1.2.2 Lean UX Process.<br>1.2.2.1. Lean UX Problem Statements.<br>1.2.2.2. Lean UX Assumptions.<br>1.2.2.3. Lean UX Hypothesis Statements.<br>1.2.2.4. Lean UX Canvas.<br>1.3. Segmentos objetivo.<br><br>**Capítulo II: Requirements Elicitation & Analysis**<br>2.1. Competidores.<br>2.1.1. Análisis competitivo.<br>2.1.2. Estrategias y tácticas frente a competidores.<br>2.2. Entrevistas.<br>2.2.1. Diseño de entrevistas.<br>2.2.2. Registro de entrevistas.<br>2.2.3. Análisis de entrevistas.<br>2.3. Needfinding.<br>2.3.1. User Personas.<br>2.3.2. User Task Matrix.<br>2.3.3. User Journey Mapping.<br>2.3.4. Empathy Mapping.<br>2.4. Big Picture Event Storming.<br>2.5. Ubiquitous Language.<br><br>**Capítulo III: Requirements Specification**<br>3.1. User Stories.<br>3.2. Impact Mapping<br>3.3. Product Backlog.<br><br>**Capítulo IV: Product Design**<br>4.1. Style Guidelines.<br>4.1.1. General Style Guidelines.<br>4.1.2. Web Style Guidelines.<br>4.2. Information Architecture.<br>4.2.1. Organization Systems.<br>4.2.2. Labeling Systems.<br>4.2.3. SEO Tags and Meta Tags<br>4.2.4. Searching Systems.<br>4.2.5. Navigation Systems.<br>4.3. Landing Page UI Design.<br>4.3.1. Landing Page Wireframe.<br>4.3.2. Landing Page Mock-up.<br>4.4. Web Applications UX/UI Design.<br>4.4.1. Web Applications Wireframes.<br>4.4.2. Web Applications Wireflow Diagrams.<br>4.4.2. Web Applications Mock-ups.<br>4.4.3. Web Applications User Flow Diagrams.<br>4.5. Web Applications Prototyping.<br>4.6. Domain-Driven Software Architecture.<br>4.6.1. Design-Level Event Storming.<br>4.6.2. Software Architecture Context Diagram.<br>4.6.3. Software Architecture Container Diagrams.<br>4.6.4. Software Architecture Components Diagrams.<br>4.7. Software Object-Oriented Design.<br>4.7.1. Class Diagrams.<br>4.8. Database Design.<br>4.8.1. Database Diagrams.<br><br>**Capítulo V: Product Implementation, Validation & Deployment**<br>5.1. Software Configuration Management.<br>5.1.1. Software Development Environment Configuration.<br>5.1.2. Source Code Management.<br>5.1.3. Source Code Style Guide & Conventions.<br>5.1.4. Software Deployment Configuration.<br>5.2. Landing Page, Services & Applications Implementation.<br>5.2.X. Sprint n<br>5.2.X.1. Sprint Planning n.<br>5.2.X.2. Aspect Leaders and Collaborators.<br>5.2.X.3. Sprint Backlog n.<br>5.2.X.4. Development Evidence for Sprint Review.<br>5.2.X.5. Execution Evidence for Sprint Review.<br>5.2.X.6. Services Documentation Evidence for Sprint Review.<br>5.2.X.7. Software Deployment Evidence for Sprint Review.<br>5.2.X.8. Team Collaboration Insights during Sprint.<br>5.2.2. Sprint 2<br>5.2.2.1.Sprint Planning 2.<br>5.2.2.2. Aspect Leaders and Collaborators.<br>5.2.2.3.Sprint Backlog 2.<br>5.2.2.4.Development Evidence for Sprint Review.<br>5.2.2.5.Execution Evidence for Sprint Review.<br>5.2.2.6.Services Documentation Evidence for Sprint Review.<br>5.2.2.7.Software Deployment Evidence for Sprint Review.<br>5.2.2.8.Team Collaboration Insights during Sprint.  |
 | **v.03.AV2** | 15/06/2026 | Marcelo Barrientos Quispe<br>Alejandro Diaz Ramirez<br>Geronimo Puma, Kevin Joel<br>Leonardo Miguel Lino Quispe<br>Alexandra Yamile Meza Soza | Se agregaron los siguientes tópicos:<br><br>**Capítulo I: Introducción 1.1.Startup Profile**<br>1.1.1. Descripción de la Startup<br>1.1.2. Perfiles de integrantes del equipo<br>1.2. Solution Profile<br>1.2.1 Antecedentes y problemática<br>1.2.2 Lean UX Process.<br>1.2.2.1. Lean UX Problem Statements.<br>1.2.2.2. Lean UX Assumptions.<br>1.2.2.3. Lean UX Hypothesis Statements.<br>1.2.2.4. Lean UX Canvas.<br>1.3. Segmentos objetivo.<br><br>**Capítulo II: Requirements Elicitation & Analysis**<br>2.1. Competidores.<br>2.1.1. Análisis competitivo.<br>2.1.2. Estrategias y tácticas frente a competidores.<br>2.2. Entrevistas.<br>2.2.1. Diseño de entrevistas.<br>2.2.2. Registro de entrevistas.<br>2.2.3. Análisis de entrevistas.<br>2.3. Needfinding.<br>2.3.1. User Personas.<br>2.3.2. User Task Matrix.<br>2.3.3. User Journey Mapping.<br>2.3.4. Empathy Mapping.<br>2.4. Big Picture Event Storming.<br>2.5. Ubiquitous Language.<br><br>**Capítulo III: Requirements Specification**<br>3.1. User Stories.<br>3.2. Impact Mapping<br>3.3. Product Backlog.<br><br>**Capítulo IV: Product Design**<br>4.1. Style Guidelines.<br>4.1.1. General Style Guidelines.<br>4.1.2. Web Style Guidelines.<br>4.2. Information Architecture.<br>4.2.1. Organization Systems.<br>4.2.2. Labeling Systems.<br>4.2.3. SEO Tags and Meta Tags<br>4.2.4. Searching Systems.<br>4.2.5. Navigation Systems.<br>4.3. Landing Page UI Design.<br>4.3.1. Landing Page Wireframe.<br>4.3.2. Landing Page Mock-up.<br>4.4. Web Applications UX/UI Design.<br>4.4.1. Web Applications Wireframes.<br>4.4.2. Web Applications Wireflow Diagrams.<br>4.4.2. Web Applications Mock-ups.<br>4.4.3. Web Applications User Flow Diagrams.<br>4.5. Web Applications Prototyping.<br>4.6. Domain-Driven Software Architecture.<br>4.6.1. Design-Level Event Storming.<br>4.6.2. Software Architecture Context Diagram.<br>4.6.3. Software Architecture Container Diagrams.<br>4.6.4. Software Architecture Components Diagrams.<br>4.7. Software Object-Oriented Design.<br>4.7.1. Class Diagrams.<br>4.8. Database Design.<br>4.8.1. Database Diagrams.<br><br>**Capítulo V: Product Implementation, Validation & Deployment**<br>5.1. Software Configuration Management.<br>5.1.1. Software Development Environment Configuration.<br>5.1.2. Source Code Management.<br>5.1.3. Source Code Style Guide & Conventions.<br>5.1.4. Software Deployment Configuration.<br>5.2. Landing Page, Services & Applications Implementation.<br>5.2.1. Sprint n<br>5.2.1.1. Sprint Planning n.<br>5.2.1.2. Aspect Leaders and Collaborators.<br>5.2.1.3. Sprint Backlog n.<br>5.2.1.4. Development Evidence for Sprint Review.<br>5.2.1.5. Execution Evidence for Sprint Review.<br>5.2.1.6. Services Documentation Evidence for Sprint Review.<br>5.2.1.7. Software Deployment Evidence for Sprint Review.<br>5.2.1.8. Team Collaboration Insights during Sprint.<br>5.2.2. Sprint 2<br>5.2.2.1.Sprint Planning 2.<br>5.2.2.2. Aspect Leaders and Collaborators.<br>5.2.2.3.Sprint Backlog 2.<br>5.2.2.4.Development Evidence for Sprint Review.<br>5.2.2.5.Execution Evidence for Sprint Review.<br>5.2.2.6.Services Documentation Evidence for Sprint Review.<br>5.2.2.7.Software Deployment Evidence for Sprint Review.<br>5.2.2.8.Team Collaboration Insights during Sprint.<br>5.2.3. Sprint 3<br>5.2.3.1.Sprint Planning 3.<br>5.2.3.2. Aspect Leaders and Collaborators.<br>5.2.3.3.Sprint Backlog 3.<br>5.2.3.4.Development Evidence for Sprint Review.<br>5.2.3.5.Execution Evidence for Sprint Review.<br>5.2.3.6.Services Documentation Evidence for Sprint Review.<br>5.2.3.7.Software Deployment Evidence for Sprint Review.<br>5.2.3.8.Team Collaboration Insights during Sprint.<br>5.3. Validation Interviews.<br>5.3.1. Diseño de Entrevistas.<br>5.3.2. Registro de Entrevistas.<br>5.3.3. Evaluaciones según heurísticas.<br>5.4. Video About-the-Product.| 
+| **v.04.TB2** | 03/12/2026 | Marcelo Barrientos Quispe<br>Geronimo Puma, Kevin Joel<br>Leonardo Miguel Lino Quispe<br>Alexandra Yamile Meza Soza | Se agregaron y actualizaron los siguientes tópicos (alcance previsto de TB2, en actualización):<br><br>**Capítulo I: Introducción 1.1.Startup Profile**<br>1.1.1. Descripción de la Startup<br>1.1.2. Perfiles de integrantes del equipo<br>1.2. Solution Profile<br>1.2.1 Antecedentes y problemática<br>1.2.2 Lean UX Process.<br>1.2.2.1. Lean UX Problem Statements.<br>1.2.2.2. Lean UX Assumptions.<br>1.2.2.3. Lean UX Hypothesis Statements.<br>1.2.2.4. Lean UX Canvas.<br>1.3. Segmentos objetivo.<br><br>**Capítulo II: Requirements Elicitation & Analysis**<br>2.1. Competidores.<br>2.1.1. Análisis competitivo.<br>2.1.2. Estrategias y tácticas frente a competidores.<br>2.2. Entrevistas.<br>2.2.1. Diseño de entrevistas.<br>2.2.2. Registro de entrevistas.<br>2.2.3. Análisis de entrevistas.<br>2.3. Needfinding.<br>2.3.1. User Personas.<br>2.3.2. User Task Matrix.<br>2.3.3. User Journey Mapping.<br>2.3.4. Empathy Mapping.<br>2.4. Big Picture Event Storming.<br>2.5. Ubiquitous Language.<br><br>**Capítulo III: Requirements Specification**<br>3.1. User Stories.<br>3.2. Impact Mapping<br>3.3. Product Backlog.<br><br>**Capítulo IV: Product Design**<br>4.1. Style Guidelines.<br>4.1.1. General Style Guidelines.<br>4.1.2. Web Style Guidelines.<br>4.2. Information Architecture.<br>4.2.1. Organization Systems.<br>4.2.2. Labeling Systems.<br>4.2.3. SEO Tags and Meta Tags<br>4.2.4. Searching Systems.<br>4.2.5. Navigation Systems.<br>4.3. Landing Page UI Design.<br>4.3.1. Landing Page Wireframe.<br>4.3.2. Landing Page Mock-up.<br>4.4. Web Applications UX/UI Design.<br>4.4.1. Web Applications Wireframes.<br>4.4.2. Web Applications Wireflow Diagrams.<br>4.4.2. Web Applications Mock-ups.<br>4.4.3. Web Applications User Flow Diagrams.<br>4.5. Web Applications Prototyping.<br>4.6. Domain-Driven Software Architecture.<br>4.6.1. Design-Level Event Storming.<br>4.6.2. Software Architecture Context Diagram.<br>4.6.3. Software Architecture Container Diagrams.<br>4.6.4. Software Architecture Components Diagrams.<br>4.7. Software Object-Oriented Design.<br>4.7.1. Class Diagrams.<br>4.8. Database Design.<br>4.8.1. Database Diagrams.<br><br>**Capítulo V: Product Implementation, Validation & Deployment**<br>5.1. Software Configuration Management.<br>5.1.1. Software Development Environment Configuration.<br>5.1.2. Source Code Management.<br>5.1.3. Source Code Style Guide & Conventions.<br>5.1.4. Software Deployment Configuration.<br>5.2. Landing Page, Services & Applications Implementation.<br>5.2.1. Sprint n<br>5.2.1.1. Sprint Planning n.<br>5.2.1.2. Aspect Leaders and Collaborators.<br>5.2.1.3. Sprint Backlog n.<br>5.2.1.4. Development Evidence for Sprint Review.<br>5.2.1.5. Execution Evidence for Sprint Review.<br>5.2.1.6. Services Documentation Evidence for Sprint Review.<br>5.2.1.7. Software Deployment Evidence for Sprint Review.<br>5.2.1.8. Team Collaboration Insights during Sprint.<br>5.2.2. Sprint 2<br>5.2.2.1.Sprint Planning 2.<br>5.2.2.2. Aspect Leaders and Collaborators.<br>5.2.2.3.Sprint Backlog 2.<br>5.2.2.4.Development Evidence for Sprint Review.<br>5.2.2.5.Execution Evidence for Sprint Review.<br>5.2.2.6.Services Documentation Evidence for Sprint Review.<br>5.2.2.7.Software Deployment Evidence for Sprint Review.<br>5.2.2.8.Team Collaboration Insights during Sprint.<br>5.2.3. Sprint 3<br>5.2.3.1.Sprint Planning 3.<br>5.2.3.2. Aspect Leaders and Collaborators.<br>5.2.3.3.Sprint Backlog 3.<br>5.2.3.4.Development Evidence for Sprint Review.<br>5.2.3.5.Execution Evidence for Sprint Review.<br>5.2.3.6.Services Documentation Evidence for Sprint Review.<br>5.2.3.7.Software Deployment Evidence for Sprint Review.<br>5.2.3.8.Team Collaboration Insights during Sprint.<br>5.2.4. Sprint 4.<br>5.2.4.1. Sprint Planning 4.<br>5.2.4.2. Aspect Leaders and Collaborators.<br>5.2.4.3. Sprint Backlog 4.<br>5.2.4.4. Development Evidence for Sprint Review.<br>5.2.4.5. Execution Evidence for Sprint Review.<br>5.2.4.6. Services Documentation Evidence for Sprint Review.<br>5.2.4.7. Software Deployment Evidence for Sprint Review.<br>5.2.4.8. Team Collaboration Insights during Sprint.<br>5.3. Validation Interviews.<br>5.3.1. Diseño de Entrevistas.<br>5.3.2. Registro de Entrevistas.<br>5.3.3. Evaluaciones según heurísticas.<br>5.4. Video About-the-Product.<br><br>**Secciones complementarias**<br>Project Report Collaboration Insights.<br>Student Outcome.<br>Conclusiones.<br>Recomendaciones.<br>Video About-the-Team.<br>Bibliografía.<br>Anexos. |
 
 
 ---
@@ -57,10 +59,10 @@
 **Frontend Web Application:** https://github.com/AIpaca-UPC/web-applications-web-app  
 **Web Service:** https://github.com/AIpaca-UPC/web-applications-web-service
 
-### AV1
+### AV1 — Collaboration Insights
 
 <div align="center">
-  <img src="./assets/collaboration/av1-project-report-insights.svg" alt="GitHub Pulse de colaboración del Project Report para AV1" width="95%">
+  <img src="./assets/insights/av1/av1-insight.svg" alt="GitHub Pulse de colaboración del Project Report para AV1" width="95%">
 </div>
 
 Durante el periodo mostrado por GitHub Insights (20 de agosto al 20 de septiembre de 2026), el Project Report registra **4 autores activos**, **109 commits en todas las ramas** y **6 pull requests fusionados**. La captura también muestra **0 pull requests abiertos** y **0 issues activos** al cierre del periodo.
@@ -79,20 +81,17 @@ Las siguientes imágenes son **capturas reales aportadas por el equipo** sobre l
 **Historial de commits**
 
 <div align="center">
-  <img src="./assets/chapter5/sprint2/commits.png" alt="Captura real de la actividad de commits del proyecto Web Applications Web App." width="95%">
-  <p><em>Figura TB1-C1. Evidencia de commits del repositorio de la Frontend Web Application de Rumbo.</em></p>
+  <img src="./assets/insights/tb1/tb1-commits.png" alt="Captura real de la actividad de commits del proyecto Web Applications Web App." width="95%">
 </div>
 
 **Network — ramas de trabajo**
 
 <div align="center">
-  <img src="./assets/chapter5/sprint2/network.png" alt="Captura real de Network del repositorio de la Frontend Web Application de Rumbo." width="95%">
-  <p><em>Figura TB1-C2. Historial visual de ramas en GitHub Network.</em></p>
+  <img src="./assets/insights/tb1/tb1-network.png" alt="Captura real de Network del repositorio de la Frontend Web Application de Rumbo." width="95%">
 </div>
 
 <div align="center">
-  <img src="./assets/chapter5/sprint2/network-web-2.png" alt="Segunda captura real de Network del repositorio de la Frontend Web Application de Rumbo." width="95%">
-  <p><em>Figura TB1-C3. Evidencia complementaria del flujo de ramas del repositorio.</em></p>
+  <img src="./assets/insights/tb1/tb1-network-2.png" alt="Segunda captura real de Network del repositorio de la Frontend Web Application de Rumbo." width="95%">
 </div>
 
 ### AV2 — Collaboration Insights
@@ -101,19 +100,30 @@ Las siguientes imágenes son **capturas reales aportadas por el equipo** sobre l
 
 **Commits**
 
-![alt text](image-62.png)
+<div align="center">
+  <img src="./assets/insights/av2/av2-commits.png" alt="Captura real de Network del repositorio de la Frontend Web Application de Rumbo." width="95%">
+</div>
 
 **Contributors**
 
-![alt text](image-59.png)
-![alt text](image-60.png)
+<div align="center">
+  <img src="./assets/insights/av2/av2-contributors.png" alt="Captura real de Network del repositorio de la Frontend Web Application de Rumbo." width="95%">
+</div>
+
+<div align="center">
+  <img src="./assets/insights/av2/av2-contributors.png" alt="Segunda captura real de Network del repositorio de la Frontend Web Application de Rumbo." width="95%">
+</div>
 
 
 **Network — ramas de trabajo**
 
-![alt text](image-61.png)
+<div align="center">
+  <img src="./assets/insights/av2/av2-network.png" alt="Captura real de Network del repositorio de la Frontend Web Application de Rumbo." width="95%">
+</div>
 
----
+
+<div class="page"></div>
+
 
 # Contenido
 
@@ -214,6 +224,15 @@ Las siguientes imágenes son **capturas reales aportadas por el equipo** sobre l
       - [5.2.3.6. Services Documentation Evidence for Sprint Review](#5236-services-documentation-evidence-for-sprint-review)
       - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5237-software-deployment-evidence-for-sprint-review)
       - [5.2.3.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
+    - [5.2.4. Sprint 4](#524-sprint-4)
+      - [5.2.4.1. Sprint Planning 4](#5241-sprint-planning-4)
+      - [5.2.4.2. Aspect Leaders and Collaborators](#5242-aspect-leaders-and-collaborators)
+      - [5.2.4.3. Sprint Backlog 4](#5243-sprint-backlog-4)
+      - [5.2.4.4. Development Evidence for Sprint Review](#5244-development-evidence-for-sprint-review)
+      - [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review)
+      - [5.2.4.6. Services Documentation Evidence for Sprint Review](#5246-services-documentation-evidence-for-sprint-review)
+      - [5.2.4.7. Software Deployment Evidence for Sprint Review](#5247-software-deployment-evidence-for-sprint-review)
+      - [5.2.4.8. Team Collaboration Insights during Sprint](#5248-team-collaboration-insights-during-sprint)
   - [5.3. Validation Interviews](#53-validation-interviews)
     - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
     - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
@@ -226,15 +245,15 @@ Las siguientes imágenes son **capturas reales aportadas por el equipo** sobre l
 
 ---
 
+
 # Student Outcome
 
 El curso contribuye al cumplimiento del **ABET – EAC – Student Outcome 5**: la capacidad de funcionar efectivamente en un equipo cuyos miembros proporcionan liderazgo de manera conjunta, crean un entorno colaborativo e inclusivo, establecen objetivos, planifican tareas y cumplen objetivos.
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 |---|---|---|
-| Trabaja en equipo para proporcionar liderazgo en forma conjunta. | **Barrientos Quispe, Marcelo:** **AV1:** liderazgo y desarrollo del Capítulo I. **TB1:** liderazgo y desarrollo del Bounded Context de Vehicle & Credential Management en el frontend. **AV2:** desarrollo e implementación del Bounded Context de Vehicle & Credential Management en el backend. <br><br> **Meza Soza, Alexandra Yamile:** **AV1:** liderazgo y desarrollo del Capítulo II. **TB1:** liderazgo y desarrollo de los Bounded Contexts de Notifications Management e Incidents and Delays Management en el frontend. **AV2:** desarrollo e implementación de los mismos Bounded Contexts en el backend. <br><br> **Lino Quispe, Leonardo Miguel:** **AV1:** liderazgo de los Capítulos III y V e integración de evidencias. **TB1:** liderazgo y desarrollo del Bounded Context de Routes & Trip Planning en el frontend. **AV2:** desarrollo e implementación del mismo Bounded Context en el backend. <br><br> **Geronimo Puma, Kevin Joel:** **AV1:** desarrollo conjunto del Capítulo IV. **TB1:** liderazgo y desarrollo del Bounded Context de Billing & Subscriptions Management en el frontend. **AV2:** desarrollo e implementación del mismo Bounded Context en el backend. <br><br> **Díaz Ramírez, Alejandro:** **AV1:** desarrollo conjunto del Capítulo IV. **TB1:** liderazgo y desarrollo del Bounded Context de Students Management en el frontend. **AV2:** desarrollo e implementación del mismo Bounded Context en el backend. | El equipo distribuyó el liderazgo de acuerdo con las responsabilidades de cada integrante, tanto en la elaboración del Project Report como en el desarrollo de los Bounded Contexts. Esta organización permitió que cada miembro asumiera la responsabilidad de su propio contexto y contribuyera a la integración de los entregables. |
-| Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos. | **Barrientos Quispe, Marcelo — AV1:** colaboró en la elaboración del Project Report y en el desarrollo del Capítulo I. **TB1:** implementó y configuró el frontend de Vehicle & Credential Management utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend correspondientes a Vehicle & Credential Management. <br><br> **Meza Soza, Alexandra Yamile — AV1:** colaboró en la elaboración del Project Report y en el desarrollo del Capítulo II. **TB1:** implementó y configuró los frontend de Notifications Management e Incidents and Delays Management utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend de ambos Bounded Contexts. <br><br> **Lino Quispe, Leonardo Miguel — AV1:** colaboró en la elaboración de los Capítulos III y V y en la integración de evidencias. **TB1:** implementó y configuró el frontend de Routes & Trip Planning utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend de Routes & Trip Planning. <br><br> **Geronimo Puma, Kevin Joel — AV1:** colaboró en el desarrollo del Capítulo IV. **TB1:** implementó y configuró el frontend de Billing & Subscriptions Management utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend de Billing & Subscriptions Management. <br><br> **Díaz Ramírez, Alejandro — AV1:** colaboró en el desarrollo del Capítulo IV. **TB1:** implementó y configuró el frontend de Students Management utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend de Students Management. | La distribución del trabajo por Bounded Context permitió que cada integrante desarrollara y configurara su propio módulo tanto en el frontend como en el backend. Asimismo, el uso de herramientas colaborativas, ramas feature, develop y Pull Requests facilitó la integración de los componentes, el seguimiento de las contribuciones y el cumplimiento de los objetivos establecidos para cada entrega. |
-
+| **Trabaja en equipo para proporcionar liderazgo en forma conjunta.** | **Barrientos Quispe, Marcelo:** **AV1:** liderazgo y desarrollo del Capítulo I. **TB1:** liderazgo y desarrollo del Bounded Context de Vehicle & Credential Management en el frontend. **AV2:** desarrollo e implementación del Bounded Context de Vehicle & Credential Management en el backend. **TB2:** asumió el liderazgo de las actividades relacionadas con Vehicle, encargándose de corregir las interfaces del frontend y completar su Bounded Context. <br><br> **Meza Sosa, Alexandra Yamile:** **AV1:** liderazgo y desarrollo del Capítulo II. **TB1:** liderazgo y desarrollo de los Bounded Contexts de Notifications Management e Incidents and Delays Management en el frontend. **AV2:** desarrollo e implementación de los mismos Bounded Contexts en el backend. **TB2:** asumió la responsabilidad de la documentación del Project Report y de completar el Bounded Context de Alerting and Notifications. <br><br> **Lino Quispe, Leonardo Miguel:** **AV1:** liderazgo de los Capítulos III y V e integración de evidencias. **TB1:** liderazgo y desarrollo del Bounded Context de Routes & Trip Planning en el frontend. **AV2:** desarrollo e implementación del mismo Bounded Context en el backend. **TB2:** asumió el liderazgo de las actividades de integración y de completar el Bounded Context de Routes and Trip Schedule. <br><br> **Geronimo Puma, Kevin Joel:** **AV1:** desarrollo conjunto del Capítulo IV. **TB1:** liderazgo y desarrollo del Bounded Context de Billing & Subscriptions Management en el frontend. **AV2:** desarrollo e implementación del mismo Bounded Context en el backend. **TB2:** asumió la responsabilidad de actualizar la Landing Page y completar el Bounded Context de Subscription and Billing. <br><br> **Díaz Ramírez, Alejandro:** **AV1:** desarrollo conjunto del Capítulo IV. **TB1:** liderazgo y desarrollo del Bounded Context de Students Management en el frontend. **AV2:** desarrollo e implementación del mismo Bounded Context en el backend. | El equipo distribuyó el liderazgo de acuerdo con las responsabilidades y los Bounded Contexts asignados a cada integrante. Esta organización permitió mantener la continuidad del trabajo realizado en las entregas anteriores y establecer responsabilidades específicas para el TB2. En esta última entrega, las actividades se concentraron en completar los Bounded Contexts, corregir las interfaces del frontend, actualizar la Landing Page, realizar la integración de componentes y finalizar la documentación del proyecto. |
+| **Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos.** | **Barrientos Quispe, Marcelo — AV1:** colaboró en la elaboración del Project Report y en el desarrollo del Capítulo I. **TB1:** implementó y configuró el frontend de Vehicle & Credential Management utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend correspondientes a Vehicle & Credential Management. **TB2:** realizó correcciones en las interfaces del frontend y completó las funcionalidades correspondientes al Bounded Context de Vehicle. <br><br> **Meza Sosa, Alexandra Yamile — AV1:** colaboró en la elaboración del Project Report y en el desarrollo del Capítulo II. **TB1:** implementó y configuró los frontend de Notifications Management e Incidents and Delays Management utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend de ambos Bounded Contexts. **TB2:** realizó la documentación y actualización del Project Report, además de completar las funcionalidades correspondientes al Bounded Context de Alerting and Notifications. <br><br> **Lino Quispe, Leonardo Miguel — AV1:** colaboró en la elaboración de los Capítulos III y V y en la integración de evidencias. **TB1:** implementó y configuró el frontend de Routes & Trip Planning utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend de Routes & Trip Planning. **TB2:** realizó las actividades de integración del proyecto y completó las funcionalidades correspondientes al Bounded Context de Routes and Trip Schedule. <br><br> **Geronimo Puma, Kevin Joel — AV1:** colaboró en el desarrollo del Capítulo IV. **TB1:** implementó y configuró el frontend de Billing & Subscriptions Management utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend de Billing & Subscriptions Management. **TB2:** actualizó la Landing Page de Rumbo y completó las funcionalidades correspondientes al Bounded Context de Subscription and Billing. <br><br> **Díaz Ramírez, Alejandro — AV1:** colaboró en el desarrollo del Capítulo IV. **TB1:** implementó y configuró el frontend de Students Management utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend de Students Management. | La distribución de responsabilidades permitió que cada integrante contribuyera al cumplimiento de los objetivos establecidos para el proyecto, manteniendo la continuidad del trabajo desarrollado en las entregas anteriores. Durante el TB2, el equipo concentró sus esfuerzos en completar los Bounded Contexts asignados, corregir las interfaces existentes, actualizar la Landing Page, integrar los componentes desarrollados y consolidar la documentación del proyecto. Asimismo, la planificación de actividades permitió organizar el trabajo de los cuatro integrantes que participaron en esta entrega y dar seguimiento a sus respectivas responsabilidades. |
 ---
 
 # Capítulo I: Introducción
@@ -269,35 +288,35 @@ Alcance del proyecto: El alcance inicial de Rumbo está orientado a padres o tut
   </thead>
   <tbody>
     <tr>
-      <td align="center"><img src="assets/chapter01/marcelo.png" alt="Barrientos Quispe, Marcelo" width="120"/></td>
+      <td align="center"><img src="assets/chapter01/members/marcelo-barrientos.png" alt="Barrientos Quispe, Marcelo" width="120"/></td>
       <td>Barrientos Quispe, Marcelo</td>
       <td>U20221E646</td>
       <td>Ingeniería de Software</td>
       <td>Estudiante de Ingeniería de Software con capacidad de adaptación, aprendizaje rápido y trabajo colaborativo. Cuenta con conocimientos técnicos en tecnologías basadas en JavaScript y aporta al equipo en tareas de desarrollo frontend y organización del trabajo.</td>
     </tr>
     <tr>
-      <td align="center"><img src="https://raw.githubusercontent.com/AIpaca-OS/project-report/main/assets/chapter01/alejandro-diaz.png" alt="Alejandro Díaz Ramírez" width="120"/></td>
+      <td align="center"><img src="assets/chapter01/members/alejandro-diaz.png" alt="Alejandro Díaz Ramírez" width="120"/></td>
       <td>Díaz Ramírez, Alejandro</td>
       <td>U202423084</td>
       <td>Ingeniería de Software</td>
       <td>Estudiante de Ingeniería de Software con conocimientos en Python y C++, experiencia en prototipado con React Native y trabajo colaborativo con metodologías ágiles. Aporta principalmente en lógica del sistema, estructuración del código y desarrollo técnico.</td>
     </tr>
     <tr>
-      <td align="center"><img src="https://github.com/user-attachments/assets/8be17c32-7b22-466c-a91e-daf42a5b31ea" alt="Kevin Joel Geronimo Puma" width="120"/></td>
+      <td align="center"><img src="assets/chapter01/members/kevin-geronimo.png" alt="Kevin Joel Geronimo Puma" width="120"/></td>
       <td>Geronimo Puma, Kevin Joel</td>
       <td>U202423163</td>
       <td>Ingeniería de Software</td>
       <td>Estudiante de Ingeniería de Software con conocimientos en Python y C++. Se desempeña especialmente en arquitectura de software, diseño de bases de datos, lógica del sistema y organización técnica del desarrollo.</td>
     </tr>
     <tr>
-      <td align="center"><img src="./assets/chapter01/leonardo-lino.jpg" alt="Leonardo Miguel Lino Quispe" width="120"/></td>
+      <td align="center"><img src="assets/chapter01/members/leonardo-lino.jpg" alt="Leonardo Miguel Lino Quispe" width="120"/></td>
       <td>Lino Quispe, Leonardo Miguel</td>
       <td>U202422298</td>
       <td>Ingeniería de Software</td>
       <td>Soy estudiante de Ingeniería de Software del 5.º ciclo en la UPC. Tengo conocimientos en programación en C++ y Python, y experiencia desarrollando proyectos académicos donde analizo y organizo soluciones tecnológicas. Me gusta enfocarme en aprender de forma práctica y en construir soluciones que sean claras, funcionales y aplicadas a problemas reales.</td>
     </tr>
     <tr>
-      <td align="center"><img src="https://raw.githubusercontent.com/AIpaca-OS/project-report/main/assets/chapter01/alexandra-meza.png" alt="Alexandra Yamile Meza Soza" width="120"/></td>
+      <td align="center"><img src="assets/chapter01/members/alexandra-meza.png" alt="Alexandra Yamile Meza Soza" width="120"/></td>
       <td>Meza Soza, Alexandra Yamile</td>
       <td>U20241b451</td>
       <td>Ingeniería de Software</td>
@@ -651,20 +670,20 @@ El análisis competitivo se desarrolla mediante el **Competitive Analysis Landsc
     <tr>
       <th colspan="2">Competidores / Startup</th>
       <th>
-        <img src="./assets/chapter02/rumbo-logo.png" alt="Logo de Rumbo" width="120"/><br>
+        <img src="./assets/chapter02/logos/rumbo.png" alt="Logo de Rumbo" width="120"/><br>
         AIpaca / Rumbo
       </th>
       <th>
-        <img src="./assets/chapter02/bustracker.png" alt="Logo de SchoolBusTracker" width="110"/><br>
+        <img src="./assets/chapter02/logos/bustracker.png" alt="Logo de SchoolBusTracker" width="110"/><br>
         SchoolBusTracker
       </th>
       <th>
-        <img src="./assets/chapter02/busschool.png" alt="Logo de Bus esCool" width="100"/><br>
+        <img src="./assets/chapter02/logos/busschool.png" alt="Logo de Bus esCool" width="100"/><br>
         Bus esCool
       </th>
       <th>
-        <img src="./assets/chapter02/whatsapp.png" alt="Logo de WhatsApp" width="105"/><br>
-        <img src="./assets/chapter02/waze.png" alt="Logo de Waze" width="105"/><br>
+        <img src="./assets/chapter02/logos/whatsapp.png" alt="Logo de WhatsApp" width="105"/><br>
+        <img src="./assets/chapter02/logos/waze.png" alt="Logo de Waze" width="105"/><br>
         Canales informales (WhatsApp + Waze)
       </th>
     </tr>
@@ -878,7 +897,7 @@ Para cada entrevista se registra nombre completo, edad, distrito, segmento, capt
 - **Timing de inicio:** 00:00.
 - **Video:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221e646_upc_edu_pe/IQAidRav7C7uTanDv_bGmDR7AelCr3B6zxh1HNJcxzSEYkY?e=jnKSeK&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
 
-<p align="center"><img width="1433" height="657" alt="image" src="./assets/chapter02/interview-gisela-santi.png" /></p>
+<p align="center"><img src="./assets/chapter02/screenshots-interviews/interview-gisela-santi.png" alt="Captura de la entrevista a Leonel Adrián Mitma Garro" width="850" height="450"/></p>
 
 **Resumen:** 
 
@@ -898,7 +917,7 @@ Paola opina que lo que más le preocupa es el nivel de privacidad con respecto a
 - **Timing de inicio:** 00:00.
 - **Video:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221e646_upc_edu_pe/IQBZEYrCvz0UTYUAl1mpybc0AY7AkjTMQVY_AlCxp-8OP34?e=nc6MsX&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
   
-<p align="center"><img width="1433" height="657" alt="image" src="./assets/chapter02/interview-marleny-padilla.png" /></p>
+<p align="center"><img src="./assets/chapter02/screenshots-interviews/interview-marleny-padilla.png" alt="Captura de la entrevista a Leonel Adrián Mitma Garro" width="850" height="480"/></p>
   
 **Resumen:** 
 
@@ -918,7 +937,7 @@ Marleny opina que lo que más le preocupa es el nivel de privacidad con respecto
 - **Timing de inicio:** 00:00.
 - **Video:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u202423163_upc_edu_pe/IQAiG1Qiytv5T7nH1uVETjB1AbaTGE1RMaOf4cY4BH8dFkE?e=9F3PT4
   
-  <p align="center"><img width="1433" height="657" alt="image" src="https://github.com/user-attachments/assets/b7505480-b81b-4072-b269-6384d712d131" /> </p>
+<p align="center"><img src="./assets/chapter02/screenshots-interviews/interview-leonel-adrian.png" alt="Captura de la entrevista a Leonel Adrián Mitma Garro" width="850" height="450"/></p>
   
 **Resumen:** Leonel Adrián es un padre de familia de 24 años que reside en el distrito del Callao. Utiliza el servicio de movilidad escolar cinco días a la semana para que su hijo de 6 años asista al nido. Para comunicarse con el conductor, emplea principalmente WhatsApp. Por este medio, el chófer envía fotografías al grupo de padres como evidencia de que los niños han llegado a su destino, lo cual le genera tranquilidad. A pesar de no haber experimentado retrasos ni complicaciones con el servicio, Adrián admite sentir cierta incertidumbre durante el trayecto de su hijo debido a la inseguridad ciudadana que hay en su distrito. Si se implementara una herramienta digital para el servicio, considera que lo más útil sería poder visualizar la ubicación exacta del vehículo en tiempo real. Además, mencionó que sería ideal contar con cámaras de seguridad, aunque es consciente de que sería difícil de implementar. Por el momento, Adrián se encuentra completamente satisfecho con el servicio, siente que todo va acorde y no realizaría ningún cambio en la forma actual de coordinación.
 
@@ -933,7 +952,7 @@ Marleny opina que lo que más le preocupa es el nivel de privacidad con respecto
 - **Timing de inicio:** 00:00.
 - **Video:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u202422298_upc_edu_pe/IQC8MugJp8RuRYBv6-JB1JqxAa7zKfdSDfWOW6lMscwFzxg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MUf4ft
 
-<p align="center"><img src="./assets/chapter02/interview-gabriel-sosa.png" alt="Captura de la entrevista a Gabriel Alexandro Sosa Guevara" width="850"/></p>
+<p align="center"><img src="./assets/chapter02/screenshots-interviews/interview-gabriel-sosa.png" alt="Captura de la entrevista a Gabriel Alexandro Sosa Guevara" width="850"/></p>
 
 **Resumen:** Gabriel cuenta con 2 años de experiencia realizando transporte escolar. Utiliza diariamente su teléfono para trabajar y principalmente usa WhatsApp para comunicarse con las familias y Google Maps para organizar sus rutas. Comenta que uno de los problemas que presenta es tener la información fragmentada en distintos chats, lo que hace poco práctico buscar entre conversaciones para verificar si un estudiante será recogido o consultar la dirección de un punto de llegada alternativo. Además, menciona que es repetitivo responder diariamente las preguntas de los padres sobre cuánto falta para que llegue su hijo, si la movilidad se encuentra cerca o si el estudiante se encuentra bien, ya que esto puede distraerlo mientras conduce. También considera que, en caso de utilizar una aplicación, esta debería ser fácil y rápida de utilizar para no quitarle tiempo durante la conducción. Entre las funcionalidades que considera útiles se encuentran una lista de alumnos, el orden de recojo y la posibilidad de registrar rápidamente cuándo recoge o entrega a un estudiante. Asimismo, le gustaría que los padres puedan visualizar el estado de la ruta y su ubicación para mantenerse informados sin necesidad de comunicarse constantemente con él.
 
@@ -947,7 +966,7 @@ Marleny opina que lo que más le preocupa es el nivel de privacidad con respecto
 - **Timing de inicio:** 00:00.
 - **Video:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u202422298_upc_edu_pe/IQDViGOQ_7GOQYDKI1MqVAXNAacWQv3o8bRMqBJbKkhsKp8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=6tRx0m
 
-<p align="center"><img src="./assets/chapter02/interview-brayan-solorzano.png" alt="Captura de la entrevista a Brayan Solorzano Pineda" width="850"/></p>
+<p align="center"><img src="./assets/chapter02/screenshots-interviews/interview-brayan-solorzano.png" alt="Captura de la entrevista a Brayan Solorzano Pineda" width="850"/></p>
 
 **Resumen:** Brayan cuenta con 5 años de experiencia en el rubro. Comenzó trabajando en transporte personal, pero luego se trasladó al rubro del transporte escolar. Utiliza un grupo de WhatsApp para enviar avisos a los padres; sin embargo, los tutores prefieren escribirle por privado. Además, utiliza Waze para evitar el tráfico y el calendario de su teléfono para recordar horarios especiales. Ha tenido problemas para recordar cambios en las rutas debido a modificaciones en el recojo de un alumno, especialmente porque varios padres le escriben. Diariamente, los padres también le preguntan si ya se encuentra cerca o si los niños ya llegaron a la escuela, lo cual considera repetitivo. Comenta que durante la conducción no utilizaría una aplicación. Sin embargo, le sería útil contar con un registro del inicio del recorrido, la hora de recojo de cada alumno y la hora de llegada a la escuela. También considera útil registrar cuando un alumno no será recogido. En general, considera que una aplicación debería ayudarlo a organizar los cambios y permitir que los padres puedan seguir la ruta sin necesidad de preguntarle constantemente. No utilizaría una aplicación que lo obligue a realizar muchas acciones manualmente o que tenga un costo muy elevado. Como característica adicional, le gustaría que pudiera utilizarse en zonas donde existe poca señal.
 
@@ -961,7 +980,7 @@ Marleny opina que lo que más le preocupa es el nivel de privacidad con respecto
 - **Timing de inicio:** 00:06.
 - **Video:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241b451_upc_edu_pe/IQAarNiMmGEZT73ZVhSkpNMNAVFqyptTBINEQvTJU6AW7BY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=asjxgo
 
-<p align="center"><img src="./assets/chapter02/interview-vilma-hoyos.png" alt="Captura de la entrevista a Vilma Hoyos" width="850"/></p>
+<p align="center"><img src="./assets/chapter02/screenshots-interviews/interview-vilma-hoyos.png" alt="Captura de la entrevista a Vilma Hoyos" width="850"/></p>
 
 **Resumen:** Vilma cuenta con 25 años de experiencia en el rubro de la movilidad escolar. Empezó llevando a estudiantes del colegio San Toribio, en el Rímac, hace 10 años y actualmente está a cargo de 26 niños en San Miguel, a quienes lleva a los colegios Claretiano y Los Rosales. La señora Vilma cuenta con un ayudante, quien utiliza la aplicación WhatsApp para comunicarse con las familias, coordinar horarios, llamar para avisar que deben bajar, informar si el niño asistirá, si necesita esperar y compartir su ubicación en tiempo real. Ha presentado problemas con la puntualidad de los niños y con la coordinación con los padres respecto a si los niños serán recogidos o no. Comenta que tiene conocimientos casi nulos en tecnología. Los padres le han recomendado utilizar algunas aplicaciones para poder realizar un mejor seguimiento del recorrido de sus hijos, pero menciona que no sabe cómo utilizarlas y, por ese motivo, no las implementa.
 
@@ -1088,11 +1107,11 @@ En esta sección se presentan las User Personas correspondientes a los dos segme
 
 ## Segmento — Padres y tutores
 
-<img width="1050" height="1438" alt="Gabriela Morales" src="https://github.com/user-attachments/assets/a1add856-d769-4711-a1ff-2767317ceb7a" />
+<img width="1050" height="1438" alt="Gabriela Morales" src="assets/chapter02/user-personas/user-persona-gabriela.png" />
 
 ## Segmento — Conductores
 
-<img width="1050" height="1228" alt="Carlos Rivas" src="https://github.com/user-attachments/assets/84b05149-9953-4fa3-9ebe-e7d30a1ed526" />
+<img width="1050" height="1228" alt="Carlos Rivas" src="assets/chapter02/user-personas/user-persona-carlos.png" />
 
 ### 2.3.2. User Task Matrix
 
@@ -1123,13 +1142,13 @@ Se presentan las versiones **As-Is**, que permiten analizar cómo se desarrolla 
 
 El journey del segmento Padre/Tutor inicia con la preparación del menor y la coordinación del servicio mediante WhatsApp. Durante la espera y el traslado, la principal necesidad es contar con información suficiente para confirmar el avance y la llegada sin depender de consultas constantes al conductor. Las entrevistas de Aplicaciones Web también muestran que la **privacidad de la ubicación del menor** y la **confianza en el conductor** son factores determinantes para adoptar una herramienta digital. Por ello, las oportunidades de mejora se concentran en ofrecer confirmaciones claras del traslado, información visible únicamente para usuarios autorizados y una experiencia que complemente —en lugar de complicar— la coordinación actual.
 
-<img width="1556" height="1086" alt="USER JOURNEY MAP - PADRE_TUTOR" src="https://github.com/user-attachments/assets/4bb04243-7f62-427a-80b3-590b55748984" />
+<img width="1556" height="1086" alt="USER JOURNEY MAP - PADRE_TUTOR" src="assets/chapter02/user-journey-maps/user-journey-map-padres.png" />
 
 ## Segmento — Conductores
 
 El recorrido diario del conductor inicia antes del viaje con una etapa neutral donde revisa chats de WhatsApp para corroborar asistencias de forma tediosa y repetitiva. Al pasar al durante el viaje de ida, la experiencia desciende hacia la molestia (annoyance) debido a lo estresante y peligroso que resulta manejar mientras responde mensajes constantes y llamadas sobre demoras. Posteriormente, en el después del viaje y la previa antes del viaje de retorno, el conductor se informa de cambios mediante chats fragmentados con una actitud serena y de anticipación. Al encontrarse en el colegio para la recogida, la experiencia se mantiene en un estado de vigilancia y neutralidad mientras cuenta y verifica la asistencia de los menores lidiando con llamadas de última hora. En el durante el viaje de regreso, vuelve a experimentar momentos neutrales al repartir a los estudiantes mientras responde chats y busca información de emergencia. Finalmente, la jornada concluye en el después del viaje de vuelta a casa con una sensación de serenidad al comunicarse individualmente con los padres para confirmar que los niños llegaron a sus domicilios.
 
-<img width="1556" height="1086" alt="USER JOURNEY MAP - CONDUCTOR" src="./assets/chapter02/user-journey-map-conductor.png" />
+<img width="1556" height="1086" alt="USER JOURNEY MAP - CONDUCTOR" src="assets/chapter02/user-journey-maps/user-journey-map-conductor.png" />
 
 ### 2.3.4. Empathy Mapping
 
@@ -1137,11 +1156,11 @@ En esta sección se presentan los **Empathy Maps** elaborados para cada uno de l
 
 ## Segmento — Padres y tutores
 
-<img width="1050" height="1318" alt="Empathy map (1)" src="https://github.com/user-attachments/assets/1add7ca8-41b3-40e0-9481-dbf693cb4642" />
+<p align="center"><img src="./assets/chapter02/empathy-mapping/user-empathy-map-padres.png" alt="Empathy Map Padres y/o Tutores" width="850"/></p>
 
 ## Segmento — Conductores
 
-<img width="1050" height="1318" alt="CARLOS RIVAS EMPATHY MAP" src="./assets/chapter02/user-empathy-map-conductor.png" />
+<p align="center"><img src="./assets/chapter02/empathy-mapping/user-empathy-map-conductor.png" alt="Empathy Map Conductores" width="850"/></p>
 
 ## 2.4. Big Picture Event Storming
 
@@ -1182,10 +1201,12 @@ Como resultado del Big Picture se reconocen ocho áreas de responsabilidad preli
 La siguiente captura presenta el **Big Picture Event Storming consolidado de Rumbo**, utilizado como referencia común del dominio para el proyecto de Aplicaciones Web.
 
 <div align="center">
-  <img src="./assets/chapter02/big-picture-event-storming.jpg" alt="Rumbo Big Picture Event Storming consolidado" width="95%">
+  <img src="./assets/chapter02/big-picture-event-storming.jpg" alt="Rumbo Big Picture Event Storming" width="95%">
 </div>
 
-**Artefacto colaborativo:** [Miro - Rumbo Big Picture Event Storming](https://miro.com/app/board/uXjVHr48KA8=/?share_link_id=942564800097)
+<br>
+
+**Artefacto colaborativo:** https://miro.com/app/board/uXjVHr48KA8=/?share_link_id=942564800097
 
 El Big Picture evidencia que el núcleo operativo de Rumbo se concentra en la planificación y ejecución del traslado escolar, mientras que identidad, perfiles, vehículos, incidencias, notificaciones y suscripciones aportan capacidades de soporte. Esta vista de alto nivel será refinada posteriormente en **4.6.1 Design-Level EventStorming**, donde se profundizará en Bounded Contexts, Aggregates, Commands, Events y Queries.
 
@@ -2196,79 +2217,15 @@ Los diagramas UML se organizan según los **ocho Bounded Contexts** definidos pa
 
 ### 4.7.1. Class Diagrams
 
-Los Class Diagrams incluyen clases y enumeraciones relevantes, atributos, métodos, visibilidad, asociaciones y multiplicidades. Esta separación mantiene trazabilidad con el Design-Level Event Storming y con los Component Diagrams de la sección 4.6.4.
+En esta sección se presentan los diagramas de clases UML que modelan los distintos *Bounded Contexts* (BC) de Rumbo, tanto en el Frontend Web Application como en el Backend. Estos diagramas permiten visualizar la estructura de cada contexto, sus principales clases, atributos, métodos y las relaciones existentes entre ellas, proporcionando una visión general de la organización interna de los componentes de la plataforma.
 
-#### Identity & Access Management
+### Fronted Web Application Class Diagram
 
-El diagrama modela las responsabilidades relacionadas con cuentas, sesiones, tokens, recuperación de acceso, roles y permisos. De esta forma, la autenticación y autorización permanecen separadas de los datos operativos de perfiles, rutas y viajes.
+![alt text](diagrama-de-clases-frontend.png)
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/AIpaca-OS/project-report/main/assets/chapter04/class-diagrams/class-diagram-iam.png" alt="Identity and Access Management Class Diagram" width="95%">
-</div>
+### Backend Web Services Class Diagram
 
-#### Profiles & Relationship Management
-
-Este contexto representa los perfiles utilizados por Rumbo y las relaciones de autorización vinculadas al estudiante. Su responsabilidad principal es mantener la información de Parent, Driver y Student y determinar qué relaciones permiten consultar la información del estudiante. Las referencias a credenciales o vehículos se interpretan como vínculos hacia sus contextos propietarios.
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/AIpaca-OS/project-report/main/assets/chapter04/class-diagrams/class-diagram-profiles-relationship.png" alt="Profiles and Relationship Management Class Diagram" width="95%">
-</div>
-
-#### Vehicle & Credential Management
-
-El diagrama representa la información del vehículo y los registros asociados a su operación y documentación. Este contexto concentra la responsabilidad de los datos del vehículo y de las credenciales declaradas por el Driver, evitando que Route & Trip Planning administre directamente dicha información.
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/AIpaca-OS/project-report/main/assets/chapter04/class-diagrams/class-diagram-vehicle-credential.png" alt="Vehicle and Credential Management Class Diagram" width="95%">
-</div>
-
-#### Route & Trip Planning
-
-Este contexto modela rutas, paradas, horarios y asignaciones necesarias antes de iniciar un traslado. Las asociaciones con Student y Driver permiten expresar qué participantes intervienen en la planificación, mientras que sus perfiles completos continúan perteneciendo a sus respectivos Bounded Contexts.
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/AIpaca-OS/project-report/main/assets/chapter04/class-diagrams/class-diagram-route-trip-planning.png" alt="Route and Trip Planning Class Diagram" width="95%">
-</div>
-
-#### Trip Execution & Monitoring
-
-El diagrama describe el viaje en ejecución y los registros que permiten conocer su evolución: eventos, hitos, recojos, entregas y línea de tiempo. La arquitectura de Rumbo prioriza el seguimiento mediante estados y eventos del recorrido; cualquier dato de ubicación representado se considera complementario y no modifica la separación de responsabilidades definida para el dominio.
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/AIpaca-OS/project-report/main/assets/chapter04/class-diagrams/class-diagram-trip-execution.png" alt="Trip Execution and Monitoring Class Diagram" width="95%">
-</div>
-
-#### Incident & Delay Management
-
-Este contexto concentra el registro y seguimiento de retrasos e incidencias vinculados a un viaje. Las clases relacionadas con evidencias, notas o elementos afectados permiten conservar el contexto del evento y su evolución hasta su resolución sin mezclar esta responsabilidad con la distribución de notificaciones.
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/AIpaca-OS/project-report/main/assets/chapter04/class-diagrams/class-diagram-incident-delay.png" alt="Incident and Delay Management Class Diagram" width="95%">
-</div>
-
-#### Notification Management
-
-El diagrama representa la creación y entrega de avisos, las preferencias del usuario y los canales utilizados para distribuirlos. Los eventos de retraso, incidencia, recojo o entrega funcionan como información de entrada, mientras que este contexto se responsabiliza únicamente de convertirlos en comunicaciones hacia los destinatarios correspondientes.
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/AIpaca-OS/project-report/main/assets/chapter04/class-diagrams/class-diagram-notification.png" alt="Notification Management Class Diagram" width="95%">
-</div>
-
-#### Subscriptions & Billing
-
-Este contexto representa la relación entre el Driver, el plan y el estado de su suscripción. Los elementos comerciales incluidos en el modelo se consideran parte de la arquitectura objetivo; para el alcance actual, la funcionalidad prioritaria continúa siendo la activación y consulta del estado de la suscripción definida en los requisitos.
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/AIpaca-OS/project-report/main/assets/chapter04/class-diagrams/class-diagram-subscriptions-billing.png" alt="Subscriptions and Billing Class Diagram" width="95%">
-</div>
-
-En conjunto, los ocho Class Diagrams mantienen la separación establecida en el diseño de dominio y sirven como referencia para los Database Diagrams de la siguiente sección. El modelado se utiliza como diseño de la arquitectura objetivo y no implica que todos los componentes de backend se encuentren implementados durante Sprint 2.
-
-## 4.8. Database Design
-
-El diseño de persistencia de **Rumbo** mantiene la misma separación establecida en el modelado DDD y en los Class Diagrams. Cada Database Diagram representa las principales tablas, columnas, claves primarias, claves foráneas y relaciones necesarias para persistir la información administrada por su Bounded Context.
-
-Los diagramas corresponden a la **arquitectura objetivo** del producto. Por ello, algunas tablas representan capacidades previstas para etapas posteriores y no implican que todo el backend se encuentre implementado durante Sprint 2.
+![alt text](diagrama-de-clases-backend.png)
 
 ### 4.8.1. Database Diagrams
 
@@ -2472,10 +2429,19 @@ La Landing Page se publica mediante GitHub Pages desde el repositorio `AIpaca-UP
 | Entry point | `index.html` |
 | URL pública | https://aipaca-upc.github.io/landing-page/ |
 
-Durante TB1 se integró además la mejora **`feat: add product showcase to landing page`** mediante el PR #1 del Landing Page, incorporando una sección de producto, pantallas reales y ajustes responsive.
+La Landing Page de Rumbo fue publicada mediante el servicio **GitHub Pages**. Inicialmente, el desarrollo se realizó en una rama independiente, donde se implementaron las secciones y los componentes de la página. Posteriormente, se realizaron las correcciones correspondientes y los cambios fueron integrados a la rama principal `main` mediante un proceso de integración.
 
-<!-- PENDIENTE IMAGEN C5-01: Captura de GitHub Pages mostrando la Landing Page publicada. -->
-<!-- PENDIENTE IMAGEN C5-02: Captura de la Landing Page pública con la sección "Conoce Rumbo en acción". -->
+Finalmente, se configuró GitHub Pages desde el apartado **Settings > Pages** del repositorio, seleccionando la rama `main` como fuente de publicación y la carpeta raíz (`/`) como directorio de despliegue. De esta manera, GitHub Pages se encargó de generar y publicar automáticamente la página web, permitiendo acceder a la Landing Page de Rumbo mediante una URL pública.
+
+<div align="center">
+  <img src="./assets/chapter05/sprint1/deployment-evidence/landing-page-deploy.png" alt="Landing Page desplegada en Github Pages" width="95%">
+</div>
+
+### Landing desplegada
+
+<div align="center">
+  <img src="./assets/chapter05/sprint1/deployment-evidence/landing-public-deploy.jpg" alt="Landing Page desplegada públicamente en Vercel" width="95%">
+</div>
 
 #### Frontend Web Application
 
@@ -2494,18 +2460,10 @@ El workflow de deployment ejecuta la instalación de dependencias, la compilaci�
 <!-- PENDIENTE IMAGEN C5-03: Captura de GitHub Actions mostrando build y deploy exitosos. -->
 
 <div align="center">
-  <img src="./assets/chapter5/web-application.png" alt="Frontend Web Application de Rumbo desplegada públicamente en Vercel" width="95%">
+  <img src="./assets/chapter05/web-application.png" alt="Frontend Web Application de Rumbo desplegada públicamente en Vercel" width="95%">
 </div>
 
 ## 5.2. Landing Page, Services & Applications Implementation
-
-Para TB1 el trabajo implementado se divide en:
-
-- **Sprint 1:** Landing Page pública.
-- **Sprint 2:** primera versión de la Frontend Web Application con CRUD por Bounded Context y Fake REST APIs.
-- **Sprint posterior:** lógica de negocio de servidor y RESTful Web Services con ASP.NET Core.
-
-No se atribuye a Sprint 2 lógica de negocio compleja ni un backend ASP.NET Core. Los recursos MockAPI y JSON Server utilizados en TB1 son mecanismos de persistencia emulada para el Frontend.
 
 ### 5.2.1. Sprint 1
 
@@ -2515,18 +2473,18 @@ La implementación actual de la Landing Page se traza contra las User Stories de
 
 #### 5.2.1.1. Sprint Planning 1
 
-En esta sección se registran los principales acuerdos del Sprint Planning Meeting de Sprint 1 utilizando la estructura indicada en el Final Project Statement.
+En esta sección se presentan los principales acuerdos del Sprint Planning Meeting del Sprint 1, en el cual se estableció como objetivo principal desarrollar la landing page de Rumbo, con la finalidad de que los usuarios objetivo (tutores, padres y conductores) puedan conocer la información, funcionalidades y beneficios del producto.
 
 <table>
   <tbody>
     <tr><th>Sprint #</th><td>Sprint 1</td></tr>
     <tr><th colspan="2">Sprint Planning Background</th></tr>
     <tr><td colspan="2">Primera iteración de implementación del producto. El alcance se concentra en la Landing Page pública de Rumbo.</td></tr>
-    <tr><th>Date</th><td>2026-09-09</td></tr>
-    <tr><th>Time</th><td>No registrado en la evidencia disponible.</td></tr>
-    <tr><th>Location</th><td>No registrado en la evidencia disponible.</td></tr>
-    <tr><th>Prepared By</th><td>Lino Quispe, Leonardo Miguel</td></tr>
-    <tr><th>Attendees (to planning meeting)</th><td>Díaz Ramírez, Alejandro / Geronimo Puma, Kevin Joel / Lino Quispe, Leonardo Miguel / Meza Soza, Alexandra Yamile / Pareja Caceres, Diana</td></tr>
+    <tr><th>Date</th><td>09/09/2026</td></tr>
+    <tr><th>Time</th><td>17:00 - 19:00</td></tr>
+    <tr><th>Location</th><td>Virtual, Google Meet</td></tr>
+    <tr><th>Prepared By</th><td>Barrientos Quispe, Marcelo</td></tr>
+    <tr><th>Attendees (to planning meeting)</th><td>Díaz Ramírez, Alejandro / Geronimo Puma, Kevin Joel / Lino Quispe, Leonardo Miguel / Meza Soza, Alexandra Yamile / Barrientos Quispe, Marcelo</td></tr>
     <tr><th>Sprint 0 Review Summary</th><td>No aplica.</td></tr>
     <tr><th>Sprint 0 Retrospective Summary</th><td>No aplica.</td></tr>
     <tr><th colspan="2">Sprint Goal &amp; User Stories</th></tr>
@@ -2536,11 +2494,23 @@ En esta sección se registran los principales acuerdos del Sprint Planning Meeti
   </tbody>
 </table>
 
-La equivalencia usada para la estimación es la indicada por el docente: **1 SP ≈ 1–2 días de trabajo** y **8 SP ≈ un Sprint completo de dos semanas**. Los Story Points no se calculan sumando horas de forma directa; las horas se utilizan para dimensionar las Tasks y comprobar que ninguna supere aproximadamente 8 horas.
-
 #### 5.2.1.2. Aspect Leaders and Collaborators
 
-La Leadership-and-Collaboration Matrix (LACX) identifica para cada aspecto del alcance del Sprint quién actúa como Leader (L) y quiénes participan como Collaborators (C). La asignación mantiene relación con las Tasks del Sprint Backlog.
+La Leadership-and-Collaboration Matrix (LACX) identifica, para cada aspecto del alcance del Sprint, al integrante que asume el rol de Leader (L) y a quienes participan como Collaborators (C). Esta asignación mantiene correspondencia con las Tasks definidas en el Sprint Backlog.
+
+En este sprint, las actividades se centraron principalmente en la investigación, documentación, diseño, desarrollo y despliegue del proyecto, organizándose en los siguientes aspectos:
+
+- **Project Report / Chapter V:** Elaboración y actualización de la documentación del proyecto, incluyendo la descripción de los avances, actividades realizadas y resultados obtenidos durante el sprint.
+
+- **Research & Interviews:** Investigación del público objetivo y recopilación de información mediante entrevistas para identificar sus necesidades, expectativas y principales problemáticas.
+
+- **Landing Page UX/UI:** Diseño de la experiencia e interfaz de usuario de la landing page, considerando la organización del contenido, la navegación y la presentación visual del producto.
+
+- **Landing Page Development:** Desarrollo e implementación de la landing page de Rumbo, incorporando las secciones, funcionalidades y elementos visuales definidos durante la etapa de diseño.
+
+- **Requirements & Product Design:** Identificación y definición de los requisitos del producto, así como la elaboración de los artefactos de análisis y diseño necesarios para orientar su desarrollo.
+
+- **Deployment & Evidence:** Despliegue de la landing page y recopilación de evidencias que permitan verificar su disponibilidad y correcto funcionamiento.
 
 <table>
   <thead>
@@ -2566,10 +2536,11 @@ La Leadership-and-Collaboration Matrix (LACX) identifica para cada aspecto del a
 
 #### 5.2.1.3. Sprint Backlog 1
 
-El objetivo del Sprint 1 es implementar y desplegar la primera versión responsive de la Landing Page de Rumbo. El Board público del Sprint se encuentra en:
+El objetivo del Sprint 1 es desarrollar e implementar la primera versión responsive de la Landing Page de Rumbo, permitiendo presentar el producto, comunicar su propuesta de valor y dar a conocer sus principales funcionalidades y beneficios a los usuarios objetivo. Asimismo, se busca desplegar esta primera versión para garantizar su disponibilidad y facilitar el acceso a través de la web. El Board público correspondiente al Sprint 1 se encuentra disponible en el siguiente enlace:
 
 **Sprint Board público:** https://trello.com/b/pZTeSjRE/rumbo-sprint-1
 
+![alt text](image-15.png)
 
 <table>
 <thead>
@@ -2617,14 +2588,10 @@ El objetivo del Sprint 1 es implementar y desplegar la primera versión responsi
 </tbody>
 </table>
 
-Todas las User Stories del Sprint cumplen la regla indicada por el docente de **mínimo dos Tasks por User Story**. Ninguna Task supera las 8 horas. Las Tasks S01 y S02 corresponden a constraints generales del Sprint y no generan Story Points.
-
 
 #### 5.2.1.4. Development Evidence for Sprint Review
 
-La evidencia histórica de Sprint 1 se mantiene en el repositorio `landing-page`. Para TB1 se agregó una nueva mejora al Landing Page, integrada mediante Pull Request.
-
-<!-- !TODO -->
+El historial de desarrollo del Sprint 1 se encuentra documentado en el repositorio `landing-page`, donde se registran los cambios y avances realizados durante la implementación de la Landing Page de Rumbo. A continuación, se presenta el detalle de los commits realizados en dicho repositorio como evidencia del trabajo desarrollado durante el sprint.
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on |
 |---|---|---|---|---|---|
@@ -2636,67 +2603,71 @@ La evidencia histórica de Sprint 1 se mantiene en el repositorio `landing-page`
 
 #### 5.2.1.5. Execution Evidence for Sprint Review
 
-La evidencia de ejecución del **Sprint 1** se presenta mediante diez capturas de la versión actualizada de la **Landing Page de Rumbo** en **Desktop Web Browser**. Las imágenes registran tanto la propuesta de valor como las secciones informativas, la presentación de las pantallas del producto, los planes, las preguntas frecuentes y el equipo de la startup. Las capturas corresponden a la versión pública mostrada en **https://aipaca-upc.github.io/landing-page/** (repositorio: [AIpaca-UPC/landing-page](https://github.com/AIpaca-UPC/landing-page/)) y se incorporan como evidencia visual del alcance implementado, no como prueba de funcionamiento del backend.
+En esta sección se presentan las capturas de pantalla que evidencian el trabajo realizado durante el Sprint 1, incluyendo el desarrollo y despliegue de la primera versión de la Landing Page de Rumbo.
 
-**Internacionalización (i18n) — US33.** Las Figuras **5.S1-01** y **5.S1-02** muestran el mismo bloque principal de la Landing Page en **español** e **inglés**, respectivamente, con el selector de idioma disponible. En el código de la versión documentada se observa un mecanismo de internacionalización mediante `js/i18n.js` y recursos de traducción `assets/i18n/es.json` y `assets/i18n/en.json`; se usan claves `data-i18n` para actualizar el contenido y `localStorage` para conservar la selección de idioma. Esta evidencia se relaciona con **US33: Consultar el contenido en inglés o español** y con el requisito de **Internationalization (i18n)** del Final Project Statement, que establece como idiomas de referencia **English (en_US)** y **Latin American Spanish (es_419)**.
+**URL pública de la Landing Page:** https://aipaca-upc.github.io/landing-page/
 
-**Observación de conformidad con la rúbrica:** el Final Project Statement establece **inglés como idioma predeterminado**. Sin embargo, la implementación revisada de `AIpaca-UPC/landing-page` utiliza `DEFAULT_LANGUAGE = "es"` y claves de idioma `es`/`en`. Por tanto, las capturas acreditan la presentación bilingüe, pero **no permiten afirmar todavía el cumplimiento completo de la configuración inicial solicitada**; queda pendiente cambiar el idioma predeterminado a inglés y revisar la correspondencia de las configuraciones regionales `en_US`/`es_419`. No se modifica el código de la Landing Page desde este capítulo documental.
+**URL pública del Repositorio de la Landing Page:** https://github.com/AIpaca-UPC/landing-page
 
-##### Capturas de la Landing Page — Sprint 1
-
-<div align="center">
-  <img src="./assets/chapter5/landing-1.png" alt="Portada de la Landing Page de Rumbo en español (es): sección principal o Hero y selector de idioma." width="90%">
-  <p><em>Figura 5.S1-01. Portada de la Landing Page de Rumbo en español (es): sección principal o Hero y selector de idioma.</em></p>
-</div>
+### Landing Page
 
 <div align="center">
-  <img src="./assets/chapter5/landing-2.png" alt="Portada de la Landing Page de Rumbo en inglés (en): versión equivalente del Hero y selector de idioma." width="90%">
-  <p><em>Figura 5.S1-02. Portada de la Landing Page de Rumbo en inglés (en): versión equivalente del Hero y selector de idioma.</em></p>
+  <img src="./assets/chapter05/sprint1/execution-evidence/landing-1.png" alt="Portada de la Landing Page de Rumbo en español (es): sección principal o Hero y selector de idioma." width="90%">
 </div>
+
+<br>
 
 <div align="center">
-  <img src="./assets/chapter5/landing-3.png" alt="Secciones de beneficios del servicio y explicación de su funcionamiento." width="90%">
-  <p><em>Figura 5.S1-03. Secciones de beneficios del servicio y explicación de su funcionamiento.</em></p>
+  <img src="./assets/chapter05/sprint1/execution-evidence/landing-2.png" alt="Portada de la Landing Page de Rumbo en inglés (en): versión equivalente del Hero y selector de idioma." width="90%">
 </div>
+
+<br>
 
 <div align="center">
-  <img src="./assets/chapter5/landing-4.png" alt="Sección de demostración del producto: vista del panel principal de Rumbo." width="90%">
-  <p><em>Figura 5.S1-04. Sección de demostración del producto: vista del panel principal de Rumbo.</em></p>
+  <img src="./assets/chapter05/sprint1/execution-evidence/landing-3.png" alt="Secciones de beneficios del servicio y explicación de su funcionamiento." width="90%">
 </div>
+
+<br>
 
 <div align="center">
-  <img src="./assets/chapter5/landing-5.png" alt="Sección de demostración del producto: vista de seguimiento del viaje." width="90%">
-  <p><em>Figura 5.S1-05. Sección de demostración del producto: vista de seguimiento del viaje.</em></p>
+  <img src="./assets/chapter05/sprint1/execution-evidence/landing-4.png" alt="Sección de demostración del producto: vista del panel principal de Rumbo." width="90%">
 </div>
+
+<br>
 
 <div align="center">
-  <img src="./assets/chapter5/landing-6.png" alt="Sección de demostración del producto: vista de notificaciones." width="90%">
-  <p><em>Figura 5.S1-06. Sección de demostración del producto: vista de notificaciones.</em></p>
+  <img src="./assets/chapter05/sprint1/execution-evidence/landing-5.png" alt="Sección de demostración del producto: vista de seguimiento del viaje." width="90%">
 </div>
+
+<br>
 
 <div align="center">
-  <img src="./assets/chapter5/landing-7.png" alt="Sección de demostración del producto: vista de gestión de rutas." width="90%">
-  <p><em>Figura 5.S1-07. Sección de demostración del producto: vista de gestión de rutas.</em></p>
+  <img src="./assets/chapter05/sprint1/execution-evidence/landing-6.png" alt="Sección de demostración del producto: vista de notificaciones." width="90%">
 </div>
+
+<br>
 
 <div align="center">
-  <img src="./assets/chapter5/landing-8.png" alt="Sección de planes de suscripción e indicadores presentados en la Landing Page." width="90%">
-  <p><em>Figura 5.S1-08. Sección de planes de suscripción e indicadores presentados en la Landing Page.</em></p>
+  <img src="./assets/chapter05/sprint1/execution-evidence/landing-7.png" alt="Sección de demostración del producto: vista de gestión de rutas." width="90%">
 </div>
+
+<br>
 
 <div align="center">
-  <img src="./assets/chapter5/landing-9.png" alt="Preguntas frecuentes (FAQ), llamada a la acción (CTA) y pie de página." width="90%">
-  <p><em>Figura 5.S1-09. Preguntas frecuentes (FAQ), llamada a la acción (CTA) y pie de página.</em></p>
+  <img src="./assets/chapter05/sprint1/execution-evidence/landing-8.png" alt="Sección de planes de suscripción e indicadores presentados en la Landing Page." width="90%">
 </div>
+
+<br>
 
 <div align="center">
-  <img src="./assets/chapter5/landing-10.png" alt="Sección «Nuestro equipo» con la presentación de los integrantes." width="90%">
-  <p><em>Figura 5.S1-10. Sección «Nuestro equipo» con la presentación de los integrantes.</em></p>
+  <img src="./assets/chapter05/sprint1/execution-evidence/landing-9.png" alt="Preguntas frecuentes (FAQ), llamada a la acción (CTA) y pie de página." width="90%">
 </div>
 
-**Alcance de la evidencia:** las diez capturas corresponden a vistas de escritorio. Para completar los requisitos de **Execution Evidence for Sprint Review**, aún corresponde incorporar **una captura de la vista Mobile Web Browser** y **el enlace al video de navegación del Sprint**, de acuerdo con el Final Project Statement. Las capturas de demostración del frontend (Figuras 5.S1-04 a 5.S1-07) corresponden al carrusel informativo de la Landing Page y no sustituyen las evidencias de funcionamiento independiente de la Frontend Web Application del Sprint 2.
+<br>
 
-<!-- Pendiente: agregar captura de Landing Page Mobile Web Browser y enlace al video de navegación de Sprint 1. -->
+<div align="center">
+  <img src="./assets/chapter05/sprint1/execution-evidence/landing-10.png" alt="Sección «Nuestro equipo» con la presentación de los integrantes." width="90%">
+</div>
 
 #### 5.2.1.6. Services Documentation Evidence for Sprint Review
 
@@ -2704,39 +2675,47 @@ Sprint 1 no incluye Web Services. La Landing Page utiliza HTML, CSS y JavaScript
 
 #### 5.2.1.7. Software Deployment Evidence for Sprint Review
 
-La Landing Page continúa publicada mediante GitHub Pages. El PR #1 de TB1 fue integrado en `main`, por lo que la evidencia debe mostrar la versión actual y no capturas antiguas de AV1.
+La Landing Page de Rumbo fue publicada mediante el servicio **GitHub Pages**. Inicialmente, el desarrollo se realizó en una rama independiente, donde se implementaron las secciones y los componentes de la página. Posteriormente, se realizaron las correcciones correspondientes y los cambios fueron integrados a la rama principal `main` mediante un proceso de integración.
 
-<!-- PENDIENTE IMAGEN C5-S1-03: GitHub Pages / Actions o Settings mostrando el deployment vigente. -->
+Finalmente, se configuró GitHub Pages desde el apartado **Settings > Pages** del repositorio, seleccionando la rama `main` como fuente de publicación y la carpeta raíz (`/`) como directorio de despliegue. De esta manera, GitHub Pages se encargó de generar y publicar automáticamente la página web, permitiendo acceder a la Landing Page de Rumbo mediante una URL pública.
+
 <div align="center">
-  <img src="./assets/chapter5/landing-public-deploy.jpg" alt="Landing Page desplegada públicamente en Vercel" width="95%">
+  <img src="./assets/chapter05/sprint1/deployment-evidence/landing-page-deploy.png" alt="Landing Page desplegada en Github Pages" width="95%">
+</div>
+
+### Landing desplegada
+
+<div align="center">
+  <img src="./assets/chapter05/sprint1/deployment-evidence/landing-public-deploy.jpg" alt="Landing Page desplegada públicamente en Vercel" width="95%">
 </div>
 
 #### 5.2.1.8. Team Collaboration Insights during Sprint
 
-Para Sprint 1 deben insertarse capturas reales de GitHub y no gráficos recreados:
+En esta sección se presentan las evidencias de colaboración y participación de los integrantes del equipo durante el Sprint 1, tomando como referencia la actividad registrada en el repositorio landing-page de GitHub. Para ello, se incluyen las visualizaciones de contribuciones (Contributors), el historial de integración de cambios mediante Pull Requests y la estructura de desarrollo de las ramas (Network). Estas evidencias permiten observar la participación de los integrantes y el trabajo colaborativo realizado durante el desarrollo de la Landing Page de Rumbo.
 
-- Commits: https://github.com/AIpaca-UPC/landing-page/commits/main/
-- Contributors: https://github.com/AIpaca-UPC/landing-page/graphs/contributors
-- Network: https://github.com/AIpaca-UPC/landing-page/network
-- Pull Request TB1 de mejora: https://github.com/AIpaca-UPC/landing-page/pull/1
+### Commits
 
-<!-- PENDIENTE IMAGEN C5-S1-05: Commits de landing-page. -->
-<!-- PENDIENTE IMAGEN C5-S1-06: Contributors de landing-page. -->
-<!-- PENDIENTE IMAGEN C5-S1-07: Network o PR #1 mostrando la integración de la mejora. -->
+<div align="center">
+  <img src="./assets/chapter05/sprint1/insights/commits.png" alt="Commits del Repositorio de la Landing Page" width="95%">
+</div>
+
+### Contributors
+
+<div align="center">
+  <img src="./assets/chapter05/sprint1/insights/contributors.png" alt="Contributors del Repositorio de la Landing Page" width="95%">
+</div>
+
+### Pulse
+
+<div align="center">
+  <img src="./assets/chapter05/sprint1/insights/pulse.png" alt="Pulse del Repositorio del Landing Page" width="95%">
+</div>
 
 ### 5.2.2. Sprint 2
 
 Sprint 2 corresponde a la primera versión integrada de la **Frontend Web Application**. El producto se implementa como SPA Vue, organizado por Bounded Contexts y con persistencia emulada. El Sprint no incorpora Web Services reales con ASP.NET Core.
 
 Los Bounded Contexts implementados en este Sprint mantienen trazabilidad con el **Design-Level Event Storming documentado en la sección 4.6.1**, cuyo tablero colaborativo se encuentra en Miro y cuyas exportaciones visuales evidencian el refinamiento del dominio previo a la implementación.
-
-Los aspectos implementados y visibles en el repositorio son:
-
-- Vehicle & Credential Management.
-- Profiles & Relationship Management.
-- Route & Trip Planning.
-- Alerting & Incident Management.
-- Subscriptions & Billing.
 
 #### 5.2.2.1. Sprint Planning 2
 
@@ -3026,7 +3005,7 @@ La matriz LACX refleja la distribución de responsabilidades establecida para el
 El Sprint Backlog 3 presenta las historias de usuario seleccionadas para el sprint y las tareas asociadas a cada una, detallando el trabajo necesario para alcanzar el Sprint Goal establecido durante el Sprint Planning.
 
 **Sprint Board público:** https://aipaca.atlassian.net/jira/software/projects/RMW/boards/1/backlog
-![alt text](image-8.png)
+![alt text](assets/report-images/image-8.png)
 
 <table>
   <thead>
@@ -3184,11 +3163,11 @@ En primer lugar, se presentan las nuevas secciones implementadas en la Landing P
 
 ### Sección About-the-Product
 
-![alt text](image-32.png)
+![alt text](assets/report-images/image-32.png)
 
 ### Sección About-the-Team
 
-![alt text](image-57.png)
+![alt text](assets/report-images/image-57.png)
 
 <br>
 
@@ -3200,59 +3179,59 @@ En segundo lugar, se presentan las capturas de las nuevas interfaces de la aplic
 
 ### Login temporal
 
-![alt text](image-9.png)
+![alt text](assets/report-images/image-9.png)
 
 ### Rumbo: Conductores
 
 #### Dashboard
 
-![alt text](image-10.png)
+![alt text](assets/report-images/image-10.png)
 
 #### Estudiantes
 
-![alt text](image-11.png)
+![alt text](assets/report-images/image-11.png)
 
 #### Vehiculos
 
-![alt text](image-12.png)
+![alt text](assets/report-images/image-12.png)
 
 #### Rutas
 
-![alt text](image-13.png)
+![alt text](assets/report-images/image-13.png)
 
 #### Notificaciones
 
-![alt text](image-14.png)
+![alt text](assets/report-images/image-14.png)
 
 #### Plan y facturación
 
-![alt text](image-15.png)
+![alt text](assets/report-images/image-15.png)
 
-![alt text](image-16.png)
+![alt text](assets/report-images/image-16.png)
 
 #### Viajes
 
-![alt text](image-17.png)
+![alt text](assets/report-images/image-17.png)
 
 ### Rumbo: Tutores
 
-![alt text](image-18.png)
+![alt text](assets/report-images/image-18.png)
 
 #### Perfiles de Estudiante
 
-![alt text](image-19.png)
+![alt text](assets/report-images/image-19.png)
 
 #### Información del Vehiculo de movilidad
 
-![alt text](image-21.png)
+![alt text](assets/report-images/image-21.png)
 
 #### Notificaciones
 
-![alt text](image-22.png)
+![alt text](assets/report-images/image-22.png)
 
 #### Viaje Actual
 
-![alt text](image-20.png)
+![alt text](assets/report-images/image-20.png)
 
 <br>
 
@@ -3262,39 +3241,39 @@ Por último, se presenta Scalar, donde se documentan todos los endpoints impleme
 
 **URL pública del Repositorio de los Web Services:** https://github.com/AIpaca-UPC/web-applications-web-service
 
-![alt text](image-23.png)
+![alt text](assets/report-images/image-23.png)
 
 ### Vehicles
 
-![alt text](image-24.png)
+![alt text](assets/report-images/image-24.png)
 
 ### Plans
 
-![alt text](image-25.png)
+![alt text](assets/report-images/image-25.png)
 
 ### Subscriptions
 
-![alt text](image-26.png)
+![alt text](assets/report-images/image-26.png)
 
 ### Routes
 
-![alt text](image-27.png)
+![alt text](assets/report-images/image-27.png)
 
 ### Data Deletion Requests
 
-![alt text](image-28.png)
+![alt text](assets/report-images/image-28.png)
 
 ### Profiles 
 
-![alt text](image-29.png)
+![alt text](assets/report-images/image-29.png)
 
 ### Students
 
-![alt text](image-30.png)
+![alt text](assets/report-images/image-30.png)
 
 ### Notifications
 
-![alt text](image-31.png)
+![alt text](assets/report-images/image-31.png)
 
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
@@ -3303,7 +3282,7 @@ Dado que durante el Sprint 3 se desplegó el backend de Rumbo mediante Web Servi
 
 ### Vehicles 
 
-![alt text](image-24.png)
+![alt text](assets/report-images/image-24.png)
 
 <table>
     <thead>
@@ -4079,15 +4058,15 @@ La base de datos del proyecto fue desplegada en AWS utilizando MySQL, configuran
 Se configuraron los datos de conexión correspondientes, como el host, puerto, nombre de la base de datos y credenciales de acceso. Esta configuración permitió que la aplicación backend pudiera conectarse a la base de datos desplegada y realizar las operaciones de persistencia necesarias.
 
 
-![alt text](image-52.png)
+![alt text](assets/report-images/image-52.png)
 
-![alt text](image-53.png)
+![alt text](assets/report-images/image-53.png)
 
-![alt text](image-54.png)
+![alt text](assets/report-images/image-54.png)
 
-![alt text](image-55.png)
+![alt text](assets/report-images/image-55.png)
 
-![alt text](image-56.png)
+![alt text](assets/report-images/image-56.png)
 
 
 ### Backend Deployment on Render
@@ -4096,16 +4075,16 @@ El backend de Rumbo fue desplegado en Render, utilizando el repositorio del proy
 
 Asimismo, se configuraron las variables de entorno requeridas para establecer la conexión con la base de datos MySQL alojada en AWS. De esta manera, el backend puede acceder a la base de datos de forma remota y gestionar las operaciones correspondientes a los distintos bounded contexts del sistema.
 
-![alt text](image-50.png)
+![alt text](assets/report-images/image-50.png)
 
-![alt text](image-51.png)
+![alt text](assets/report-images/image-51.png)
 
 
 ### Deployed Services
 
 Una vez completado el despliegue, se verificó que los servicios estuvieran disponibles y que el backend pudiera comunicarse correctamente con la base de datos. La arquitectura de despliegue quedó distribuida de la siguiente manera:
 
-![alt text](image-49.png)
+![alt text](assets/report-images/image-49.png)
 
 Finalmente, se verificó la disponibilidad de los endpoints mediante la documentación interactiva de la API, generada con Scalar, lo que permitió consultar las operaciones implementadas y comprobar el acceso a los servicios backend desplegados.
 
@@ -4113,14 +4092,7 @@ Finalmente, se verificó la disponibilidad de los endpoints mediante la document
 
 A continuación, se presentan las evidencias de los servicios desplegados en las plataformas correspondientes, incluyendo la instancia de base de datos MySQL alojada en AWS y la aplicación backend publicada en Render. Asimismo, se muestra la documentación de los Web Services mediante Swagger/Scalar, desde donde es posible visualizar los endpoints disponibles y consultar sus operaciones.
 
-<div align="center">
-  <img src="./assets/chapter5/deployed-services.png" alt="Servicios desplegados de Rumbo" width="95%">
-</div>
-
-<div align="center">
-  <img src="./assets/chapter5/backend-swagger.png" alt="Documentación de los Web Services de Rumbo" width="95%">
-</div>
-
+![holi](image-10.png)
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 
@@ -4134,16 +4106,16 @@ El repositorio Frontend Web Application contiene la implementación de la plataf
 
 **Resumen de actividad (Pulse)**
 
-![alt text](image-34.png)
+![alt text](assets/report-images/image-34.png)
 
 **Colaboradores (Contributors)**
 
-![alt text](image-35.png)
-![alt text](image-37.png)
+![alt text](assets/report-images/image-35.png)
+![alt text](assets/report-images/image-37.png)
 
 **Gráfico de red (Network Graph)**
 
-![alt text](image-38.png)
+![alt text](assets/report-images/image-38.png)
 
 **Web Services**
 
@@ -4151,16 +4123,16 @@ El repositorio Web Services contiene la implementación del backend utilizando A
 
 **Resumen de actividad (Pulse)**
 
-![alt text](image-39.png)
+![alt text](assets/report-images/image-39.png)
 
 **Colaboradores (Contributors)**
 
-![alt text](image-40.png)
-![alt text](image-42.png)
+![alt text](assets/report-images/image-40.png)
+![alt text](assets/report-images/image-42.png)
 
 **Gráfico de red (Network Graph)**
 
-![alt text](image-43.png)
+![alt text](assets/report-images/image-43.png)
 
 <br>
 
@@ -4170,15 +4142,1366 @@ El repositorio Landing Page complementa la aplicación principal mediante la pre
 
 **Pulse**
 
-![alt text](image-45.png)
+![alt text](assets/report-images/image-45.png)
 
 **Colaboradores (Contributors)**
 
-![alt text](image-46.png)
+![alt text](assets/report-images/image-46.png)
 
 **Network**
 
+![alt text](assets/report-images/image-48.png)
+
+### 5.2.4. Sprint 4
+
+El Sprint 4 de Rumbo toma como punto de partida los avances desarrollados durante el Sprint 3, en el cual se avanzó en la implementación de los Web Services y su integración con la Frontend Web Application. El alcance de esta última iteración contempla completar las funcionalidades pendientes, fortalecer la integración entre los distintos Bounded Contexts y consolidar la versión final del producto. Asimismo, se consideran las observaciones recibidas durante el AV2 para mejorar la experiencia de usuario, la documentación y la integración de la Landing Page con la aplicación web.
+
+#### 5.2.4.1. Sprint Planning 4
+
+Para el Sprint 4 se plantea como objetivo completar la implementación de Rumbo, priorizando la autenticación de usuarios, la planificación de rutas, la ejecución de viajes y la comunicación entre conductores y tutores. Se contempla completar la integración de los demás módulos con los Web Services propios, utilizando ASP.NET Core, Entity Framework Core y MySQL.
+
+<table>
+  <tbody>
+    <tr><th>Sprint #</th><td>Sprint 4</td></tr>
+    <tr><th colspan="2">Sprint Planning Background</th></tr>
+    <tr><td colspan="2">Finalización de Rumbo, integración de los Bounded Contexts, corrección de los hallazgos del AV2 y consolidación de la Landing Page, Frontend Web Application y Web Services.</td></tr>
+    <tr><th>Date</th><td>25/11/2026</td></tr>
+    <tr><th>Time</th><td>17:00 - 19:00</td></tr>
+    <tr><th>Location</th><td>Virtual, Google Meet</td></tr>
+    <tr><th>Prepared By</th><td>Barrientos Quispe, Marcelo</td></tr>
+    <tr><th>Attendees (to planning meeting)</th><td>Geronimo Puma, Kevin Joel / Lino Quispe, Leonardo Miguel / Meza Soza, Alexandra Yamile</td></tr>
+    <tr><th>Sprint 3 Review Summary</th><td>Durante el Sprint 3 se avanzó en la implementación de los Web Services y en su integración con la aplicación web. Se incorporaron los videos About-the-Product y About-the-Team en la Landing Page. Quedaron pendientes funcionalidades de autenticación, ejecución de viajes e integración de los componentes.</td></tr>
+    <tr><th>Sprint 3 Retrospective Summary</th><td>Las observaciones recibidas durante el AV2 señalan la necesidad de completar las evidencias de colaboración, las entrevistas de validación y la evaluación heurística, así como mejorar la integración de la Landing Page con la aplicación web. Para el Sprint 4 se propone priorizar la verificación de los flujos funcionales completos.</td></tr>
+    <tr><th colspan="2">Sprint Goal &amp; User Stories</th></tr>
+    <tr><th>Sprint 4 Goal</th><td><strong>Our focus is on</strong> completing Rumbo’s web platform by integrating user authentication, route planning, trip execution, student management, vehicles, subscriptions and notifications through its own web services. <strong>We believe it delivers</strong> an organized daily operation for school transport drivers and timely information for authorized parents and tutors. <strong>This will be confirmed when</strong> a driver can access the application from the Landing Page, authenticate, publish a route and complete a trip, and an authorized tutor can follow the student’s journey using data persisted by the Web Services.</td></tr>
+    <tr><th>Sprint 4 Velocity</th><td>Por determinar</td></tr>
+    <tr><th>Sum of Story Points</th><td>Por confirmar</td></tr>
+  </tbody>
+</table>
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+La matriz LACX presenta la distribución de responsabilidades para el Sprint 4, tomando como referencia los Bounded Contexts trabajados durante los sprints anteriores. Marcelo Barrientos asume Identity & Access Management y Trip Execution & Monitoring, además de Vehicle & Credential Management. Leonardo Lino mantiene Route & Schedule Management. Los demás integrantes conservan sus responsabilidades anteriores.
+
+<table>
+<thead>
+<tr>
+<th>Team Member (Last Name, First Name)</th>
+<th>GitHub Username</th>
+<th>IAM<br>Leader (L) / Collaborator (C)</th>
+<th>Routes<br>Leader (L) / Collaborator (C)</th>
+<th>Trips<br>Leader (L) / Collaborator (C)</th>
+<th>Vehicles<br>Leader (L) / Collaborator (C)</th>
+<th>Students<br>Leader (L) / Collaborator (C)</th>
+<th>Billing<br>Leader (L) / Collaborator (C)</th>
+<th>Alerting &amp; Incident<br>Leader (L) / Collaborator (C)</th>
+</tr>
+</thead>
+<tbody>
+    <tr><td>Barrientos Quispe, Marcelo</td><td>MarceloBarrientosQ</td><td>L</td><td>—</td><td>L</td><td>L</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>Geronimo Puma, Kevin Joel</td><td>qebim18</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>L</td><td>—</td></tr>
+    <tr><td>Lino Quispe, Leonardo Miguel</td><td>linolw</td><td>—</td><td>L</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>Meza Soza, Alexandra Yamile</td><td>AlexandraYMS</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>L</td></tr>
+</tbody>
+</table>
+
+#### 5.2.4.3. Sprint Backlog 4
+
+El Sprint Backlog 4 presenta las historias de usuario y tareas propuestas para la última iteración del proyecto. Se consideran las actividades pendientes del Sprint 3, las funcionalidades restantes, la integración de los Bounded Contexts y las mejoras derivadas de la validación. Las nuevas estimaciones, identificadores y asignaciones generales se encuentran sujetos al refinamiento del Sprint Board.
+
+**Sprint Board público:** https://aipaca.atlassian.net/jira/software/projects/RMW/boards/1/backlog
+
+<div align="center">
+  <img src="./assets//chapter05/sprint4/sprint4-backlog.png" alt="Sprint 4 Backlog en Trello" width="95%">
+</div>
+
+<table>
+  <thead>
+    <tr><th>Sprint #</th><th colspan="7">Sprint 4</th></tr>
+    <tr><th colspan="2">User Story</th><th colspan="6">Work-Item / Task</th></tr>
+    <tr><th>Story Id</th><th>Story Title</th><th>Task Id</th><th>Task Title</th><th>Task Description</th><th>Estimation (Hours)</th><th>Assigned To</th><th>Status (To-do / In-Process / To-Review / Done)</th></tr>
+  </thead>
+  <tbody>
+    <tr><td rowspan="2">US01</td><td rowspan="2">Registrar cuenta de conductor</td><td>T110</td><td>Implementar el registro de conductores</td><td>Registrar cuentas de conductor y vincularlas con Profiles.</td><td>—</td><td>Marcelo Barrientos</td><td>To-do</td></tr>
+    <tr><td>T111</td><td>Implementar el formulario de registro</td><td>Conectar el formulario del conductor en Vue con los Web Services propios.</td><td>—</td><td>Marcelo Barrientos</td><td>To-do</td></tr>
+    <tr><td rowspan="2">US03</td><td rowspan="2">Registrar cuenta de padre o tutor</td><td>T112</td><td>Implementar el registro de tutores</td><td>Registrar cuentas de tutor y vincularlas con el perfil correspondiente.</td><td>—</td><td>Marcelo Barrientos</td><td>To-do</td></tr>
+    <tr><td>T113</td><td>Integrar el formulario de registro del tutor</td><td>Permitir el registro desde la Frontend Web Application.</td><td>—</td><td>Marcelo Barrientos</td><td>To-do</td></tr>
+    <tr><td rowspan="2">US04</td><td rowspan="2">Iniciar sesión según rol</td><td>T114</td><td>Implementar el inicio de sesión</td><td>Validar credenciales y generar el token JWT.</td><td>—</td><td>Marcelo Barrientos</td><td>To-do</td></tr>
+    <tr><td>T115</td><td>Integrar la autenticación en Vue</td><td>Gestionar la sesión y dirigir al usuario a las vistas correspondientes a su rol.</td><td>—</td><td>Marcelo Barrientos</td><td>To-do</td></tr>
+    <tr><td>US05</td><td>Recuperar acceso a la cuenta</td><td>T116</td><td>Implementar recuperación de cuenta</td><td>Implementar un mecanismo seguro de recuperación y actualización de contraseña.</td><td>—</td><td>Marcelo Barrientos</td><td>To-do</td></tr>
+    <tr><td rowspan="2">TS02</td><td rowspan="2">Autenticación y autorización con JWT y RBAC</td><td>T117</td><td>Construir el contexto Identity &amp; Access Management</td><td>Modelar cuentas en el dominio, persistirlas mediante Entity Framework Core e implementar los servicios y controladores REST de autenticación.</td><td>—</td><td>Marcelo Barrientos</td><td>To-do</td></tr>
+    <tr><td>T118</td><td>Proteger los Web Services</td><td>Restringir el acceso a los recursos según el rol y la identidad del usuario mediante JWT.</td><td>—</td><td>Marcelo Barrientos</td><td>To-do</td></tr>
+    <tr><td>US10</td><td>Crear una ruta con sus paradas</td><td>T119</td><td>Integrar la identidad del conductor con Routes</td><td>Asociar las rutas con el perfil autenticado del conductor, evitando el ingreso manual de su identidad.</td><td>—</td><td>Leonardo Lino</td><td>To-do</td></tr>
+    <tr><td>US12</td><td>Asignar estudiantes a una ruta</td><td>T120</td><td>Validar estudiantes autorizados</td><td>Comprobar las relaciones de autorización y afiliación antes de asignar estudiantes.</td><td>—</td><td>Leonardo Lino</td><td>To-do</td></tr>
+    <tr><td>US13</td><td>Publicar una ruta</td><td>T121</td><td>Validar la publicación de rutas</td><td>Comprobar paradas, horarios, vehículo y estudiantes antes de publicar.</td><td>—</td><td>Leonardo Lino</td><td>To-do</td></tr>
+    <tr><td>US14</td><td>Modificar una ruta publicada</td><td>T54</td><td>Viaje en curso con la configuración original</td><td>Probar que un viaje en curso conserva su configuración original.</td><td>2</td><td>Leonardo Lino</td><td>To-Review</td></tr>
+    <tr><td>TS04</td><td>Integración con servicio de mapas para direcciones de paradas</td><td>T122</td><td>Validar las direcciones de las paradas</td><td>Integrar un servicio para validar y normalizar las direcciones de las paradas.</td><td>—</td><td>Leonardo Lino</td><td>To-do</td></tr>
+    <tr><td rowspan="2">TS01</td><td rowspan="2">Endpoints del RESTful API para viajes y hitos</td><td>T123</td><td>Completar Trip Execution &amp; Monitoring</td><td>Completar el agregado Trip, sus paradas y pasajeros, servicios, repositorios y controladores REST.</td><td>—</td><td>Marcelo Barrientos</td><td>To-do</td></tr>
+    <tr><td>T124</td><td>Integrar Trips en la aplicación web</td><td>Conectar las vistas de viajes del conductor y del tutor con los servicios propios.</td><td>—</td><td>Marcelo Barrientos</td><td>To-do</td></tr>
+    <tr><td>US15</td><td>Programar el viaje de la jornada</td><td>T125</td><td>Integrar la programación de viajes con Routes</td><td>Generar viajes a partir de rutas publicadas y estudiantes asignados.</td><td>—</td><td>Marcelo Barrientos</td><td>To-do</td></tr>
+    <tr><td>US18</td><td>Iniciar el viaje</td><td>T126</td><td>Validar las condiciones de inicio del viaje</td><td>Permitir el inicio del recorrido únicamente si está correctamente configurado.</td><td>—</td><td>Marcelo Barrientos</td><td>To-do</td></tr>
+    <tr><td>US19</td><td>Registrar los hitos de una parada</td><td>T61</td><td>Registrar el recojo no realizado</td><td>Registrar el recojo no realizado de un pasajero.</td><td>3</td><td>Marcelo Barrientos</td><td>To-do</td></tr>
+    <tr><td>US16</td><td>Reportar la ausencia del estudiante</td><td>T65</td><td>Implementar el reporte de ausencia</td><td>Permitir al tutor reportar la ausencia desde «Viaje actual».</td><td>4</td><td>Marcelo Barrientos</td><td>To-do</td></tr>
+    <tr><td>US17</td><td>Cancelar un viaje</td><td>T67</td><td>Implementar el diálogo de cancelación</td><td>Agregar el diálogo de cancelación en la vista del conductor.</td><td>3</td><td>Marcelo Barrientos</td><td>To-do</td></tr>
+    <tr><td>US22</td><td>Completar el viaje</td><td>T127</td><td>Validar la finalización del recorrido</td><td>Comprobar las condiciones para finalizar el viaje y persistir su estado.</td><td>—</td><td>Marcelo Barrientos</td><td>To-do</td></tr>
+    <tr><td>US26</td><td>Consultar el estado actual del traslado</td><td>T128</td><td>Integrar el seguimiento del tutor</td><td>Permitir a tutores consultar los viajes de estudiantes autorizados.</td><td>—</td><td>Marcelo Barrientos</td><td>To-do</td></tr>
+    <tr><td>TS08</td><td>Persistencia consistente del estado y eventos del viaje</td><td>T129</td><td>Validar la persistencia de los viajes</td><td>Comprobar la persistencia de viajes, paradas, pasajeros y estados en MySQL.</td><td>—</td><td>Marcelo Barrientos</td><td>To-do</td></tr>
+    <tr><td>US06</td><td>Registrar estudiante y vincularse como tutor</td><td>T130</td><td>Integrar Profiles con la identidad del usuario</td><td>Verificar la vinculación de estudiantes con los perfiles correspondientes y la autenticación.</td><td>—</td><td>Alejandro Díaz</td><td>To-do</td></tr>
+    <tr><td>US07</td><td>Autorizar o revocar a otro tutor</td><td>T131</td><td>Validar las relaciones de autorización</td><td>Comprobar la autorización y revocación del acceso a la información de estudiantes.</td><td>—</td><td>Alejandro Díaz</td><td>To-do</td></tr>
+    <tr><td>US02</td><td>Registrar vehículo y credenciales del servicio</td><td>T132</td><td>Completar la integración de Vehicles</td><td>Verificar las operaciones de gestión de vehículos y credenciales mediante los Web Services.</td><td>—</td><td>Marcelo Barrientos</td><td>To-do</td></tr>
+    <tr><td>TS05</td><td>Integración con el servicio de verificación de credenciales</td><td>T133</td><td>Completar la verificación de credenciales</td><td>Revisar el mecanismo de verificación y diferenciar estado operativo y documental.</td><td>—</td><td>Marcelo Barrientos</td><td>To-do</td></tr>
+    <tr><td>US09</td><td>Activar la suscripción del conductor</td><td>T134</td><td>Verificar la integración de Subscriptions &amp; Billing</td><td>Comprobar consulta de planes, activación de suscripciones y vigencia mediante el backend propio.</td><td>—</td><td>Kevin Geronimo</td><td>To-Review</td></tr>
+    <tr><td>US25</td><td>Resolver una incidencia</td><td>T79</td><td>Implementar la acción de resolver</td><td>Agregar la acción Resolver en la aplicación web.</td><td>3</td><td>Alexandra Meza</td><td>To-do</td></tr>
+    <tr><td>US28</td><td>Recibir avisos de los eventos relevantes</td><td>T82</td><td>Enviar avisos por un proveedor externo</td><td>Enviar avisos mediante un proveedor externo (TS03).</td><td>5</td><td>Alexandra Meza</td><td>To-do</td></tr>
+    <tr><td>US23</td><td>Registrar un retraso</td><td>T135</td><td>Integrar retrasos con Trip Execution</td><td>Vincular retrasos e incidencias al viaje correspondiente y comprobar su comunicación a tutores.</td><td>—</td><td>Alexandra Meza</td><td>To-do</td></tr>
+    <tr><td>US32</td><td>Identificar los beneficios de mi segmento e ingresar a Rumbo</td><td>T136</td><td>Integrar Landing Page y Web Application</td><td>Actualizar los accesos de la Landing Page para dirigir a los usuarios a la aplicación web desplegada.</td><td>—</td><td>Por confirmar</td><td>To-do</td></tr>
+    <tr><td>TS06</td><td>Documentación del RESTful API con OpenAPI</td><td>T137</td><td>Actualizar la documentación de los Web Services</td><td>Documentar los endpoints de la versión final mediante OpenAPI y Scalar.</td><td>—</td><td>Equipo AIpaca</td><td>To-do</td></tr>
+    <tr><td rowspan="6">N/A</td><td rowspan="6">Tareas generales del Sprint</td><td>T138</td><td>Corregir los hallazgos de la evaluación heurística</td><td>Atender problemas de usabilidad, accesibilidad y arquitectura de información identificados en AV2.</td><td>—</td><td>Equipo AIpaca</td><td>To-do</td></tr>
+    <tr><td>T139</td><td>Completar las entrevistas de validación</td><td>Realizar las entrevistas requeridas y registrar sus hallazgos.</td><td>—</td><td>Equipo AIpaca</td><td>To-do</td></tr>
+    <tr><td>T140</td><td>Desplegar la versión final de Rumbo</td><td>Publicar las versiones finales de Landing Page, Frontend Web Application y Web Services.</td><td>—</td><td>Equipo AIpaca</td><td>To-do</td></tr>
+    <tr><td>T141</td><td>Validar la integración de los componentes</td><td>Comprobar los flujos funcionales de conductor y tutor y su persistencia en MySQL.</td><td>—</td><td>Equipo AIpaca</td><td>To-do</td></tr>
+    <tr><td>T142</td><td>Completar el Final Project Report</td><td>Actualizar el informe y corregir las observaciones del AV2.</td><td>—</td><td>Equipo AIpaca</td><td>In-Process</td></tr>
+    <tr><td>T143</td><td>Preparar los entregables finales</td><td>Elaborar la presentación final, el video de exposición y los documentos solicitados para TB2.</td><td>—</td><td>Equipo AIpaca</td><td>To-do</td></tr>
+  </tbody>
+</table>
+
+<br>
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+En esta sección se registrarán las contribuciones realizadas durante el Sprint 4 en los repositorios de la Landing Page, Frontend Web Application y Web Services.
+
+### Repositorio Landing Page
+
+| Repository              | Branch | Commit Id | Commit Message                                      | Commit Message Body / alcance                                                                              | Committed on |
+| ----------------------- | ------ | --------- | --------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ------------ |
+| AIpaca-UPC/landing-page | main   | `d58eb36` | fix: simplify landing authentication CTA            | Simplificación de los botones de llamada a la acción relacionados con la autenticación en la Landing Page. | 04/12/2026   |
+| AIpaca-UPC/landing-page | main   | `e621c78` | Merge branch 'feature/about-team-video'             | Integración de la sección de presentación del equipo mediante un video en la Landing Page.                 | 04/12/2026   |
+| AIpaca-UPC/landing-page | main   | `444839a` | fix: improve landing navigation and add legal pages | Mejoras en la navegación de la Landing Page e incorporación de las páginas legales.                        | 04/12/2026   |
+
+### Repositorio Frontend Web Application
+
+| Repository                          | Branch | Commit Id  | Commit Message                                                                       | Commit Message Body / alcance                                                                              | Committed on |
+| ----------------------------------- | ------ | ---------- | ------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------- | ------------ |
+| AIpaca-UPC/web-applications-web-app | main   | `63b126e`  | docs(frontend): add DDD class diagram                                                | Incorporación del diagrama de clases DDD para documentar la estructura del frontend.                       | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-app | main   | `d44a7079` | docs(frontend): update architecture and application documentation                    | Actualización de la documentación de arquitectura y de la aplicación frontend.                             | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-app | main   | `a41f649`  | fix(billing): remove obsolete MockAPI confirmation message                           | Eliminación de un mensaje de confirmación obsoleto relacionado con MockAPI en el módulo de facturación.    | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-app | main   | `f716da9`  | feat(trips): implement trip generation from published routes                         | Implementación de la generación de viajes a partir de rutas publicadas.                                    | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-app | main   | `f334fff`  | feat(alerting): implement incident and delay management views                        | Implementación de las vistas para la gestión de incidencias y retrasos.                                    | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-app | main   | `cc9e94f`  | feat(profiles): implement student data deletion request                              | Implementación de la solicitud de eliminación de datos de estudiantes.                                     | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-app | main   | `2c83287`  | feat(i18n): add translations for TB2 features                                        | Incorporación de traducciones para las funcionalidades desarrolladas durante el TB2.                       | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-app | main   | `8ef23b9`  | Merge pull request #33 from Alpaca-UPC/develop                                       | Integración de los cambios de la rama develop.                                                             | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-app | main   | `02c8410`  | fix(iam): import the profiles facade the registration relies on                      | Corrección de la importación de la fachada de perfiles requerida durante el registro de usuarios.          | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-app | main   | `5305f15`  | Merge pull request #32 from Alpaca-UPC/develop                                       | Integración de los cambios de la rama develop.                                                             | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-app | main   | `b0bf491`  | feat(iam): register accounts together with their profile                             | Implementación del registro conjunto de cuentas de usuario y sus respectivos perfiles.                     | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-app | main   | `d25495d`  | Merge pull request #31 from Alpaca-UPC/develop                                       | Integración de los cambios de la rama develop.                                                             | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-app | main   | `929f932`  | fix(platform): point production at the platform and register the theme once          | Corrección de la configuración de producción para utilizar la plataforma y registrar el tema una sola vez. | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-app | main   | `8f2ded8`  | Merge pull request #30 from Alpaca-UPC/develop                                       | Integración de los cambios de la rama develop.                                                             | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-app | main   | `1f437a1`  | feat(platform): consume profiles, relationships and alerting from the platform       | Integración del consumo de perfiles, relaciones y funcionalidades de alertas desde la plataforma.          | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-app | main   | `7383835`  | Merge pull request #29 from Alpaca-UPC/develop                                       | Integración de los cambios de la rama develop.                                                             | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-app | main   | `df476d6`  | feat(iam): add sign-in and carry the session into the access profile                 | Implementación del inicio de sesión y transferencia de la sesión al perfil de acceso.                      | 03/12/2026   |
+| AIpaca-UPC/web-applications-web-app | main   | `8dcba3b`  | Merge pull request #28 from Alpaca-UPC/feature/subscriptions-and-billing             | Integración de las funcionalidades de suscripciones y facturación.                                         | 03/12/2026   |
+| AIpaca-UPC/web-applications-web-app | main   | `fcb2e81`  | Merge remote-tracking branch 'origin/develop' into feature/subscriptions-and-billing | Sincronización de la rama develop con la rama feature/subscriptions-and-billing.                           | 03/12/2026   |
+
+### Repositorio Web Services
+
+| Repository                              | Branch | Commit Id | Commit Message                                                                    | Commit Message Body / alcance                                                                                            | Committed on |
+| --------------------------------------- | ------ | --------- | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ | ------------ |
+| AIpaca-UPC/web-applications-web-service | master | `df715be` | docs(backend): add DDD class diagram                                              | Incorporación del diagrama de clases DDD para documentar la estructura del backend.                                      | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-service | master | `200f7c9` | docs(backend): update architecture and API documentation                          | Actualización de la documentación de arquitectura y de la API del backend.                                               | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-service | master | `c0210c7` | fix(profiles): validate student data deletion requests                            | Incorporación de validaciones para las solicitudes de eliminación de datos de estudiantes.                               | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-service | master | `0f9aa3f` | fix(iam): register request authorization middleware                               | Corrección e incorporación del middleware de autorización para las solicitudes de registro.                              | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-service | master | `2d13b1f` | fix(alerting): correct notification identifier lookup                             | Corrección de la búsqueda del identificador de las notificaciones en el módulo de alertas.                               | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-service | master | `e74679b` | feat(profiles): implement student information updates                             | Implementación de la actualización de información de los estudiantes.                                                    | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-service | master | `ea5e21f` | feat(profiles): implement profile contact information updates                     | Implementación de la actualización de la información de contacto de los perfiles.                                        | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-service | master | `d377dc8` | Merge pull request #19 from Alpaca-UPC/develop                                    | Integración de los cambios de la rama develop.                                                                           | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-service | master | `166c232` | Merge pull request #18 from Alpaca-UPC/feature/trip-execution-and-identity-access | Integración de las funcionalidades de ejecución de viajes y gestión de identidad y acceso.                               | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-service | master | `7aef78a` | feat(alerting): add incidents and delays with the students they concern           | Implementación de incidentes y retrasos asociados a los estudiantes involucrados.                                        | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-service | master | `2dcc620` | feat(profiles): list profiles and manage tutor-student authorizations             | Implementación del listado de perfiles y la gestión de autorizaciones entre tutores y estudiantes.                       | 04/12/2026   |
+| AIpaca-UPC/web-applications-web-service | master | `5daa222` | Merge pull request #17 from Alpaca-UPC/develop                                    | Integración de los cambios de la rama develop.                                                                           | 03/12/2026   |
+| AIpaca-UPC/web-applications-web-service | master | `f02b745` | Merge pull request #16 from Alpaca-UPC/feature/trip-execution-and-identity-access | Integración de las funcionalidades de ejecución de viajes y gestión de identidad y acceso.                               | 03/12/2026   |
+| AIpaca-UPC/web-applications-web-service | master | `f94cf35` | feat(vehicles): improved vehicle bounded context                                  | Mejoras en la estructura y funcionalidades del bounded context de vehículos.                                             | 03/12/2026   |
+| AIpaca-UPC/web-applications-web-service | master | `2d8be22` | chore(db): add migration for trips, stops, passengers and users                   | Incorporación de migraciones de base de datos para viajes, paradas, pasajeros y usuarios.                                | 03/12/2026   |
+| AIpaca-UPC/web-applications-web-service | master | `faa319c` | feat(platform): register the trip and identity bounded contexts                   | Registro e integración de los bounded contexts de viajes e identidad en la plataforma.                                   | 03/12/2026   |
+| AIpaca-UPC/web-applications-web-service | master | `79215d9` | feat(iam): add identity and access management bounded context                     | Implementación del bounded context de gestión de identidad y acceso (IAM).                                               | 03/12/2026   |
+| AIpaca-UPC/web-applications-web-service | master | `e386876` | feat(trips): add trip execution and monitoring bounded context                    | Implementación del bounded context para la ejecución y supervisión de viajes.                                            | 03/12/2026   |
+| AIpaca-UPC/web-applications-web-service | master | `3ab5a0f` | fix(vehicles): move the vehicles facade into its own bounded context              | Reubicación de la fachada de vehículos dentro de su propio bounded context.                                              | 03/12/2026   |
+| AIpaca-UPC/web-applications-web-service | master | `fd42341` | feat(vehicles): expose vehicles through an anti-corruption layer                  | Exposición de las funcionalidades de vehículos mediante una capa anticorrupción.                                         | 03/12/2026   |
+| AIpaca-UPC/web-applications-web-service | master | `5d2bea2` | feat(routes): expose published routes through an anti-corruption layer            | Exposición de las rutas publicadas mediante una capa anticorrupción.                                                     | 03/12/2026   |
+| AIpaca-UPC/web-applications-web-service | master | `87ba517` | feat(shared): map provider date types through value conversions                   | Implementación de conversiones de tipos de fecha proporcionados por servicios externos mediante conversiones de valores. | 03/12/2026   |
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+En esta sección se presentan las capturas de pantalla que evidencian el trabajo realizado durante el Sprint 4, incluyendo las versiones finales de la **Landing Page**, la **Frontend Web Application** y los **Web Services** de Rumbo. Estas evidencias permiten visualizar las funcionalidades implementadas, las mejoras realizadas y el estado final de los componentes de la plataforma.
+
+En primer lugar, se presenta la versión actualizada de la Landing Page, en la que se corrigieron los botones de navegación para redirigir correctamente a los usuarios hacia la plataforma web de Rumbo.
+
+**URL pública de la Landing Page:** https://aipaca-upc.github.io/landing-page/
+
+**URL pública del Repositorio de la Landing Page:** https://github.com/AIpaca-UPC/landing-page
+
+![alt text](image-13.png)
+
+A continuación, se presentan las diferentes vistas de la versión final de la **Frontend Web Application de Rumbo**, la cual se encuentra organizada en dos apartados principales: uno dirigido a los conductores, que permite gestionar y supervisar sus viajes, y otro destinado a los padres de familia o tutores, que permite realizar el seguimiento del traslado de los estudiantes y consultar información relevante sobre su recorrido.
+
+**URL pública del Frontend Web Application:** https://web-applications-web-app.vercel.app/access
+
+**URL pública del Repositorio del Frontend Web Application:** https://github.com/AIpaca-UPC/web-applications-web-app
+
+### Identity & Access Management
+
+![alt text](image.png)
+
+![alt text](image-1.png)
+
+### Rumbo: Conductores
+
+#### Dashboard
+
+![alt text](image-2.png)
+
+#### Estudiantes
+
+![alt text](image-3.png)
+
+#### Vehículos
+
+![alt text](image-4.png)
+
+#### Rutas
+![alt text](image-5.png)
+
+#### Viajes
+
+![alt text](image-6.png)
+
+#### Alertas e Incidentes
+
+![alt text](image-20.png)
+
+![alt text](image-21.png)
+
+#### Plan y facturación
+
+![alt text](image-7.png)
+
+### Rumbo: Tutores
+
+#### Perfiles de Estudiante
+
+![alt text](image-8.png)
+
+#### Información del Vehículo de movilidad
+
+![alt text](image-9.png)
+
+#### Viaje Actual
+
+![alt text](image-22.png)
+
+#### Alertas e Incidentes
+
+![alt text](image-23.png)
+
+![alt text](image-24.png)
+
+Por último, se presenta la versión final del Backend de Rumbo, completamente implementada y desplegada, cuya documentación de API se encuentra disponible mediante Scalar. En esta última entrega se incorporaron nuevos endpoints para ampliar las funcionalidades de la plataforma, incluyendo la gestión de viajes (Trips), las relaciones entre tutores y estudiantes (Tutor-Student Relationships), la autenticación (Authentication), la gestión de usuarios (Users) y la administración de incidencias y retrasos (Incidents & Delays).
+
+**URL pública de los Web Services:** https://rumbo-api-b6hq.onrender.com/scalar/v1
+
+**URL pública del Repositorio de los Web Services:** https://github.com/AIpaca-UPC/web-applications-web-service
+
+![alt text](image-10.png)
+
+### Trips
+
+![alt text](image-11.png)
+
+### Tutor Student Relationships
+
+![alt text](image-12.png)
+
+### Authentication
+
+![alt text](image-14.png)
+
+### Users
+
+![alt text](image-18.png)
+
+### Delays
+
+![alt text](image-16.png)
+
+### Incidents
+
+![alt text](image-17.png)
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+En esta sección se presenta la documentación de los Web Services correspondientes a la versión final de Rumbo, incluyendo los métodos HTTP disponibles, sus respectivos parámetros, los cuerpos de solicitud y los ejemplos de respuesta. Esta información se encuentra organizada y disponible mediante Scalar, lo que permite consultar de manera clara y detallada los endpoints implementados en el backend de la plataforma.
+
+### Vehicles
+
+![alt text](image-38.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/vehicles</code></td>
+      <td>GET</td>
+      <td>Obtener todos los vehículos</td>
+      <td><code>GET /api/v1/vehicles</code></td>
+      <td>Ninguno</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"licensePlate":"example","brand":"example","model":"example","capacity":1,"year":1,"status":"example","driverName":"example","hasAllCredentialsVerified":true,"credentials":[null]}]</code></td>
+      <td>Devuelve los datos del vehículo y el estado de sus credenciales.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/vehicles</code></td>
+      <td>POST</td>
+      <td>Registrar un vehículo</td>
+      <td><code>POST /api/v1/vehicles</code></td>
+      <td>Body: licensePlate, brand, model, capacity, year, status, driverName, credentials</td>
+      <td><code>{"licensePlate":"example","brand":"example","model":"example","capacity":1,"year":1,"status":"example","driverName":"example","credentials":[{"type":null,"number":null,"expiresAt":null}]}</code></td>
+      <td><code>{"id":1,"licensePlate":"example","brand":"example","model":"example","capacity":1,"year":1,"status":"example","driverName":"example","hasAllCredentialsVerified":true,"credentials":[{"type":null,"number":null,"expiresAt":null,"verificationStatus":null,"verificationSource":null,"verifiedAt":null,"displayStatus":null}]}</code></td>
+      <td>Devuelve los datos del vehículo y el estado de sus credenciales.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/vehicles/{vehicleId}</code></td>
+      <td>GET</td>
+      <td>Obtener un vehículo por ID</td>
+      <td><code>GET /api/v1/vehicles/1</code></td>
+      <td>Path: vehicleId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"licensePlate":"example","brand":"example","model":"example","capacity":1,"year":1,"status":"example","driverName":"example","hasAllCredentialsVerified":true,"credentials":[{"type":null,"number":null,"expiresAt":null,"verificationStatus":null,"verificationSource":null,"verifiedAt":null,"displayStatus":null}]}</code></td>
+      <td>Devuelve los datos del vehículo y el estado de sus credenciales.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/vehicles/{vehicleId}</code></td>
+      <td>PUT</td>
+      <td>Actualizar un vehículo</td>
+      <td><code>PUT /api/v1/vehicles/1</code></td>
+      <td>Path: vehicleId; Body: licensePlate, brand, model, capacity, year, status, driverName, credentials</td>
+      <td><code>{"licensePlate":"example","brand":"example","model":"example","capacity":1,"year":1,"status":"example","driverName":"example","credentials":[{"type":null,"number":null,"expiresAt":null}]}</code></td>
+      <td><code>{"id":1,"licensePlate":"example","brand":"example","model":"example","capacity":1,"year":1,"status":"example","driverName":"example","hasAllCredentialsVerified":true,"credentials":[{"type":null,"number":null,"expiresAt":null,"verificationStatus":null,"verificationSource":null,"verifiedAt":null,"displayStatus":null}]}</code></td>
+      <td>Devuelve los datos del vehículo y el estado de sus credenciales.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/vehicles/{vehicleId}</code></td>
+      <td>DELETE</td>
+      <td>Eliminar un vehículo</td>
+      <td><code>DELETE /api/v1/vehicles/1</code></td>
+      <td>Path: vehicleId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>N/A (Sin contenido de respuesta)</code></td>
+      <td>Confirma la operación y no devuelve contenido en el cuerpo de la respuesta.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/vehicles/{vehicleId}/credential-verifications</code></td>
+      <td>POST</td>
+      <td>Registrar la verificación de una credencial</td>
+      <td><code>POST /api/v1/vehicles/1/credential-verifications</code></td>
+      <td>Path: vehicleId; Body: type, answered, verified, source</td>
+      <td><code>{"type":"example","answered":true,"verified":true,"source":"example"}</code></td>
+      <td><code>{"id":1,"licensePlate":"example","brand":"example","model":"example","capacity":1,"year":1,"status":"example","driverName":"example","hasAllCredentialsVerified":true,"credentials":[{"type":null,"number":null,"expiresAt":null,"verificationStatus":null,"verificationSource":null,"verifiedAt":null,"displayStatus":null}]}</code></td>
+      <td>Devuelve los datos del vehículo y el estado de sus credenciales.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Trips
+
+![alt text](image-39.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/trips</code></td>
+      <td>GET</td>
+      <td>Obtener viajes</td>
+      <td><code>GET /api/v1/trips?driverProfileId=example&amp;studentId=example&amp;serviceDate=example</code></td>
+      <td>Query: driverProfileId; Query: studentId; Query: serviceDate</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"routeId":1,"routeName":"example","routeCode":"example","shift":"example","serviceDate":"example","status":"example","driverName":"example","vehiclePlate":"example","startedAt":"2026-12-04T08:00:00Z","completedAt":"2026-12-04T08:00:00Z","stops":[null]}]</code></td>
+      <td>Devuelve la información del viaje, su estado y las paradas asociadas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/trips</code></td>
+      <td>POST</td>
+      <td>Generar un viaje a partir de una ruta publicada</td>
+      <td><code>POST /api/v1/trips</code></td>
+      <td>Body: routeId, serviceDate</td>
+      <td><code>{"routeId":1,"serviceDate":"example"}</code></td>
+      <td><code>{"id":1,"routeId":1,"routeName":"example","routeCode":"example","shift":"example","serviceDate":"example","status":"example","driverName":"example","vehiclePlate":"example","startedAt":"2026-12-04T08:00:00Z","completedAt":"2026-12-04T08:00:00Z","stops":[{"id":null,"position":null,"address":null,"scheduledTime":null,"status":null,"confirmedAt":null,"students":null}]}</code></td>
+      <td>Devuelve la información del viaje, su estado y las paradas asociadas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/trips/{tripId}</code></td>
+      <td>GET</td>
+      <td>Obtener un viaje por ID</td>
+      <td><code>GET /api/v1/trips/1</code></td>
+      <td>Path: tripId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"routeId":1,"routeName":"example","routeCode":"example","shift":"example","serviceDate":"example","status":"example","driverName":"example","vehiclePlate":"example","startedAt":"2026-12-04T08:00:00Z","completedAt":"2026-12-04T08:00:00Z","stops":[{"id":null,"position":null,"address":null,"scheduledTime":null,"status":null,"confirmedAt":null,"students":null}]}</code></td>
+      <td>Devuelve la información del viaje, su estado y las paradas asociadas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/trips/{tripId}</code></td>
+      <td>PUT</td>
+      <td>Actualizar un viaje</td>
+      <td><code>PUT /api/v1/trips/1</code></td>
+      <td>Path: tripId; Body: status, stops</td>
+      <td><code>{"status":"example","stops":[{"id":null,"status":null}]}</code></td>
+      <td><code>{"id":1,"routeId":1,"routeName":"example","routeCode":"example","shift":"example","serviceDate":"example","status":"example","driverName":"example","vehiclePlate":"example","startedAt":"2026-12-04T08:00:00Z","completedAt":"2026-12-04T08:00:00Z","stops":[{"id":null,"position":null,"address":null,"scheduledTime":null,"status":null,"confirmedAt":null,"students":null}]}</code></td>
+      <td>Devuelve la información del viaje, su estado y las paradas asociadas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/trips/{tripId}/start</code></td>
+      <td>POST</td>
+      <td>Iniciar un viaje</td>
+      <td><code>POST /api/v1/trips/1/start</code></td>
+      <td>Path: tripId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"routeId":1,"routeName":"example","routeCode":"example","shift":"example","serviceDate":"example","status":"example","driverName":"example","vehiclePlate":"example","startedAt":"2026-12-04T08:00:00Z","completedAt":"2026-12-04T08:00:00Z","stops":[{"id":null,"position":null,"address":null,"scheduledTime":null,"status":null,"confirmedAt":null,"students":null}]}</code></td>
+      <td>Devuelve la información del viaje, su estado y las paradas asociadas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/trips/{tripId}/complete</code></td>
+      <td>POST</td>
+      <td>Completar un viaje</td>
+      <td><code>POST /api/v1/trips/1/complete</code></td>
+      <td>Path: tripId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"routeId":1,"routeName":"example","routeCode":"example","shift":"example","serviceDate":"example","status":"example","driverName":"example","vehiclePlate":"example","startedAt":"2026-12-04T08:00:00Z","completedAt":"2026-12-04T08:00:00Z","stops":[{"id":null,"position":null,"address":null,"scheduledTime":null,"status":null,"confirmedAt":null,"students":null}]}</code></td>
+      <td>Devuelve la información del viaje, su estado y las paradas asociadas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/trips/{tripId}/cancel</code></td>
+      <td>POST</td>
+      <td>Cancelar un viaje</td>
+      <td><code>POST /api/v1/trips/1/cancel</code></td>
+      <td>Path: tripId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"routeId":1,"routeName":"example","routeCode":"example","shift":"example","serviceDate":"example","status":"example","driverName":"example","vehiclePlate":"example","startedAt":"2026-12-04T08:00:00Z","completedAt":"2026-12-04T08:00:00Z","stops":[{"id":null,"position":null,"address":null,"scheduledTime":null,"status":null,"confirmedAt":null,"students":null}]}</code></td>
+      <td>Devuelve la información del viaje, su estado y las paradas asociadas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/trips/{tripId}/stops/{stopId}/confirm</code></td>
+      <td>PATCH</td>
+      <td>Confirmar una parada del viaje</td>
+      <td><code>PATCH /api/v1/trips/1/stops/1/confirm</code></td>
+      <td>Path: tripId; Path: stopId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"routeId":1,"routeName":"example","routeCode":"example","shift":"example","serviceDate":"example","status":"example","driverName":"example","vehiclePlate":"example","startedAt":"2026-12-04T08:00:00Z","completedAt":"2026-12-04T08:00:00Z","stops":[{"id":null,"position":null,"address":null,"scheduledTime":null,"status":null,"confirmedAt":null,"students":null}]}</code></td>
+      <td>Devuelve la información del viaje, su estado y las paradas asociadas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/trips/{tripId}/stops/{stopId}/skip</code></td>
+      <td>PATCH</td>
+      <td>Omitir una parada del viaje</td>
+      <td><code>PATCH /api/v1/trips/1/stops/1/skip</code></td>
+      <td>Path: tripId; Path: stopId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"routeId":1,"routeName":"example","routeCode":"example","shift":"example","serviceDate":"example","status":"example","driverName":"example","vehiclePlate":"example","startedAt":"2026-12-04T08:00:00Z","completedAt":"2026-12-04T08:00:00Z","stops":[{"id":null,"position":null,"address":null,"scheduledTime":null,"status":null,"confirmedAt":null,"students":null}]}</code></td>
+      <td>Devuelve la información del viaje, su estado y las paradas asociadas.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Plans
+
+![alt text](image-40.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/plans</code></td>
+      <td>GET</td>
+      <td>Obtener todos los planes de suscripción</td>
+      <td><code>GET /api/v1/plans</code></td>
+      <td>Ninguno</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"name":"example","description":"example","referencePrice":49.9,"currency":"example","billingPeriodMonths":1,"vehicleLimit":1,"active":true}]</code></td>
+      <td>Devuelve los datos del plan de suscripción.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/plans</code></td>
+      <td>POST</td>
+      <td>Crear un plan de suscripción</td>
+      <td><code>POST /api/v1/plans</code></td>
+      <td>Body: name, description, referencePrice, currency, billingPeriodMonths, vehicleLimit, active</td>
+      <td><code>{"name":"example","description":"example","referencePrice":49.9,"currency":"example","billingPeriodMonths":1,"vehicleLimit":1,"active":true}</code></td>
+      <td><code>{"id":1,"name":"example","description":"example","referencePrice":49.9,"currency":"example","billingPeriodMonths":1,"vehicleLimit":1,"active":true}</code></td>
+      <td>Devuelve los datos del plan de suscripción.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/plans/{planId}</code></td>
+      <td>GET</td>
+      <td>Obtener un plan de suscripción por ID</td>
+      <td><code>GET /api/v1/plans/1</code></td>
+      <td>Path: planId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"name":"example","description":"example","referencePrice":49.9,"currency":"example","billingPeriodMonths":1,"vehicleLimit":1,"active":true}</code></td>
+      <td>Devuelve los datos del plan de suscripción.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Subscriptions
+
+![alt text](image-41.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/subscriptions</code></td>
+      <td>GET</td>
+      <td>Obtener las suscripciones de conductores</td>
+      <td><code>GET /api/v1/subscriptions?driverProfileId=example&amp;includeCancelled=example</code></td>
+      <td>Query: driverProfileId; Query: includeCancelled</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"planId":1,"driverProfileId":"example","status":"example","startedAt":"2026-12-04","currentPeriodStart":"2026-12-04","currentPeriodEnd":"2026-12-04","autoRenew":true,"pausedAt":"2026-12-04T08:00:00Z","cancelledAt":"2026-12-04T08:00:00Z","createdAt":"2026-12-04T08:00:00Z"}]</code></td>
+      <td>Devuelve la información y el estado de la suscripción.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/subscriptions</code></td>
+      <td>POST</td>
+      <td>Activar una suscripción de conductor</td>
+      <td><code>POST /api/v1/subscriptions</code></td>
+      <td>Body: driverProfileId, planId, startedAt</td>
+      <td><code>{"driverProfileId":"example","planId":1,"startedAt":"2026-12-04"}</code></td>
+      <td><code>{"id":1,"planId":1,"driverProfileId":"example","status":"example","startedAt":"2026-12-04","currentPeriodStart":"2026-12-04","currentPeriodEnd":"2026-12-04","autoRenew":true,"pausedAt":"2026-12-04T08:00:00Z","cancelledAt":"2026-12-04T08:00:00Z","createdAt":"2026-12-04T08:00:00Z"}</code></td>
+      <td>Devuelve la información y el estado de la suscripción.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/subscriptions/{subscriptionId}</code></td>
+      <td>GET</td>
+      <td>Obtener una suscripción por ID</td>
+      <td><code>GET /api/v1/subscriptions/1</code></td>
+      <td>Path: subscriptionId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"planId":1,"driverProfileId":"example","status":"example","startedAt":"2026-12-04","currentPeriodStart":"2026-12-04","currentPeriodEnd":"2026-12-04","autoRenew":true,"pausedAt":"2026-12-04T08:00:00Z","cancelledAt":"2026-12-04T08:00:00Z","createdAt":"2026-12-04T08:00:00Z"}</code></td>
+      <td>Devuelve la información y el estado de la suscripción.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/subscriptions/{subscriptionId}</code></td>
+      <td>PUT</td>
+      <td>Actualizar el estado de una suscripción o cambiar de plan</td>
+      <td><code>PUT /api/v1/subscriptions/1</code></td>
+      <td>Path: subscriptionId; Body: driverProfileId, planId, status</td>
+      <td><code>{"driverProfileId":"example","planId":1,"status":"example"}</code></td>
+      <td><code>{"id":1,"planId":1,"driverProfileId":"example","status":"example","startedAt":"2026-12-04","currentPeriodStart":"2026-12-04","currentPeriodEnd":"2026-12-04","autoRenew":true,"pausedAt":"2026-12-04T08:00:00Z","cancelledAt":"2026-12-04T08:00:00Z","createdAt":"2026-12-04T08:00:00Z"}</code></td>
+      <td>Devuelve la información y el estado de la suscripción.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/subscriptions/{subscriptionId}</code></td>
+      <td>DELETE</td>
+      <td>Cancelar una suscripción</td>
+      <td><code>DELETE /api/v1/subscriptions/1</code></td>
+      <td>Path: subscriptionId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>N/A (Sin contenido de respuesta)</code></td>
+      <td>Confirma la operación y no devuelve contenido en el cuerpo de la respuesta.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Routes
+
+![alt text](image-42.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/routes</code></td>
+      <td>GET</td>
+      <td>Obtener rutas</td>
+      <td><code>GET /api/v1/routes?driverProfileId=example</code></td>
+      <td>Query: driverProfileId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"code":"example","name":"example","driverProfileId":1,"vehicleId":1,"shift":"example","status":"example","departureTime":"example","scheduleConfirmed":true,"stops":[null],"schedule":[null]}]</code></td>
+      <td>Devuelve los datos de la ruta, su horario y las paradas configuradas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/routes</code></td>
+      <td>POST</td>
+      <td>Crear una ruta</td>
+      <td><code>POST /api/v1/routes</code></td>
+      <td>Body: driverProfileId, name, shift, vehicleId, stops, schedule, scheduleConfirmed</td>
+      <td><code>{"driverProfileId":1,"name":"example","shift":"example","vehicleId":1,"stops":[{"id":null,"position":null,"address":null,"studentId":null}],"schedule":[{"day":null,"departureTime":null}],"scheduleConfirmed":true}</code></td>
+      <td><code>{"id":1,"code":"example","name":"example","driverProfileId":1,"vehicleId":1,"shift":"example","status":"example","departureTime":"example","scheduleConfirmed":true,"stops":[{"id":null,"position":null,"address":null,"studentId":null}],"schedule":[{"day":null,"departureTime":null}]}</code></td>
+      <td>Devuelve los datos de la ruta, su horario y las paradas configuradas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/routes/{routeId}</code></td>
+      <td>GET</td>
+      <td>Obtener una ruta por ID</td>
+      <td><code>GET /api/v1/routes/1</code></td>
+      <td>Path: routeId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"code":"example","name":"example","driverProfileId":1,"vehicleId":1,"shift":"example","status":"example","departureTime":"example","scheduleConfirmed":true,"stops":[{"id":null,"position":null,"address":null,"studentId":null}],"schedule":[{"day":null,"departureTime":null}]}</code></td>
+      <td>Devuelve los datos de la ruta, su horario y las paradas configuradas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/routes/{routeId}</code></td>
+      <td>PUT</td>
+      <td>Actualizar una ruta</td>
+      <td><code>PUT /api/v1/routes/1</code></td>
+      <td>Path: routeId; Body: name, shift, vehicleId, stops, schedule, scheduleConfirmed</td>
+      <td><code>{"name":"example","shift":"example","vehicleId":1,"stops":[{"id":null,"position":null,"address":null,"studentId":null}],"schedule":[{"day":null,"departureTime":null}],"scheduleConfirmed":true}</code></td>
+      <td><code>{"id":1,"code":"example","name":"example","driverProfileId":1,"vehicleId":1,"shift":"example","status":"example","departureTime":"example","scheduleConfirmed":true,"stops":[{"id":null,"position":null,"address":null,"studentId":null}],"schedule":[{"day":null,"departureTime":null}]}</code></td>
+      <td>Devuelve los datos de la ruta, su horario y las paradas configuradas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/routes/{routeId}</code></td>
+      <td>DELETE</td>
+      <td>Eliminar una ruta</td>
+      <td><code>DELETE /api/v1/routes/1</code></td>
+      <td>Path: routeId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>N/A (Sin contenido de respuesta)</code></td>
+      <td>Confirma la operación y no devuelve contenido en el cuerpo de la respuesta.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/routes/{routeId}/schedule</code></td>
+      <td>PUT</td>
+      <td>Actualizar el horario de una ruta</td>
+      <td><code>PUT /api/v1/routes/1/schedule</code></td>
+      <td>Path: routeId; Body: schedule, confirm</td>
+      <td><code>{"schedule":[{"day":null,"departureTime":null}],"confirm":true}</code></td>
+      <td><code>{"id":1,"code":"example","name":"example","driverProfileId":1,"vehicleId":1,"shift":"example","status":"example","departureTime":"example","scheduleConfirmed":true,"stops":[{"id":null,"position":null,"address":null,"studentId":null}],"schedule":[{"day":null,"departureTime":null}]}</code></td>
+      <td>Devuelve los datos de la ruta, su horario y las paradas configuradas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/routes/{routeId}/stops/{stopId}/student</code></td>
+      <td>PUT</td>
+      <td>Asignar un estudiante a una parada</td>
+      <td><code>PUT /api/v1/routes/1/stops/1/student</code></td>
+      <td>Path: routeId; Path: stopId; Body: studentId</td>
+      <td><code>{"studentId":1}</code></td>
+      <td><code>{"id":1,"code":"example","name":"example","driverProfileId":1,"vehicleId":1,"shift":"example","status":"example","departureTime":"example","scheduleConfirmed":true,"stops":[{"id":null,"position":null,"address":null,"studentId":null}],"schedule":[{"day":null,"departureTime":null}]}</code></td>
+      <td>Devuelve los datos de la ruta, su horario y las paradas configuradas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/routes/{routeId}/stops/{stopId}/student</code></td>
+      <td>DELETE</td>
+      <td>Retirar la asignación de un estudiante de una parada</td>
+      <td><code>DELETE /api/v1/routes/1/stops/1/student</code></td>
+      <td>Path: routeId; Path: stopId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"code":"example","name":"example","driverProfileId":1,"vehicleId":1,"shift":"example","status":"example","departureTime":"example","scheduleConfirmed":true,"stops":[{"id":null,"position":null,"address":null,"studentId":null}],"schedule":[{"day":null,"departureTime":null}]}</code></td>
+      <td>Devuelve los datos de la ruta, su horario y las paradas configuradas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/routes/{routeId}/assignments</code></td>
+      <td>PUT</td>
+      <td>Reemplazar las asignaciones de una ruta</td>
+      <td><code>PUT /api/v1/routes/1/assignments</code></td>
+      <td>Path: routeId; Body: assignments</td>
+      <td><code>{"assignments":[{"stopId":null,"studentId":null}]}</code></td>
+      <td><code>{"id":1,"code":"example","name":"example","driverProfileId":1,"vehicleId":1,"shift":"example","status":"example","departureTime":"example","scheduleConfirmed":true,"stops":[{"id":null,"position":null,"address":null,"studentId":null}],"schedule":[{"day":null,"departureTime":null}]}</code></td>
+      <td>Devuelve los datos de la ruta, su horario y las paradas configuradas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/routes/{routeId}/publish</code></td>
+      <td>POST</td>
+      <td>Publicar una ruta</td>
+      <td><code>POST /api/v1/routes/1/publish</code></td>
+      <td>Path: routeId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"code":"example","name":"example","driverProfileId":1,"vehicleId":1,"shift":"example","status":"example","departureTime":"example","scheduleConfirmed":true,"stops":[{"id":null,"position":null,"address":null,"studentId":null}],"schedule":[{"day":null,"departureTime":null}]}</code></td>
+      <td>Devuelve los datos de la ruta, su horario y las paradas configuradas.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Data Deletion Requests
+
+![alt text](image-43.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/data-deletion-requests/{dataDeletionRequestId}</code></td>
+      <td>GET</td>
+      <td>Obtener una solicitud de eliminación de datos por ID</td>
+      <td><code>GET /api/v1/data-deletion-requests/1</code></td>
+      <td>Path: dataDeletionRequestId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"studentId":1,"requestedByTutorId":1,"status":"example"}</code></td>
+      <td>Devuelve los datos y el estado de la solicitud de eliminación.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/data-deletion-requests/requesters/{requestedByProfileId}</code></td>
+      <td>GET</td>
+      <td>Obtener las solicitudes de eliminación de datos de un solicitante</td>
+      <td><code>GET /api/v1/data-deletion-requests/requesters/1</code></td>
+      <td>Path: requestedByProfileId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"studentId":1,"requestedByTutorId":1,"status":"example"}]</code></td>
+      <td>Devuelve los datos y el estado de la solicitud de eliminación.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/data-deletion-requests</code></td>
+      <td>POST</td>
+      <td>Solicitar la eliminación de los datos de un estudiante</td>
+      <td><code>POST /api/v1/data-deletion-requests</code></td>
+      <td>Body: studentId, requestedByProfileId</td>
+      <td><code>{"studentId":1,"requestedByProfileId":1}</code></td>
+      <td><code>{"id":1,"studentId":1,"requestedByTutorId":1,"status":"example"}</code></td>
+      <td>Devuelve los datos y el estado de la solicitud de eliminación.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Profiles
+
+![alt text](image-44.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/profiles</code></td>
+      <td>GET</td>
+      <td>Obtener todos los perfiles</td>
+      <td><code>GET /api/v1/profiles</code></td>
+      <td>Ninguno</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"accountId":1,"fullName":"example","phoneNumber":"example","profileType":"example"}]</code></td>
+      <td>Devuelve la información del perfil registrado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/profiles</code></td>
+      <td>POST</td>
+      <td>Crear un perfil</td>
+      <td><code>POST /api/v1/profiles</code></td>
+      <td>Body: accountId, firstName, lastName, phoneNumber, profileType</td>
+      <td><code>{"accountId":1,"firstName":"example","lastName":"example","phoneNumber":"example","profileType":"example"}</code></td>
+      <td><code>{"id":1,"accountId":1,"fullName":"example","phoneNumber":"example","profileType":"example"}</code></td>
+      <td>Devuelve la información del perfil registrado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/profiles/{profileId}</code></td>
+      <td>GET</td>
+      <td>Obtener un perfil por ID</td>
+      <td><code>GET /api/v1/profiles/1</code></td>
+      <td>Path: profileId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"accountId":1,"fullName":"example","phoneNumber":"example","profileType":"example"}</code></td>
+      <td>Devuelve la información del perfil registrado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/profiles/{profileId}</code></td>
+      <td>PUT</td>
+      <td>Actualizar un perfil</td>
+      <td><code>PUT /api/v1/profiles/1</code></td>
+      <td>Path: profileId; Body: firstName, lastName, phoneNumber</td>
+      <td><code>{"firstName":"example","lastName":"example","phoneNumber":"example"}</code></td>
+      <td><code>{"id":1,"accountId":1,"fullName":"example","phoneNumber":"example","profileType":"example"}</code></td>
+      <td>Devuelve la información del perfil registrado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/profiles/accounts/{accountId}</code></td>
+      <td>GET</td>
+      <td>Obtener un perfil por ID de cuenta</td>
+      <td><code>GET /api/v1/profiles/accounts/1</code></td>
+      <td>Path: accountId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"accountId":1,"fullName":"example","phoneNumber":"example","profileType":"example"}</code></td>
+      <td>Devuelve la información del perfil registrado.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Students
+
+![alt text](image-45.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/students/{studentId}</code></td>
+      <td>GET</td>
+      <td>Obtener un estudiante por ID</td>
+      <td><code>GET /api/v1/students/1</code></td>
+      <td>Path: studentId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"fullName":"example","birthDate":"2026-12-04","schoolName":"example","status":"example"}</code></td>
+      <td>Devuelve la información del estudiante y su estado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/students/{studentId}</code></td>
+      <td>PUT</td>
+      <td>Actualizar un estudiante</td>
+      <td><code>PUT /api/v1/students/1</code></td>
+      <td>Path: studentId; Body: firstName, lastName, birthDate, schoolName, status</td>
+      <td><code>{"firstName":"example","lastName":"example","birthDate":"2026-12-04","schoolName":"example","status":1}</code></td>
+      <td><code>{"id":1,"fullName":"example","birthDate":"2026-12-04","schoolName":"example","status":"example"}</code></td>
+      <td>Devuelve la información del estudiante y su estado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/students</code></td>
+      <td>GET</td>
+      <td>Obtener todos los estudiantes</td>
+      <td><code>GET /api/v1/students</code></td>
+      <td>Ninguno</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"fullName":"example","birthDate":"2026-12-04","schoolName":"example","status":"example"}]</code></td>
+      <td>Devuelve la información del estudiante y su estado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/students</code></td>
+      <td>POST</td>
+      <td>Registrar un estudiante</td>
+      <td><code>POST /api/v1/students</code></td>
+      <td>Body: firstName, lastName, birthDate, schoolName</td>
+      <td><code>{"firstName":"example","lastName":"example","birthDate":"2026-12-04","schoolName":"example"}</code></td>
+      <td><code>{"id":1,"fullName":"example","birthDate":"2026-12-04","schoolName":"example","status":"example"}</code></td>
+      <td>Devuelve la información del estudiante y su estado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/students/tutors/{tutorId}</code></td>
+      <td>GET</td>
+      <td>Obtener todos los estudiantes de un tutor</td>
+      <td><code>GET /api/v1/students/tutors/1</code></td>
+      <td>Path: tutorId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"fullName":"example","birthDate":"2026-12-04","schoolName":"example","status":"example"}]</code></td>
+      <td>Devuelve la información del estudiante y su estado.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Tutor Student Relationships
+
+![alt text](image-46.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/tutor-student-relationships</code></td>
+      <td>GET</td>
+      <td>Listar las autorizaciones entre tutores y estudiantes</td>
+      <td><code>GET /api/v1/tutor-student-relationships?tutorId=example&amp;studentId=example</code></td>
+      <td>Query: tutorId; Query: studentId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"tutorId":1,"studentId":1,"relationshipType":1,"authorizationStatus":1,"authorizedAt":"2026-12-04T08:00:00Z","revokedAt":"2026-12-04T08:00:00Z"}]</code></td>
+      <td>Devuelve los datos y el estado de la autorización entre tutor y estudiante.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/tutor-student-relationships</code></td>
+      <td>POST</td>
+      <td>Autorizar a un tutor sobre un estudiante</td>
+      <td><code>POST /api/v1/tutor-student-relationships</code></td>
+      <td>Body: tutorId, studentId, relationshipType</td>
+      <td><code>{"tutorId":1,"studentId":1,"relationshipType":1}</code></td>
+      <td><code>{"id":1,"tutorId":1,"studentId":1,"relationshipType":1,"authorizationStatus":1,"authorizedAt":"2026-12-04T08:00:00Z","revokedAt":"2026-12-04T08:00:00Z"}</code></td>
+      <td>Devuelve los datos y el estado de la autorización entre tutor y estudiante.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/tutor-student-relationships/{relationshipId}</code></td>
+      <td>PUT</td>
+      <td>Revocar una autorización entre tutor y estudiante</td>
+      <td><code>PUT /api/v1/tutor-student-relationships/1</code></td>
+      <td>Path: relationshipId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"tutorId":1,"studentId":1,"relationshipType":1,"authorizationStatus":1,"authorizedAt":"2026-12-04T08:00:00Z","revokedAt":"2026-12-04T08:00:00Z"}</code></td>
+      <td>Devuelve los datos y el estado de la autorización entre tutor y estudiante.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Authentication
+
+![alt text](image-47.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/authentication/sign-up</code></td>
+      <td>POST</td>
+      <td>Registrar una cuenta</td>
+      <td><code>POST /api/v1/authentication/sign-up</code></td>
+      <td>Body: username, password</td>
+      <td><code>{"username":"example","password":"example"}</code></td>
+      <td><code>{"id":1,"username":"example"}</code></td>
+      <td>Devuelve los datos de la cuenta de usuario.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/authentication/sign-in</code></td>
+      <td>POST</td>
+      <td>Iniciar sesión</td>
+      <td><code>POST /api/v1/authentication/sign-in</code></td>
+      <td>Body: username, password</td>
+      <td><code>{"username":"example","password":"example"}</code></td>
+      <td><code>{"id":1,"username":"example","token":"example","profileId":1,"fullName":"example","profileType":"example"}</code></td>
+      <td>Devuelve los datos del usuario autenticado y el token de acceso.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Users
+
 ![alt text](image-48.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/users</code></td>
+      <td>GET</td>
+      <td>Obtener los usuarios</td>
+      <td><code>GET /api/v1/users</code></td>
+      <td>Ninguno</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"username":"example"}]</code></td>
+      <td>Devuelve los datos de la cuenta de usuario.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/users/{userId}</code></td>
+      <td>GET</td>
+      <td>Obtener un usuario por ID</td>
+      <td><code>GET /api/v1/users/1</code></td>
+      <td>Path: userId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"username":"example"}</code></td>
+      <td>Devuelve los datos de la cuenta de usuario.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/users/{userId}/password</code></td>
+      <td>PUT</td>
+      <td>Cambiar la contraseña</td>
+      <td><code>PUT /api/v1/users/1/password</code></td>
+      <td>Path: userId; Body: currentPassword, newPassword</td>
+      <td><code>{"currentPassword":"example","newPassword":"example"}</code></td>
+      <td><code>{"id":1,"username":"example"}</code></td>
+      <td>Devuelve los datos de la cuenta de usuario.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Delays
+
+![alt text](image-49.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/delays</code></td>
+      <td>GET</td>
+      <td>Listar retrasos</td>
+      <td><code>GET /api/v1/delays</code></td>
+      <td>Ninguno</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"cause":"example","priority":1,"magnitude":1,"studentIds":[1],"createdAt":"2026-12-04T08:00:00Z"}]</code></td>
+      <td>Devuelve la información del retraso registrado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/delays</code></td>
+      <td>POST</td>
+      <td>Registrar un retraso</td>
+      <td><code>POST /api/v1/delays</code></td>
+      <td>Body: cause, priority, magnitude, studentIds</td>
+      <td><code>{"cause":"example","priority":1,"magnitude":1,"studentIds":[1]}</code></td>
+      <td><code>{"id":1,"cause":"example","priority":1,"magnitude":1,"studentIds":[1],"createdAt":"2026-12-04T08:00:00Z"}</code></td>
+      <td>Devuelve la información del retraso registrado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/delays/{delayId}</code></td>
+      <td>GET</td>
+      <td>Obtener un retraso por ID</td>
+      <td><code>GET /api/v1/delays/1</code></td>
+      <td>Path: delayId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"cause":"example","priority":1,"magnitude":1,"studentIds":[1],"createdAt":"2026-12-04T08:00:00Z"}</code></td>
+      <td>Devuelve la información del retraso registrado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/delays/{delayId}</code></td>
+      <td>PUT</td>
+      <td>Actualizar un retraso</td>
+      <td><code>PUT /api/v1/delays/1</code></td>
+      <td>Path: delayId; Body: cause, priority, magnitude, studentIds</td>
+      <td><code>{"cause":"example","priority":1,"magnitude":1,"studentIds":[1]}</code></td>
+      <td><code>{"id":1,"cause":"example","priority":1,"magnitude":1,"studentIds":[1],"createdAt":"2026-12-04T08:00:00Z"}</code></td>
+      <td>Devuelve la información del retraso registrado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/delays/{delayId}</code></td>
+      <td>DELETE</td>
+      <td>Eliminar un retraso</td>
+      <td><code>DELETE /api/v1/delays/1</code></td>
+      <td>Path: delayId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>N/A (Sin contenido de respuesta)</code></td>
+      <td>Confirma la operación y no devuelve contenido en el cuerpo de la respuesta.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Incidents
+
+![alt text](image-50.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/incidents</code></td>
+      <td>GET</td>
+      <td>Listar incidencias</td>
+      <td><code>GET /api/v1/incidents</code></td>
+      <td>Ninguno</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"title":"example","message":"example","priority":1,"studentIds":[1],"resolved":true,"resolvedAt":"2026-12-04T08:00:00Z","createdAt":"2026-12-04T08:00:00Z"}]</code></td>
+      <td>Devuelve los datos de la incidencia y su estado de resolución.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/incidents</code></td>
+      <td>POST</td>
+      <td>Registrar una incidencia</td>
+      <td><code>POST /api/v1/incidents</code></td>
+      <td>Body: title, message, priority, studentIds</td>
+      <td><code>{"title":"example","message":"example","priority":1,"studentIds":[1]}</code></td>
+      <td><code>{"id":1,"title":"example","message":"example","priority":1,"studentIds":[1],"resolved":true,"resolvedAt":"2026-12-04T08:00:00Z","createdAt":"2026-12-04T08:00:00Z"}</code></td>
+      <td>Devuelve los datos de la incidencia y su estado de resolución.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/incidents/{incidentId}</code></td>
+      <td>GET</td>
+      <td>Obtener una incidencia por ID</td>
+      <td><code>GET /api/v1/incidents/1</code></td>
+      <td>Path: incidentId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"title":"example","message":"example","priority":1,"studentIds":[1],"resolved":true,"resolvedAt":"2026-12-04T08:00:00Z","createdAt":"2026-12-04T08:00:00Z"}</code></td>
+      <td>Devuelve los datos de la incidencia y su estado de resolución.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/incidents/{incidentId}</code></td>
+      <td>PUT</td>
+      <td>Actualizar una incidencia</td>
+      <td><code>PUT /api/v1/incidents/1</code></td>
+      <td>Path: incidentId; Body: title, message, priority, studentIds, resolved</td>
+      <td><code>{"title":"example","message":"example","priority":1,"studentIds":[1],"resolved":true}</code></td>
+      <td><code>{"id":1,"title":"example","message":"example","priority":1,"studentIds":[1],"resolved":true,"resolvedAt":"2026-12-04T08:00:00Z","createdAt":"2026-12-04T08:00:00Z"}</code></td>
+      <td>Devuelve los datos de la incidencia y su estado de resolución.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/incidents/{incidentId}</code></td>
+      <td>DELETE</td>
+      <td>Eliminar una incidencia</td>
+      <td><code>DELETE /api/v1/incidents/1</code></td>
+      <td>Path: incidentId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>N/A (Sin contenido de respuesta)</code></td>
+      <td>Confirma la operación y no devuelve contenido en el cuerpo de la respuesta.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Notifications
+
+![alt text](image-51.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/notifications</code></td>
+      <td>GET</td>
+      <td>Obtener todas las notificaciones</td>
+      <td><code>GET /api/v1/notifications</code></td>
+      <td>Ninguno</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"category":"example","type":"example","priority":"example","title":"example","message":"example","readAt":"2026-12-04T08:00:00Z","routeId":1,"tripId":1,"studentId":1,"recipientProfileId":1,"journeyEventType":"example"}]</code></td>
+      <td>Devuelve el contenido de la notificación y sus datos asociados.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/notifications</code></td>
+      <td>POST</td>
+      <td>Crear una notificación</td>
+      <td><code>POST /api/v1/notifications</code></td>
+      <td>Body: category, type, priority, title, message, routeId, tripId, studentId, recipientProfileId, journeyEventType</td>
+      <td><code>{"category":"example","type":"example","priority":"example","title":"example","message":"example","routeId":1,"tripId":1,"studentId":1,"recipientProfileId":1,"journeyEventType":"example"}</code></td>
+      <td><code>{"id":1,"category":"example","type":"example","priority":"example","title":"example","message":"example","readAt":"2026-12-04T08:00:00Z","routeId":1,"tripId":1,"studentId":1,"recipientProfileId":1,"journeyEventType":"example"}</code></td>
+      <td>Devuelve el contenido de la notificación y sus datos asociados.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/notifications/profile/{profileId}</code></td>
+      <td>GET</td>
+      <td>Obtener las notificaciones de un perfil</td>
+      <td><code>GET /api/v1/notifications/profile/1</code></td>
+      <td>Path: profileId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"category":"example","type":"example","priority":"example","title":"example","message":"example","readAt":"2026-12-04T08:00:00Z","routeId":1,"tripId":1,"studentId":1,"recipientProfileId":1,"journeyEventType":"example"}]</code></td>
+      <td>Devuelve el contenido de la notificación y sus datos asociados.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/notifications/student/{studentId}</code></td>
+      <td>GET</td>
+      <td>Obtener las notificaciones de un estudiante</td>
+      <td><code>GET /api/v1/notifications/student/1</code></td>
+      <td>Path: studentId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"category":"example","type":"example","priority":"example","title":"example","message":"example","readAt":"2026-12-04T08:00:00Z","routeId":1,"tripId":1,"studentId":1,"recipientProfileId":1,"journeyEventType":"example"}]</code></td>
+      <td>Devuelve el contenido de la notificación y sus datos asociados.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/notifications/{notificationId}/read</code></td>
+      <td>PATCH</td>
+      <td>Mark a notification as read</td>
+      <td><code>PATCH /api/v1/notifications/1/read</code></td>
+      <td>Path: notificationId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"category":"example","type":"example","priority":"example","title":"example","message":"example","readAt":"2026-12-04T08:00:00Z","routeId":1,"tripId":1,"studentId":1,"recipientProfileId":1,"journeyEventType":"example"}</code></td>
+      <td>Devuelve el contenido de la notificación y sus datos asociados.</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+Durante este sprint no se desplegaron nuevos artefactos, sino que se realizaron actualizaciones sobre los componentes de Rumbo que ya se encontraban desplegados. En esta sección se presentan las evidencias de los despliegues actualizados correspondientes a la versión final de dichos componentes.
+
+### Landing Page Deployment on GitHub Pages
+
+**URL:** https://aipaca-upc.github.io/landing-page/
+
+![alt text](image-19.png)
+
+### Frontend Deployment on Vercel
+
+**URL:** https://web-applications-web-app.vercel.app/access
+
+![alt text](image-25.png)
+
+### Backend Deployment on Render
+
+**URL de Scalar:** https://rumbo-api-b6hq.onrender.com/scalar/v1
+
+![alt text](image-26.png)
+
+### Deployed Services
+
+![landing](image-13.png)
+
+![landing](image.png)
+
+![landing](image-10.png)
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+En esta sección se presentan las evidencias de colaboración y participación de los integrantes del equipo Alpaca durante el Sprint 4, tomando como referencia la actividad registrada en los tres repositorios de software de Rumbo. Para ello, se incluyen las visualizaciones del Pulse, las contribuciones de los integrantes y la organización de las ramas de desarrollo (Network). Estas evidencias permiten apreciar la participación de cada miembro, el trabajo colaborativo realizado y la integración de los cambios implementados en los distintos componentes de la plataforma durante el sprint.
+
+**Landing Page**
+
+**Pulse**
+
+![alt text](image-27.png)
+
+**Colaboradores (Contributors)**
+
+![alt text](image-28.png)
+
+**Network**
+
+![alt text](image-29.png)
+
+**Frontend Web Application**
+
+**Resumen de actividad (Pulse)**
+
+![alt text](image-30.png)
+
+**Colaboradores (Contributors)**
+
+![alt text](image-31.png)
+![alt text](image-32.png)
+
+**Gráfico de red (Network Graph)**
+
+![alt text](image-33.png)
+
+**Web Services**
+
+**Resumen de actividad (Pulse)**
+
+![alt text](image-34.png)
+
+**Colaboradores (Contributors)**
+
+![alt text](image-35.png)
+![alt text](image-36.png)
+
+**Gráfico de red (Network Graph)**
+
+![alt text](image-37.png)
 
 ## 5.3. Validation Interviews
 
@@ -4232,7 +5555,7 @@ A continuación, se registran todas las entrevistas de validación realizadas a 
 - Video: https://drive.google.com/file/d/1GzWASuC8QYGUX8NV3E8rPUf-4T7SBDJp/view?usp=sharing.
 
 
-![alt text](image-58.png)
+![alt text](assets/report-images/image-58.png)
 
 *Resumen:* Patrick Simón pertenece al segmento de conductores de movilidad escolar. Durante la entrevista se evaluó su experiencia utilizando Rumbo Web Applications, considerando principalmente la facilidad de navegación, la organización de las diferentes secciones y la claridad de la información presentada. Se revisaron las funcionalidades relacionadas con la gestión de rutas, estudiantes y vehículos, así como las opciones para registrar incidencias y comunicar retrasos durante el servicio. Asimismo, se abordó la utilidad de centralizar la información de los recorridos y facilitar la comunicación con los padres de familia, evitando coordinaciones repetitivas. Finalmente, se exploraron sus expectativas respecto a posibles mejoras y su disposición para utilizar Rumbo como herramienta de apoyo en la gestión diaria de su servicio de movilidad escolar.
 
@@ -4245,7 +5568,7 @@ A continuación, se registran todas las entrevistas de validación realizadas a 
 * Timing de inicio: 00:00
 * Video: https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221e646_upc_edu_pe/IQCLgK8H77MfTZ2zUir12CeYAWCF3zhczwmBhrwKcGEYhtU?e=JkTAGG&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
 
-![alt text](image-44.png)
+![alt text](assets/report-images/image-44.png)
 
 Resumen: Marleny Padilla tiene 47 años y pertenece al segmento de padres/tutores. Es madre de una menor de 14 años que estudia en un colegio privado. Durante la entrevista mencionó que la aplicación le gustó mucho y que, al revisar todas sus características, le transmite seguridad y confianza. Asimismo, se mostró conforme con la interfaz, a la que considera clara y fácil de leer, y señaló que la navegación funciona correctamente. Finalmente, indicó que sí le gustaría utilizar la aplicación para el transporte escolar de su hija, por la confianza que le genera.
 
@@ -4355,7 +5678,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 
 En la esquina inferior derecha aparece permanentemente «Invalid PrimeUI License». El mensaje expone un problema técnico que el usuario final no puede resolver, distrae durante las tareas y, en la pantalla de paradas, se superpone a la zona de acciones del formulario.
 
-![alt text](image-63.png)
+![alt text](assets/report-images/image-63.png)
 
 **Recomendación:**
 
@@ -4383,7 +5706,7 @@ Aplicar colores de texto que contrasten de manera perceptible con cada fondo y v
 
 Se observan pantallas con títulos como «Students» o «Edit Vehicle», mientras que los perfiles y formularios usan «Vista de Mateo Gonzalez» y «Editar estudiante». También se alternan botones «Save Changes», «Guardar cambios» y «Volver a estudiantes», aun cuando existe un selector EN/ES.
 
-![alt text](image-64.png)
+![alt text](assets/report-images/image-64.png)
 
 **Recomendación:**
 
@@ -4398,7 +5721,7 @@ Centralizar las traducciones y asegurar que títulos, etiquetas, estados, botone
 
 El panel «Today’s trip» presenta «Route without a name», un indicador «0 / 0» y un botón «Start trip» disponible. No se identifica una ruta concreta ni queda claro si hay paradas o estudiantes asignados. La llamada a la acción sugiere que el servicio está listo para empezar.
 
-![alt text](image-65.png)
+![alt text](assets/report-images/image-65.png)
 
 **Recomendación:**
 
@@ -4414,7 +5737,7 @@ Mostrar el nombre, horario, vehículo y paradas de la ruta asignada. Si no exist
 
 En «Today’s trip» se muestra «0 / 0» sin etiquetas que permitan interpretar si corresponde a estudiantes, paradas, pasajeros abordados u otra métrica. El conductor tendría que adivinar su significado.
 
-![alt text](image-66.png)
+![alt text](assets/report-images/image-66.png)
 
 **Recomendación:**
 
@@ -4429,7 +5752,7 @@ Reemplazar el dato aislado por una frase contextual, por ejemplo «0 de 0 estudi
 
 La pantalla se titula «Editar estudiante», pero el texto de apoyo dice «Registra la información básica del estudiante». Ese mensaje corresponde a la creación, no a la edición, y puede hacer dudar si se modificarán datos existentes.
 
-![alt text](image-67.png)
+![alt text](assets/report-images/image-67.png)
 
 **Recomendación:**
 
@@ -4445,7 +5768,7 @@ Usar «Actualiza la información básica del estudiante» en la edición y reser
 
 La pantalla «Students» muestra registros con nombre, fecha de nacimiento, colegio y estado, pero no presenta un buscador o filtros visibles. Con una lista extensa, encontrar a un alumno concreto exigirá recorrer filas manualmente.
 
-![alt text](image-68.png)
+![alt text](assets/report-images/image-68.png)
 
 **Recomendación:**
 
@@ -4461,7 +5784,7 @@ Añadir búsqueda por nombre o apellido y filtros por colegio y estado; mantener
 
 En la columna «Actions» se observan un ojo y un lápiz sin texto explicativo visible. Su significado puede inferirse por convención, pero la interfaz no muestra directamente «Ver» y «Editar» ni un área de selección amplia.
 
-![alt text](image-69.png)
+![alt text](assets/report-images/image-69.png)
 
 **Recomendación:**
 
@@ -4477,7 +5800,7 @@ Añadir etiquetas visibles o, al menos, ayuda contextual clara al pasar el curso
 
 El dashboard indica «1 Vehicles with expired documents», pero no muestra qué vehículo o documento requiere atención ni un acceso evidente al registro problemático. Al revisar las tarjetas de vehículos tampoco se observan allí los documentos vencidos.
 
-![alt text](image-70.png)
+![alt text](assets/report-images/image-70.png)
 
 **Recomendación:**
 
@@ -4492,7 +5815,7 @@ Convertir la tarjeta de alerta en un acceso al listado filtrado de vehículos co
 
 En «Vehicle & Credential Management», la segunda tarjeta presenta «Toyota HiAce Com…». El nombre completo no puede conocerse directamente desde la vista resumida, pese a que sirve para distinguir vehículos.
 
-![alt text](image-71.png)
+![alt text](assets/report-images/image-71.png)
 
 **Recomendación:**
 
@@ -4507,7 +5830,7 @@ Permitir una segunda línea o desplegar el texto completo al enfocarlo; prioriza
 
 En «Stops and students» aparece «12345» como dirección de parada y el resumen lateral la recoge como primera parada. La interfaz informa explícitamente que la validación geográfica no está disponible. Para un servicio de movilidad escolar, una dirección no localizable puede ocasionar errores de planificación.
 
-![alt text](image-72.png)
+![alt text](assets/report-images/image-72.png)
 
 **Recomendación:**
 
@@ -4522,7 +5845,7 @@ Integrar autocompletado y verificación de direcciones o selección de un punto 
 
 En la esquina superior derecha del bloque «Stops and students» se observan tres controles cuadrados aparentemente vacíos. No existe una etiqueta visible que permita deducir si ordenan, duplican o eliminan paradas.
 
-![alt text](image-73.png)
+![alt text](assets/report-images/image-73.png)
 
 **Recomendación:**
 
@@ -4537,7 +5860,7 @@ Asegurar que cada botón renderice correctamente su icono y cuente con nombre vi
 
 En el primer paso de «New route», «Driver name» es un campo libre, mientras que «Vehicle» utiliza un selector. La escritura manual facilita variantes de nombres y errores de identificación cuando se pretende asociar la ruta a un conductor real.
 
-![alt text](image-74.png)
+![alt text](assets/report-images/image-74.png)
 
 **Recomendación:**
 
@@ -4552,7 +5875,7 @@ Usar un selector o búsqueda de conductores registrados, mostrando datos mínimo
 
 En «Service information», SOAT, CITV y licencia del conductor aparecen como «Pending verification» y con «Valid until: —». No se informa quién verifica, qué necesita el usuario, cuándo se revisará ni la diferencia entre una credencial no declarada y otra en trámite.
 
-![alt text](image-75.png)
+![alt text](assets/report-images/image-75.png)
 
 **Recomendación:**
 
@@ -4568,7 +5891,7 @@ Mostrar un estado por documento («No declarado», «Pendiente», «Verificado»
 
 El vehículo Mercedes-Benz Sprinter aparece con etiqueta verde «Active», mientras que en la vista del tutor sus tres credenciales figuran «Pending verification». No se aclara que «Active» describe el estado operativo declarado del vehículo y no su habilitación documental, por lo que podría interpretarse como una aprobación completa.
 
-![alt text](image-76.png)
+![alt text](assets/report-images/image-76.png)
 
 **Recomendación:**
 
@@ -4581,7 +5904,7 @@ El video About-the-Product presenta la propuesta de Rumbo a los visitantes y usu
 
 **URL del video About-the-Product publicado en YouTube:** https://www.youtube.com/watch?v=n8zE7hQ2HUI
 
-![alt text](image-33.png)
+![alt text](assets/report-images/image-33.png)
 </div>
 
 <br>
@@ -4603,7 +5926,7 @@ El video About-the-Product presenta la propuesta de Rumbo a los visitantes y usu
 
 ## Video About-the-Team
 
-El video About-the-Team presenta el proceso de trabajo de AIpaca desde la perspectiva de sus integrantes. Reúne escenas de coordinación, revisión de artefactos, desarrollo y demostración de la aplicación, junto con una retrospectiva del equipo. Los testimonios individuales relacionan las responsabilidades asumidas, las dificultades técnicas y los aprendizajes con el Student Outcome 3, referido a la comunicación efectiva para diferentes audiencias.
+El video About-the-Team presenta el proceso de trabajo de AIpaca desde la perspectiva de sus integrantes. Reúne escenas de coordinación, revisión de artefactos, desarrollo y demostración de la aplicación, junto con una retrospectiva del equipo. Los testimonios individuales relacionan las responsabilidades asumidas, las dificultades técnicas y los aprendizajes con el Student Outcome 5, referido a la comunicación efectiva para diferentes audiencias.
 
 **URL del video About-the-Team publicado en YouTube:** https://www.youtube.com/watch?v=RgEZEnqA-j8
 
@@ -4618,7 +5941,7 @@ El video About-the-Team presenta el proceso de trabajo de AIpaca desde la perspe
 
 <br>
 
-![alt text](image-47.png)
+![alt text](assets/report-images/image-47.png)
 <br>
 <br>
 
@@ -4648,10 +5971,13 @@ El video About-the-Team presenta el proceso de trabajo de AIpaca desde la perspe
 
 # Anexos
 
-## Enlaces del proyecto
+### Anexo A. Enlaces del proyecto
 
 - **Organización:** https://github.com/AIpaca-UPC
 - **Project Report:** https://github.com/AIpaca-UPC/web-applications-project-report
-- **Landing Page:** https://github.com/AIpaca-UPC/landing-page
-- **Frontend Web Application:** https://github.com/AIpaca-UPC/web-applications-web-app
-- **Web Service:** https://github.com/AIpaca-UPC/web-applications-web-service
+- **Landing Page:** https://aipaca-upc.github.io/landing-page/ 
+- **Landing Page Repository:** https://github.com/AIpaca-UPC/landing-page
+- **Frontend Web Application:** https://web-applications-web-app.vercel.app/access
+- **Frontend Web Application Repository:** https://github.com/AIpaca-UPC/web-applications-web-app
+- **Web Service:** https://rumbo-api-b6hq.onrender.com/scalar/v1
+- **Web Services Repository:** https://github.com/AIpaca-UPC/web-applications-web-service
