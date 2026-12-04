@@ -121,6 +121,21 @@ Las siguientes imágenes son **capturas reales aportadas por el equipo** sobre l
   <img src="./assets/insights/av2/av2-network.png" alt="Captura real de Network del repositorio de la Frontend Web Application de Rumbo." width="95%">
 </div>
 
+### TB2 — Collaboration Insights
+
+Las siguientes imágenes presentan las evidencias de la actividad del repositorio de la **Web Applications Project Report**, correspondiente al proyecto de **Aplicaciones Web**, durante TB2. Se incluyen capturas del historial de commits, la participación de los colaboradores y la organización de las ramas de trabajo (*Network*), con el propósito de evidenciar el desarrollo del informe y la colaboración del equipo durante esta etapa.
+
+**Pulse**
+
+![alt text](image-52.png)
+
+**Contributors**
+
+![alt text](image-53.png)
+
+**Network**
+
+![alt text](image-54.png)
 
 <div class="page"></div>
 
