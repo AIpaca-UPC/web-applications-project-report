@@ -101,17 +101,17 @@ Las siguientes imágenes son **capturas reales aportadas por el equipo** sobre l
 
 **Commits**
 
-![alt text](image-62.png)
+![alt text](assets/report-images/image-62.png)
 
 **Contributors**
 
-![alt text](image-59.png)
-![alt text](image-60.png)
+![alt text](assets/report-images/image-59.png)
+![alt text](assets/report-images/image-60.png)
 
 
 **Network — ramas de trabajo**
 
-![alt text](image-61.png)
+![alt text](assets/report-images/image-61.png)
 
 ---
 
@@ -3026,7 +3026,7 @@ La matriz LACX refleja la distribución de responsabilidades establecida para el
 El Sprint Backlog 3 presenta las historias de usuario seleccionadas para el sprint y las tareas asociadas a cada una, detallando el trabajo necesario para alcanzar el Sprint Goal establecido durante el Sprint Planning.
 
 **Sprint Board público:** https://aipaca.atlassian.net/jira/software/projects/RMW/boards/1/backlog
-![alt text](image-8.png)
+![alt text](assets/report-images/image-8.png)
 
 <table>
   <thead>
@@ -3184,11 +3184,11 @@ En primer lugar, se presentan las nuevas secciones implementadas en la Landing P
 
 ### Sección About-the-Product
 
-![alt text](image-32.png)
+![alt text](assets/report-images/image-32.png)
 
 ### Sección About-the-Team
 
-![alt text](image-57.png)
+![alt text](assets/report-images/image-57.png)
 
 <br>
 
@@ -3200,59 +3200,59 @@ En segundo lugar, se presentan las capturas de las nuevas interfaces de la aplic
 
 ### Login temporal
 
-![alt text](image-9.png)
+![alt text](assets/report-images/image-9.png)
 
 ### Rumbo: Conductores
 
 #### Dashboard
 
-![alt text](image-10.png)
+![alt text](assets/report-images/image-10.png)
 
 #### Estudiantes
 
-![alt text](image-11.png)
+![alt text](assets/report-images/image-11.png)
 
 #### Vehiculos
 
-![alt text](image-12.png)
+![alt text](assets/report-images/image-12.png)
 
 #### Rutas
 
-![alt text](image-13.png)
+![alt text](assets/report-images/image-13.png)
 
 #### Notificaciones
 
-![alt text](image-14.png)
+![alt text](assets/report-images/image-14.png)
 
 #### Plan y facturación
 
-![alt text](image-15.png)
+![alt text](assets/report-images/image-15.png)
 
-![alt text](image-16.png)
+![alt text](assets/report-images/image-16.png)
 
 #### Viajes
 
-![alt text](image-17.png)
+![alt text](assets/report-images/image-17.png)
 
 ### Rumbo: Tutores
 
-![alt text](image-18.png)
+![alt text](assets/report-images/image-18.png)
 
 #### Perfiles de Estudiante
 
-![alt text](image-19.png)
+![alt text](assets/report-images/image-19.png)
 
 #### Información del Vehiculo de movilidad
 
-![alt text](image-21.png)
+![alt text](assets/report-images/image-21.png)
 
 #### Notificaciones
 
-![alt text](image-22.png)
+![alt text](assets/report-images/image-22.png)
 
 #### Viaje Actual
 
-![alt text](image-20.png)
+![alt text](assets/report-images/image-20.png)
 
 <br>
 
@@ -3262,39 +3262,39 @@ Por último, se presenta Scalar, donde se documentan todos los endpoints impleme
 
 **URL pública del Repositorio de los Web Services:** https://github.com/AIpaca-UPC/web-applications-web-service
 
-![alt text](image-23.png)
+![alt text](assets/report-images/image-23.png)
 
 ### Vehicles
 
-![alt text](image-24.png)
+![alt text](assets/report-images/image-24.png)
 
 ### Plans
 
-![alt text](image-25.png)
+![alt text](assets/report-images/image-25.png)
 
 ### Subscriptions
 
-![alt text](image-26.png)
+![alt text](assets/report-images/image-26.png)
 
 ### Routes
 
-![alt text](image-27.png)
+![alt text](assets/report-images/image-27.png)
 
 ### Data Deletion Requests
 
-![alt text](image-28.png)
+![alt text](assets/report-images/image-28.png)
 
 ### Profiles 
 
-![alt text](image-29.png)
+![alt text](assets/report-images/image-29.png)
 
 ### Students
 
-![alt text](image-30.png)
+![alt text](assets/report-images/image-30.png)
 
 ### Notifications
 
-![alt text](image-31.png)
+![alt text](assets/report-images/image-31.png)
 
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
@@ -3303,7 +3303,7 @@ Dado que durante el Sprint 3 se desplegó el backend de Rumbo mediante Web Servi
 
 ### Vehicles 
 
-![alt text](image-24.png)
+![alt text](assets/report-images/image-24.png)
 
 <table>
     <thead>
@@ -4079,15 +4079,15 @@ La base de datos del proyecto fue desplegada en AWS utilizando MySQL, configuran
 Se configuraron los datos de conexión correspondientes, como el host, puerto, nombre de la base de datos y credenciales de acceso. Esta configuración permitió que la aplicación backend pudiera conectarse a la base de datos desplegada y realizar las operaciones de persistencia necesarias.
 
 
-![alt text](image-52.png)
+![alt text](assets/report-images/image-52.png)
 
-![alt text](image-53.png)
+![alt text](assets/report-images/image-53.png)
 
-![alt text](image-54.png)
+![alt text](assets/report-images/image-54.png)
 
-![alt text](image-55.png)
+![alt text](assets/report-images/image-55.png)
 
-![alt text](image-56.png)
+![alt text](assets/report-images/image-56.png)
 
 
 ### Backend Deployment on Render
@@ -4096,16 +4096,16 @@ El backend de Rumbo fue desplegado en Render, utilizando el repositorio del proy
 
 Asimismo, se configuraron las variables de entorno requeridas para establecer la conexión con la base de datos MySQL alojada en AWS. De esta manera, el backend puede acceder a la base de datos de forma remota y gestionar las operaciones correspondientes a los distintos bounded contexts del sistema.
 
-![alt text](image-50.png)
+![alt text](assets/report-images/image-50.png)
 
-![alt text](image-51.png)
+![alt text](assets/report-images/image-51.png)
 
 
 ### Deployed Services
 
 Una vez completado el despliegue, se verificó que los servicios estuvieran disponibles y que el backend pudiera comunicarse correctamente con la base de datos. La arquitectura de despliegue quedó distribuida de la siguiente manera:
 
-![alt text](image-49.png)
+![alt text](assets/report-images/image-49.png)
 
 Finalmente, se verificó la disponibilidad de los endpoints mediante la documentación interactiva de la API, generada con Scalar, lo que permitió consultar las operaciones implementadas y comprobar el acceso a los servicios backend desplegados.
 
@@ -4134,16 +4134,16 @@ El repositorio Frontend Web Application contiene la implementación de la plataf
 
 **Resumen de actividad (Pulse)**
 
-![alt text](image-34.png)
+![alt text](assets/report-images/image-34.png)
 
 **Colaboradores (Contributors)**
 
-![alt text](image-35.png)
-![alt text](image-37.png)
+![alt text](assets/report-images/image-35.png)
+![alt text](assets/report-images/image-37.png)
 
 **Gráfico de red (Network Graph)**
 
-![alt text](image-38.png)
+![alt text](assets/report-images/image-38.png)
 
 **Web Services**
 
@@ -4151,16 +4151,16 @@ El repositorio Web Services contiene la implementación del backend utilizando A
 
 **Resumen de actividad (Pulse)**
 
-![alt text](image-39.png)
+![alt text](assets/report-images/image-39.png)
 
 **Colaboradores (Contributors)**
 
-![alt text](image-40.png)
-![alt text](image-42.png)
+![alt text](assets/report-images/image-40.png)
+![alt text](assets/report-images/image-42.png)
 
 **Gráfico de red (Network Graph)**
 
-![alt text](image-43.png)
+![alt text](assets/report-images/image-43.png)
 
 <br>
 
@@ -4170,15 +4170,15 @@ El repositorio Landing Page complementa la aplicación principal mediante la pre
 
 **Pulse**
 
-![alt text](image-45.png)
+![alt text](assets/report-images/image-45.png)
 
 **Colaboradores (Contributors)**
 
-![alt text](image-46.png)
+![alt text](assets/report-images/image-46.png)
 
 **Network**
 
-![alt text](image-48.png)
+![alt text](assets/report-images/image-48.png)
 
 ## 5.3. Validation Interviews
 
@@ -4232,7 +4232,7 @@ A continuación, se registran todas las entrevistas de validación realizadas a 
 - Video: https://drive.google.com/file/d/1GzWASuC8QYGUX8NV3E8rPUf-4T7SBDJp/view?usp=sharing.
 
 
-![alt text](image-58.png)
+![alt text](assets/report-images/image-58.png)
 
 *Resumen:* Patrick Simón pertenece al segmento de conductores de movilidad escolar. Durante la entrevista se evaluó su experiencia utilizando Rumbo Web Applications, considerando principalmente la facilidad de navegación, la organización de las diferentes secciones y la claridad de la información presentada. Se revisaron las funcionalidades relacionadas con la gestión de rutas, estudiantes y vehículos, así como las opciones para registrar incidencias y comunicar retrasos durante el servicio. Asimismo, se abordó la utilidad de centralizar la información de los recorridos y facilitar la comunicación con los padres de familia, evitando coordinaciones repetitivas. Finalmente, se exploraron sus expectativas respecto a posibles mejoras y su disposición para utilizar Rumbo como herramienta de apoyo en la gestión diaria de su servicio de movilidad escolar.
 
@@ -4245,7 +4245,7 @@ A continuación, se registran todas las entrevistas de validación realizadas a 
 * Timing de inicio: 00:00
 * Video: https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221e646_upc_edu_pe/IQCLgK8H77MfTZ2zUir12CeYAWCF3zhczwmBhrwKcGEYhtU?e=JkTAGG&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
 
-![alt text](image-44.png)
+![alt text](assets/report-images/image-44.png)
 
 Resumen: Marleny Padilla tiene 47 años y pertenece al segmento de padres/tutores. Es madre de una menor de 14 años que estudia en un colegio privado. Durante la entrevista mencionó que la aplicación le gustó mucho y que, al revisar todas sus características, le transmite seguridad y confianza. Asimismo, se mostró conforme con la interfaz, a la que considera clara y fácil de leer, y señaló que la navegación funciona correctamente. Finalmente, indicó que sí le gustaría utilizar la aplicación para el transporte escolar de su hija, por la confianza que le genera.
 
@@ -4355,7 +4355,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 
 En la esquina inferior derecha aparece permanentemente «Invalid PrimeUI License». El mensaje expone un problema técnico que el usuario final no puede resolver, distrae durante las tareas y, en la pantalla de paradas, se superpone a la zona de acciones del formulario.
 
-![alt text](image-63.png)
+![alt text](assets/report-images/image-63.png)
 
 **Recomendación:**
 
@@ -4383,7 +4383,7 @@ Aplicar colores de texto que contrasten de manera perceptible con cada fondo y v
 
 Se observan pantallas con títulos como «Students» o «Edit Vehicle», mientras que los perfiles y formularios usan «Vista de Mateo Gonzalez» y «Editar estudiante». También se alternan botones «Save Changes», «Guardar cambios» y «Volver a estudiantes», aun cuando existe un selector EN/ES.
 
-![alt text](image-64.png)
+![alt text](assets/report-images/image-64.png)
 
 **Recomendación:**
 
@@ -4398,7 +4398,7 @@ Centralizar las traducciones y asegurar que títulos, etiquetas, estados, botone
 
 El panel «Today’s trip» presenta «Route without a name», un indicador «0 / 0» y un botón «Start trip» disponible. No se identifica una ruta concreta ni queda claro si hay paradas o estudiantes asignados. La llamada a la acción sugiere que el servicio está listo para empezar.
 
-![alt text](image-65.png)
+![alt text](assets/report-images/image-65.png)
 
 **Recomendación:**
 
@@ -4414,7 +4414,7 @@ Mostrar el nombre, horario, vehículo y paradas de la ruta asignada. Si no exist
 
 En «Today’s trip» se muestra «0 / 0» sin etiquetas que permitan interpretar si corresponde a estudiantes, paradas, pasajeros abordados u otra métrica. El conductor tendría que adivinar su significado.
 
-![alt text](image-66.png)
+![alt text](assets/report-images/image-66.png)
 
 **Recomendación:**
 
@@ -4429,7 +4429,7 @@ Reemplazar el dato aislado por una frase contextual, por ejemplo «0 de 0 estudi
 
 La pantalla se titula «Editar estudiante», pero el texto de apoyo dice «Registra la información básica del estudiante». Ese mensaje corresponde a la creación, no a la edición, y puede hacer dudar si se modificarán datos existentes.
 
-![alt text](image-67.png)
+![alt text](assets/report-images/image-67.png)
 
 **Recomendación:**
 
@@ -4445,7 +4445,7 @@ Usar «Actualiza la información básica del estudiante» en la edición y reser
 
 La pantalla «Students» muestra registros con nombre, fecha de nacimiento, colegio y estado, pero no presenta un buscador o filtros visibles. Con una lista extensa, encontrar a un alumno concreto exigirá recorrer filas manualmente.
 
-![alt text](image-68.png)
+![alt text](assets/report-images/image-68.png)
 
 **Recomendación:**
 
@@ -4461,7 +4461,7 @@ Añadir búsqueda por nombre o apellido y filtros por colegio y estado; mantener
 
 En la columna «Actions» se observan un ojo y un lápiz sin texto explicativo visible. Su significado puede inferirse por convención, pero la interfaz no muestra directamente «Ver» y «Editar» ni un área de selección amplia.
 
-![alt text](image-69.png)
+![alt text](assets/report-images/image-69.png)
 
 **Recomendación:**
 
@@ -4477,7 +4477,7 @@ Añadir etiquetas visibles o, al menos, ayuda contextual clara al pasar el curso
 
 El dashboard indica «1 Vehicles with expired documents», pero no muestra qué vehículo o documento requiere atención ni un acceso evidente al registro problemático. Al revisar las tarjetas de vehículos tampoco se observan allí los documentos vencidos.
 
-![alt text](image-70.png)
+![alt text](assets/report-images/image-70.png)
 
 **Recomendación:**
 
@@ -4492,7 +4492,7 @@ Convertir la tarjeta de alerta en un acceso al listado filtrado de vehículos co
 
 En «Vehicle & Credential Management», la segunda tarjeta presenta «Toyota HiAce Com…». El nombre completo no puede conocerse directamente desde la vista resumida, pese a que sirve para distinguir vehículos.
 
-![alt text](image-71.png)
+![alt text](assets/report-images/image-71.png)
 
 **Recomendación:**
 
@@ -4507,7 +4507,7 @@ Permitir una segunda línea o desplegar el texto completo al enfocarlo; prioriza
 
 En «Stops and students» aparece «12345» como dirección de parada y el resumen lateral la recoge como primera parada. La interfaz informa explícitamente que la validación geográfica no está disponible. Para un servicio de movilidad escolar, una dirección no localizable puede ocasionar errores de planificación.
 
-![alt text](image-72.png)
+![alt text](assets/report-images/image-72.png)
 
 **Recomendación:**
 
@@ -4522,7 +4522,7 @@ Integrar autocompletado y verificación de direcciones o selección de un punto 
 
 En la esquina superior derecha del bloque «Stops and students» se observan tres controles cuadrados aparentemente vacíos. No existe una etiqueta visible que permita deducir si ordenan, duplican o eliminan paradas.
 
-![alt text](image-73.png)
+![alt text](assets/report-images/image-73.png)
 
 **Recomendación:**
 
@@ -4537,7 +4537,7 @@ Asegurar que cada botón renderice correctamente su icono y cuente con nombre vi
 
 En el primer paso de «New route», «Driver name» es un campo libre, mientras que «Vehicle» utiliza un selector. La escritura manual facilita variantes de nombres y errores de identificación cuando se pretende asociar la ruta a un conductor real.
 
-![alt text](image-74.png)
+![alt text](assets/report-images/image-74.png)
 
 **Recomendación:**
 
@@ -4552,7 +4552,7 @@ Usar un selector o búsqueda de conductores registrados, mostrando datos mínimo
 
 En «Service information», SOAT, CITV y licencia del conductor aparecen como «Pending verification» y con «Valid until: —». No se informa quién verifica, qué necesita el usuario, cuándo se revisará ni la diferencia entre una credencial no declarada y otra en trámite.
 
-![alt text](image-75.png)
+![alt text](assets/report-images/image-75.png)
 
 **Recomendación:**
 
@@ -4568,7 +4568,7 @@ Mostrar un estado por documento («No declarado», «Pendiente», «Verificado»
 
 El vehículo Mercedes-Benz Sprinter aparece con etiqueta verde «Active», mientras que en la vista del tutor sus tres credenciales figuran «Pending verification». No se aclara que «Active» describe el estado operativo declarado del vehículo y no su habilitación documental, por lo que podría interpretarse como una aprobación completa.
 
-![alt text](image-76.png)
+![alt text](assets/report-images/image-76.png)
 
 **Recomendación:**
 
@@ -4581,7 +4581,7 @@ El video About-the-Product presenta la propuesta de Rumbo a los visitantes y usu
 
 **URL del video About-the-Product publicado en YouTube:** https://www.youtube.com/watch?v=n8zE7hQ2HUI
 
-![alt text](image-33.png)
+![alt text](assets/report-images/image-33.png)
 </div>
 
 <br>
@@ -4618,7 +4618,7 @@ El video About-the-Team presenta el proceso de trabajo de AIpaca desde la perspe
 
 <br>
 
-![alt text](image-47.png)
+![alt text](assets/report-images/image-47.png)
 <br>
 <br>
 
