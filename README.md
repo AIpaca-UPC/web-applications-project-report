@@ -46,7 +46,7 @@
 | **v.01.Avn1** | 11/09/2026 | Marcelo Barrientos Quispe<br>Alejandro Diaz Ramirez<br>Geronimo Puma, Kevin Joel<br>Leonardo Miguel Lino Quispe<br>Alexandra Yamile Meza Soza | Se agregaron los siguientes tópicos:<br><br>**Capítulo I: Introducción 1.1.Startup Profile**<br>1.1.1. Descripción de la Startup<br>1.1.2. Perfiles de integrantes del equipo<br>1.2. Solution Profile<br>1.2.1 Antecedentes y problemática<br>1.2.2 Lean UX Process.<br>1.2.2.1. Lean UX Problem Statements.<br>1.2.2.2. Lean UX Assumptions.<br>1.2.2.3. Lean UX Hypothesis Statements.<br>1.2.2.4. Lean UX Canvas.<br>1.3. Segmentos objetivo.<br><br>**Capítulo II: Requirements Elicitation & Analysis**<br>2.1. Competidores.<br>2.1.1. Análisis competitivo.<br>2.1.2. Estrategias y tácticas frente a competidores.<br>2.2. Entrevistas.<br>2.2.1. Diseño de entrevistas.<br>2.2.2. Registro de entrevistas.<br>2.2.3. Análisis de entrevistas.<br>2.3. Needfinding.<br>2.3.1. User Personas.<br>2.3.2. User Task Matrix.<br>2.3.3. User Journey Mapping.<br>2.3.4. Empathy Mapping.<br>2.4. Big Picture Event Storming.<br>2.5. Ubiquitous Language.<br><br>**Capítulo III: Requirements Specification**<br>3.1. User Stories.<br>3.2. Impact Mapping<br>3.3. Product Backlog.<br><br>**Capítulo IV: Product Design**<br>4.1. Style Guidelines.<br>4.1.1. General Style Guidelines.<br>4.1.2. Web Style Guidelines.<br>4.2. Information Architecture.<br>4.2.1. Organization Systems.<br>4.2.2. Labeling Systems.<br>4.2.3. SEO Tags and Meta Tags<br>4.2.4. Searching Systems.<br>4.2.5. Navigation Systems.<br>4.3. Landing Page UI Design.<br>4.3.1. Landing Page Wireframe.<br>4.3.2. Landing Page Mock-up.<br>4.4. Web Applications UX/UI Design.<br>4.4.1. Web Applications Wireframes.<br>4.4.2. Web Applications Wireflow Diagrams.<br>4.4.2. Web Applications Mock-ups.<br>4.4.3. Web Applications User Flow Diagrams.<br>4.5. Web Applications Prototyping.<br>4.6. Domain-Driven Software Architecture.<br>4.6.1. Design-Level Event Storming.<br>4.6.2. Software Architecture Context Diagram.<br>4.6.3. Software Architecture Container Diagrams.<br>4.6.4. Software Architecture Components Diagrams.<br>4.7. Software Object-Oriented Design.<br>4.7.1. Class Diagrams.<br>4.8. Database Design.<br>4.8.1. Database Diagrams.<br><br>**Capítulo V: Product Implementation, Validation & Deployment**<br>5.1. Software Configuration Management.<br>5.1.1. Software Development Environment Configuration.<br>5.1.2. Source Code Management.<br>5.1.3. Source Code Style Guide & Conventions.<br>5.1.4. Software Deployment Configuration.<br>5.2. Landing Page, Services & Applications Implementation.<br>5.2.X. Sprint n<br>5.2.X.1. Sprint Planning n.<br>5.2.X.2. Aspect Leaders and Collaborators.<br>5.2.X.3. Sprint Backlog n.<br>5.2.X.4. Development Evidence for Sprint Review.<br>5.2.X.5. Execution Evidence for Sprint Review.<br>5.2.X.6. Services Documentation Evidence for Sprint Review.<br>5.2.X.7. Software Deployment Evidence for Sprint Review.<br>5.2.X.8. Team Collaboration Insights during Sprint.
 | **v.02.TB1** | 12/05/2026 |  Marcelo Barrientos Quispe<br>Alejandro Diaz Ramirez<br>Geronimo Puma, Kevin Joel<br>Leonardo Miguel Lino Quispe<br>Alexandra Yamile Meza Soza  | Se agregaron los siguientes tópicos:<br><br>**Capítulo I: Introducción 1.1.Startup Profile**<br>1.1.1. Descripción de la Startup<br>1.1.2. Perfiles de integrantes del equipo<br>1.2. Solution Profile<br>1.2.1 Antecedentes y problemática<br>1.2.2 Lean UX Process.<br>1.2.2.1. Lean UX Problem Statements.<br>1.2.2.2. Lean UX Assumptions.<br>1.2.2.3. Lean UX Hypothesis Statements.<br>1.2.2.4. Lean UX Canvas.<br>1.3. Segmentos objetivo.<br><br>**Capítulo II: Requirements Elicitation & Analysis**<br>2.1. Competidores.<br>2.1.1. Análisis competitivo.<br>2.1.2. Estrategias y tácticas frente a competidores.<br>2.2. Entrevistas.<br>2.2.1. Diseño de entrevistas.<br>2.2.2. Registro de entrevistas.<br>2.2.3. Análisis de entrevistas.<br>2.3. Needfinding.<br>2.3.1. User Personas.<br>2.3.2. User Task Matrix.<br>2.3.3. User Journey Mapping.<br>2.3.4. Empathy Mapping.<br>2.4. Big Picture Event Storming.<br>2.5. Ubiquitous Language.<br><br>**Capítulo III: Requirements Specification**<br>3.1. User Stories.<br>3.2. Impact Mapping<br>3.3. Product Backlog.<br><br>**Capítulo IV: Product Design**<br>4.1. Style Guidelines.<br>4.1.1. General Style Guidelines.<br>4.1.2. Web Style Guidelines.<br>4.2. Information Architecture.<br>4.2.1. Organization Systems.<br>4.2.2. Labeling Systems.<br>4.2.3. SEO Tags and Meta Tags<br>4.2.4. Searching Systems.<br>4.2.5. Navigation Systems.<br>4.3. Landing Page UI Design.<br>4.3.1. Landing Page Wireframe.<br>4.3.2. Landing Page Mock-up.<br>4.4. Web Applications UX/UI Design.<br>4.4.1. Web Applications Wireframes.<br>4.4.2. Web Applications Wireflow Diagrams.<br>4.4.2. Web Applications Mock-ups.<br>4.4.3. Web Applications User Flow Diagrams.<br>4.5. Web Applications Prototyping.<br>4.6. Domain-Driven Software Architecture.<br>4.6.1. Design-Level Event Storming.<br>4.6.2. Software Architecture Context Diagram.<br>4.6.3. Software Architecture Container Diagrams.<br>4.6.4. Software Architecture Components Diagrams.<br>4.7. Software Object-Oriented Design.<br>4.7.1. Class Diagrams.<br>4.8. Database Design.<br>4.8.1. Database Diagrams.<br><br>**Capítulo V: Product Implementation, Validation & Deployment**<br>5.1. Software Configuration Management.<br>5.1.1. Software Development Environment Configuration.<br>5.1.2. Source Code Management.<br>5.1.3. Source Code Style Guide & Conventions.<br>5.1.4. Software Deployment Configuration.<br>5.2. Landing Page, Services & Applications Implementation.<br>5.2.X. Sprint n<br>5.2.X.1. Sprint Planning n.<br>5.2.X.2. Aspect Leaders and Collaborators.<br>5.2.X.3. Sprint Backlog n.<br>5.2.X.4. Development Evidence for Sprint Review.<br>5.2.X.5. Execution Evidence for Sprint Review.<br>5.2.X.6. Services Documentation Evidence for Sprint Review.<br>5.2.X.7. Software Deployment Evidence for Sprint Review.<br>5.2.X.8. Team Collaboration Insights during Sprint.<br>5.2.2. Sprint 2<br>5.2.2.1.Sprint Planning 2.<br>5.2.2.2. Aspect Leaders and Collaborators.<br>5.2.2.3.Sprint Backlog 2.<br>5.2.2.4.Development Evidence for Sprint Review.<br>5.2.2.5.Execution Evidence for Sprint Review.<br>5.2.2.6.Services Documentation Evidence for Sprint Review.<br>5.2.2.7.Software Deployment Evidence for Sprint Review.<br>5.2.2.8.Team Collaboration Insights during Sprint.  |
 | **v.03.AV2** | 15/06/2026 | Marcelo Barrientos Quispe<br>Alejandro Diaz Ramirez<br>Geronimo Puma, Kevin Joel<br>Leonardo Miguel Lino Quispe<br>Alexandra Yamile Meza Soza | Se agregaron los siguientes tópicos:<br><br>**Capítulo I: Introducción 1.1.Startup Profile**<br>1.1.1. Descripción de la Startup<br>1.1.2. Perfiles de integrantes del equipo<br>1.2. Solution Profile<br>1.2.1 Antecedentes y problemática<br>1.2.2 Lean UX Process.<br>1.2.2.1. Lean UX Problem Statements.<br>1.2.2.2. Lean UX Assumptions.<br>1.2.2.3. Lean UX Hypothesis Statements.<br>1.2.2.4. Lean UX Canvas.<br>1.3. Segmentos objetivo.<br><br>**Capítulo II: Requirements Elicitation & Analysis**<br>2.1. Competidores.<br>2.1.1. Análisis competitivo.<br>2.1.2. Estrategias y tácticas frente a competidores.<br>2.2. Entrevistas.<br>2.2.1. Diseño de entrevistas.<br>2.2.2. Registro de entrevistas.<br>2.2.3. Análisis de entrevistas.<br>2.3. Needfinding.<br>2.3.1. User Personas.<br>2.3.2. User Task Matrix.<br>2.3.3. User Journey Mapping.<br>2.3.4. Empathy Mapping.<br>2.4. Big Picture Event Storming.<br>2.5. Ubiquitous Language.<br><br>**Capítulo III: Requirements Specification**<br>3.1. User Stories.<br>3.2. Impact Mapping<br>3.3. Product Backlog.<br><br>**Capítulo IV: Product Design**<br>4.1. Style Guidelines.<br>4.1.1. General Style Guidelines.<br>4.1.2. Web Style Guidelines.<br>4.2. Information Architecture.<br>4.2.1. Organization Systems.<br>4.2.2. Labeling Systems.<br>4.2.3. SEO Tags and Meta Tags<br>4.2.4. Searching Systems.<br>4.2.5. Navigation Systems.<br>4.3. Landing Page UI Design.<br>4.3.1. Landing Page Wireframe.<br>4.3.2. Landing Page Mock-up.<br>4.4. Web Applications UX/UI Design.<br>4.4.1. Web Applications Wireframes.<br>4.4.2. Web Applications Wireflow Diagrams.<br>4.4.2. Web Applications Mock-ups.<br>4.4.3. Web Applications User Flow Diagrams.<br>4.5. Web Applications Prototyping.<br>4.6. Domain-Driven Software Architecture.<br>4.6.1. Design-Level Event Storming.<br>4.6.2. Software Architecture Context Diagram.<br>4.6.3. Software Architecture Container Diagrams.<br>4.6.4. Software Architecture Components Diagrams.<br>4.7. Software Object-Oriented Design.<br>4.7.1. Class Diagrams.<br>4.8. Database Design.<br>4.8.1. Database Diagrams.<br><br>**Capítulo V: Product Implementation, Validation & Deployment**<br>5.1. Software Configuration Management.<br>5.1.1. Software Development Environment Configuration.<br>5.1.2. Source Code Management.<br>5.1.3. Source Code Style Guide & Conventions.<br>5.1.4. Software Deployment Configuration.<br>5.2. Landing Page, Services & Applications Implementation.<br>5.2.1. Sprint n<br>5.2.1.1. Sprint Planning n.<br>5.2.1.2. Aspect Leaders and Collaborators.<br>5.2.1.3. Sprint Backlog n.<br>5.2.1.4. Development Evidence for Sprint Review.<br>5.2.1.5. Execution Evidence for Sprint Review.<br>5.2.1.6. Services Documentation Evidence for Sprint Review.<br>5.2.1.7. Software Deployment Evidence for Sprint Review.<br>5.2.1.8. Team Collaboration Insights during Sprint.<br>5.2.2. Sprint 2<br>5.2.2.1.Sprint Planning 2.<br>5.2.2.2. Aspect Leaders and Collaborators.<br>5.2.2.3.Sprint Backlog 2.<br>5.2.2.4.Development Evidence for Sprint Review.<br>5.2.2.5.Execution Evidence for Sprint Review.<br>5.2.2.6.Services Documentation Evidence for Sprint Review.<br>5.2.2.7.Software Deployment Evidence for Sprint Review.<br>5.2.2.8.Team Collaboration Insights during Sprint.<br>5.2.3. Sprint 3<br>5.2.3.1.Sprint Planning 3.<br>5.2.3.2. Aspect Leaders and Collaborators.<br>5.2.3.3.Sprint Backlog 3.<br>5.2.3.4.Development Evidence for Sprint Review.<br>5.2.3.5.Execution Evidence for Sprint Review.<br>5.2.3.6.Services Documentation Evidence for Sprint Review.<br>5.2.3.7.Software Deployment Evidence for Sprint Review.<br>5.2.3.8.Team Collaboration Insights during Sprint.<br>5.3. Validation Interviews.<br>5.3.1. Diseño de Entrevistas.<br>5.3.2. Registro de Entrevistas.<br>5.3.3. Evaluaciones según heurísticas.<br>5.4. Video About-the-Product.| 
-| **v.04.TB2** | 03/12/2026 | Marcelo Barrientos Quispe<br>Alejandro Diaz Ramirez<br>Geronimo Puma, Kevin Joel<br>Leonardo Miguel Lino Quispe<br>Alexandra Yamile Meza Soza | Se agregaron y actualizaron los siguientes tópicos (alcance previsto de TB2, en actualización):<br><br>**Capítulo I: Introducción 1.1.Startup Profile**<br>1.1.1. Descripción de la Startup<br>1.1.2. Perfiles de integrantes del equipo<br>1.2. Solution Profile<br>1.2.1 Antecedentes y problemática<br>1.2.2 Lean UX Process.<br>1.2.2.1. Lean UX Problem Statements.<br>1.2.2.2. Lean UX Assumptions.<br>1.2.2.3. Lean UX Hypothesis Statements.<br>1.2.2.4. Lean UX Canvas.<br>1.3. Segmentos objetivo.<br><br>**Capítulo II: Requirements Elicitation & Analysis**<br>2.1. Competidores.<br>2.1.1. Análisis competitivo.<br>2.1.2. Estrategias y tácticas frente a competidores.<br>2.2. Entrevistas.<br>2.2.1. Diseño de entrevistas.<br>2.2.2. Registro de entrevistas.<br>2.2.3. Análisis de entrevistas.<br>2.3. Needfinding.<br>2.3.1. User Personas.<br>2.3.2. User Task Matrix.<br>2.3.3. User Journey Mapping.<br>2.3.4. Empathy Mapping.<br>2.4. Big Picture Event Storming.<br>2.5. Ubiquitous Language.<br><br>**Capítulo III: Requirements Specification**<br>3.1. User Stories.<br>3.2. Impact Mapping<br>3.3. Product Backlog.<br><br>**Capítulo IV: Product Design**<br>4.1. Style Guidelines.<br>4.1.1. General Style Guidelines.<br>4.1.2. Web Style Guidelines.<br>4.2. Information Architecture.<br>4.2.1. Organization Systems.<br>4.2.2. Labeling Systems.<br>4.2.3. SEO Tags and Meta Tags<br>4.2.4. Searching Systems.<br>4.2.5. Navigation Systems.<br>4.3. Landing Page UI Design.<br>4.3.1. Landing Page Wireframe.<br>4.3.2. Landing Page Mock-up.<br>4.4. Web Applications UX/UI Design.<br>4.4.1. Web Applications Wireframes.<br>4.4.2. Web Applications Wireflow Diagrams.<br>4.4.2. Web Applications Mock-ups.<br>4.4.3. Web Applications User Flow Diagrams.<br>4.5. Web Applications Prototyping.<br>4.6. Domain-Driven Software Architecture.<br>4.6.1. Design-Level Event Storming.<br>4.6.2. Software Architecture Context Diagram.<br>4.6.3. Software Architecture Container Diagrams.<br>4.6.4. Software Architecture Components Diagrams.<br>4.7. Software Object-Oriented Design.<br>4.7.1. Class Diagrams.<br>4.8. Database Design.<br>4.8.1. Database Diagrams.<br><br>**Capítulo V: Product Implementation, Validation & Deployment**<br>5.1. Software Configuration Management.<br>5.1.1. Software Development Environment Configuration.<br>5.1.2. Source Code Management.<br>5.1.3. Source Code Style Guide & Conventions.<br>5.1.4. Software Deployment Configuration.<br>5.2. Landing Page, Services & Applications Implementation.<br>5.2.1. Sprint n<br>5.2.1.1. Sprint Planning n.<br>5.2.1.2. Aspect Leaders and Collaborators.<br>5.2.1.3. Sprint Backlog n.<br>5.2.1.4. Development Evidence for Sprint Review.<br>5.2.1.5. Execution Evidence for Sprint Review.<br>5.2.1.6. Services Documentation Evidence for Sprint Review.<br>5.2.1.7. Software Deployment Evidence for Sprint Review.<br>5.2.1.8. Team Collaboration Insights during Sprint.<br>5.2.2. Sprint 2<br>5.2.2.1.Sprint Planning 2.<br>5.2.2.2. Aspect Leaders and Collaborators.<br>5.2.2.3.Sprint Backlog 2.<br>5.2.2.4.Development Evidence for Sprint Review.<br>5.2.2.5.Execution Evidence for Sprint Review.<br>5.2.2.6.Services Documentation Evidence for Sprint Review.<br>5.2.2.7.Software Deployment Evidence for Sprint Review.<br>5.2.2.8.Team Collaboration Insights during Sprint.<br>5.2.3. Sprint 3<br>5.2.3.1.Sprint Planning 3.<br>5.2.3.2. Aspect Leaders and Collaborators.<br>5.2.3.3.Sprint Backlog 3.<br>5.2.3.4.Development Evidence for Sprint Review.<br>5.2.3.5.Execution Evidence for Sprint Review.<br>5.2.3.6.Services Documentation Evidence for Sprint Review.<br>5.2.3.7.Software Deployment Evidence for Sprint Review.<br>5.2.3.8.Team Collaboration Insights during Sprint.<br>5.2.4. Sprint 4.<br>5.2.4.1. Sprint Planning 4.<br>5.2.4.2. Aspect Leaders and Collaborators.<br>5.2.4.3. Sprint Backlog 4.<br>5.2.4.4. Development Evidence for Sprint Review.<br>5.2.4.5. Execution Evidence for Sprint Review.<br>5.2.4.6. Services Documentation Evidence for Sprint Review.<br>5.2.4.7. Software Deployment Evidence for Sprint Review.<br>5.2.4.8. Team Collaboration Insights during Sprint.<br>5.3. Validation Interviews.<br>5.3.1. Diseño de Entrevistas.<br>5.3.2. Registro de Entrevistas.<br>5.3.3. Evaluaciones según heurísticas.<br>5.4. Video About-the-Product.<br><br>**Secciones complementarias**<br>Project Report Collaboration Insights.<br>Student Outcome.<br>Conclusiones.<br>Recomendaciones.<br>Video About-the-Team.<br>Bibliografía.<br>Anexos. |
+| **v.04.TB2** | 03/12/2026 | Marcelo Barrientos Quispe<br>Geronimo Puma, Kevin Joel<br>Leonardo Miguel Lino Quispe<br>Alexandra Yamile Meza Soza | Se agregaron y actualizaron los siguientes tópicos (alcance previsto de TB2, en actualización):<br><br>**Capítulo I: Introducción 1.1.Startup Profile**<br>1.1.1. Descripción de la Startup<br>1.1.2. Perfiles de integrantes del equipo<br>1.2. Solution Profile<br>1.2.1 Antecedentes y problemática<br>1.2.2 Lean UX Process.<br>1.2.2.1. Lean UX Problem Statements.<br>1.2.2.2. Lean UX Assumptions.<br>1.2.2.3. Lean UX Hypothesis Statements.<br>1.2.2.4. Lean UX Canvas.<br>1.3. Segmentos objetivo.<br><br>**Capítulo II: Requirements Elicitation & Analysis**<br>2.1. Competidores.<br>2.1.1. Análisis competitivo.<br>2.1.2. Estrategias y tácticas frente a competidores.<br>2.2. Entrevistas.<br>2.2.1. Diseño de entrevistas.<br>2.2.2. Registro de entrevistas.<br>2.2.3. Análisis de entrevistas.<br>2.3. Needfinding.<br>2.3.1. User Personas.<br>2.3.2. User Task Matrix.<br>2.3.3. User Journey Mapping.<br>2.3.4. Empathy Mapping.<br>2.4. Big Picture Event Storming.<br>2.5. Ubiquitous Language.<br><br>**Capítulo III: Requirements Specification**<br>3.1. User Stories.<br>3.2. Impact Mapping<br>3.3. Product Backlog.<br><br>**Capítulo IV: Product Design**<br>4.1. Style Guidelines.<br>4.1.1. General Style Guidelines.<br>4.1.2. Web Style Guidelines.<br>4.2. Information Architecture.<br>4.2.1. Organization Systems.<br>4.2.2. Labeling Systems.<br>4.2.3. SEO Tags and Meta Tags<br>4.2.4. Searching Systems.<br>4.2.5. Navigation Systems.<br>4.3. Landing Page UI Design.<br>4.3.1. Landing Page Wireframe.<br>4.3.2. Landing Page Mock-up.<br>4.4. Web Applications UX/UI Design.<br>4.4.1. Web Applications Wireframes.<br>4.4.2. Web Applications Wireflow Diagrams.<br>4.4.2. Web Applications Mock-ups.<br>4.4.3. Web Applications User Flow Diagrams.<br>4.5. Web Applications Prototyping.<br>4.6. Domain-Driven Software Architecture.<br>4.6.1. Design-Level Event Storming.<br>4.6.2. Software Architecture Context Diagram.<br>4.6.3. Software Architecture Container Diagrams.<br>4.6.4. Software Architecture Components Diagrams.<br>4.7. Software Object-Oriented Design.<br>4.7.1. Class Diagrams.<br>4.8. Database Design.<br>4.8.1. Database Diagrams.<br><br>**Capítulo V: Product Implementation, Validation & Deployment**<br>5.1. Software Configuration Management.<br>5.1.1. Software Development Environment Configuration.<br>5.1.2. Source Code Management.<br>5.1.3. Source Code Style Guide & Conventions.<br>5.1.4. Software Deployment Configuration.<br>5.2. Landing Page, Services & Applications Implementation.<br>5.2.1. Sprint n<br>5.2.1.1. Sprint Planning n.<br>5.2.1.2. Aspect Leaders and Collaborators.<br>5.2.1.3. Sprint Backlog n.<br>5.2.1.4. Development Evidence for Sprint Review.<br>5.2.1.5. Execution Evidence for Sprint Review.<br>5.2.1.6. Services Documentation Evidence for Sprint Review.<br>5.2.1.7. Software Deployment Evidence for Sprint Review.<br>5.2.1.8. Team Collaboration Insights during Sprint.<br>5.2.2. Sprint 2<br>5.2.2.1.Sprint Planning 2.<br>5.2.2.2. Aspect Leaders and Collaborators.<br>5.2.2.3.Sprint Backlog 2.<br>5.2.2.4.Development Evidence for Sprint Review.<br>5.2.2.5.Execution Evidence for Sprint Review.<br>5.2.2.6.Services Documentation Evidence for Sprint Review.<br>5.2.2.7.Software Deployment Evidence for Sprint Review.<br>5.2.2.8.Team Collaboration Insights during Sprint.<br>5.2.3. Sprint 3<br>5.2.3.1.Sprint Planning 3.<br>5.2.3.2. Aspect Leaders and Collaborators.<br>5.2.3.3.Sprint Backlog 3.<br>5.2.3.4.Development Evidence for Sprint Review.<br>5.2.3.5.Execution Evidence for Sprint Review.<br>5.2.3.6.Services Documentation Evidence for Sprint Review.<br>5.2.3.7.Software Deployment Evidence for Sprint Review.<br>5.2.3.8.Team Collaboration Insights during Sprint.<br>5.2.4. Sprint 4.<br>5.2.4.1. Sprint Planning 4.<br>5.2.4.2. Aspect Leaders and Collaborators.<br>5.2.4.3. Sprint Backlog 4.<br>5.2.4.4. Development Evidence for Sprint Review.<br>5.2.4.5. Execution Evidence for Sprint Review.<br>5.2.4.6. Services Documentation Evidence for Sprint Review.<br>5.2.4.7. Software Deployment Evidence for Sprint Review.<br>5.2.4.8. Team Collaboration Insights during Sprint.<br>5.3. Validation Interviews.<br>5.3.1. Diseño de Entrevistas.<br>5.3.2. Registro de Entrevistas.<br>5.3.3. Evaluaciones según heurísticas.<br>5.4. Video About-the-Product.<br><br>**Secciones complementarias**<br>Project Report Collaboration Insights.<br>Student Outcome.<br>Conclusiones.<br>Recomendaciones.<br>Video About-the-Team.<br>Bibliografía.<br>Anexos. |
 
 
 ---
@@ -252,9 +252,8 @@ El curso contribuye al cumplimiento del **ABET – EAC – Student Outcome 5**: 
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 |---|---|---|
-| Trabaja en equipo para proporcionar liderazgo en forma conjunta. | **Barrientos Quispe, Marcelo:** **AV1:** liderazgo y desarrollo del Capítulo I. **TB1:** liderazgo y desarrollo del Bounded Context de Vehicle & Credential Management en el frontend. **AV2:** desarrollo e implementación del Bounded Context de Vehicle & Credential Management en el backend. **TB2:** asumió el liderazgo de Vehicle & Credential Management, Identity & Access Management y Trip Execution & Monitoring, coordinando la incorporación de estos dos últimos contextos a los Web Services. <br><br> **Meza Soza, Alexandra Yamile:** **AV1:** liderazgo y desarrollo del Capítulo II. **TB1:** liderazgo y desarrollo de los Bounded Contexts de Notifications Management e Incidents and Delays Management en el frontend. **AV2:** desarrollo e implementación de los mismos Bounded Contexts en el backend. **TB2:** mantiene el liderazgo de Alerting & Incident Management y la responsabilidad de completar la integración de notificaciones, incidencias y preferencias de aviso. <br><br> **Lino Quispe, Leonardo Miguel:** **AV1:** liderazgo de los Capítulos III y V e integración de evidencias. **TB1:** liderazgo y desarrollo del Bounded Context de Routes & Trip Planning en el frontend. **AV2:** desarrollo e implementación del mismo Bounded Context en el backend. **TB2:** mantiene el liderazgo de Route & Schedule Management y coordina la actualización del Project Report y la planificación del Sprint 4. <br><br> **Geronimo Puma, Kevin Joel:** **AV1:** desarrollo conjunto del Capítulo IV. **TB1:** liderazgo y desarrollo del Bounded Context de Billing & Subscriptions Management en el frontend. **AV2:** desarrollo e implementación del mismo Bounded Context en el backend. **TB2:** lidera la integración de Subscriptions & Billing con los Web Services propios de Rumbo. <br><br> **Díaz Ramírez, Alejandro:** **AV1:** desarrollo conjunto del Capítulo IV. **TB1:** liderazgo y desarrollo del Bounded Context de Students Management en el frontend. **AV2:** desarrollo e implementación del mismo Bounded Context en el backend. **TB2:** mantiene el liderazgo de Profiles & Relationship Management y la responsabilidad de completar su integración con los demás contextos. | El equipo distribuyó el liderazgo de acuerdo con las responsabilidades de cada integrante, tanto en la elaboración del Project Report como en el desarrollo de los Bounded Contexts. Esta organización permitió que cada miembro asumiera la responsabilidad de su propio contexto y contribuyera a la integración de los entregables. En el TB2 se redistribuyó el liderazgo de IAM y Trips hacia Marcelo, manteniendo las responsabilidades de los demás integrantes para coordinar la integración final de Rumbo. |
-| Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos. | **Barrientos Quispe, Marcelo — AV1:** colaboró en la elaboración del Project Report y en el desarrollo del Capítulo I. **TB1:** implementó y configuró el frontend de Vehicle & Credential Management utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend correspondientes a Vehicle & Credential Management. **TB2:** incorporó al backend los contextos Identity & Access Management y Trip Execution & Monitoring, registró sus servicios y agregó las migraciones de usuarios y viajes; también realizó mejoras en Vehicles. La validación funcional integrada continúa pendiente. <br><br> **Meza Soza, Alexandra Yamile — AV1:** colaboró en la elaboración del Project Report y en el desarrollo del Capítulo II. **TB1:** implementó y configuró los frontend de Notifications Management e Incidents and Delays Management utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend de ambos Bounded Contexts. **TB2:** asumió las actividades de resolución de incidencias, entrega de avisos y configuración de preferencias registradas en el Sprint 4 de Jira. <br><br> **Lino Quispe, Leonardo Miguel — AV1:** colaboró en la elaboración de los Capítulos III y V y en la integración de evidencias. **TB1:** implementó y configuró el frontend de Routes & Trip Planning utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend de Routes & Trip Planning. **TB2:** organizó las imágenes del Project Report, actualizó el registro de versiones y el Sprint 4, y distribuyó las actividades en Jira. Tiene a su cargo las mejoras de integración y validación de rutas. <br><br> **Geronimo Puma, Kevin Joel — AV1:** colaboró en el desarrollo del Capítulo IV. **TB1:** implementó y configuró el frontend de Billing & Subscriptions Management utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend de Billing & Subscriptions Management. **TB2:** integró el frontend de suscripciones y facturación con los servicios backend mediante el Pull Request #28; queda por comprobar su funcionamiento en la versión final. <br><br> **Díaz Ramírez, Alejandro — AV1:** colaboró en el desarrollo del Capítulo IV. **TB1:** implementó y configuró el frontend de Students Management utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend de Students Management. **TB2:** asumió las tareas del Sprint 4 relacionadas con el registro y vinculación de estudiantes, así como la integración de los servicios de Profiles & Relationship Management. | La distribución del trabajo por Bounded Context permitió que cada integrante desarrollara y configurara su propio módulo tanto en el frontend como en el backend. Asimismo, el uso de herramientas colaborativas, ramas feature, develop y Pull Requests facilitó la integración de los componentes, el seguimiento de las contribuciones y el cumplimiento de los objetivos establecidos para cada entrega. En el TB2, la planificación de las actividades mediante Jira y la integración progresiva de los cambios en GitHub permiten dar seguimiento a los objetivos compartidos y a las tareas pendientes de validación. |
-
+| **Trabaja en equipo para proporcionar liderazgo en forma conjunta.** | **Barrientos Quispe, Marcelo:** **AV1:** liderazgo y desarrollo del Capítulo I. **TB1:** liderazgo y desarrollo del Bounded Context de Vehicle & Credential Management en el frontend. **AV2:** desarrollo e implementación del Bounded Context de Vehicle & Credential Management en el backend. **TB2:** asumió el liderazgo de las actividades relacionadas con Vehicle, encargándose de corregir las interfaces del frontend y completar su Bounded Context. <br><br> **Meza Sosa, Alexandra Yamile:** **AV1:** liderazgo y desarrollo del Capítulo II. **TB1:** liderazgo y desarrollo de los Bounded Contexts de Notifications Management e Incidents and Delays Management en el frontend. **AV2:** desarrollo e implementación de los mismos Bounded Contexts en el backend. **TB2:** asumió la responsabilidad de la documentación del Project Report y de completar el Bounded Context de Alerting and Notifications. <br><br> **Lino Quispe, Leonardo Miguel:** **AV1:** liderazgo de los Capítulos III y V e integración de evidencias. **TB1:** liderazgo y desarrollo del Bounded Context de Routes & Trip Planning en el frontend. **AV2:** desarrollo e implementación del mismo Bounded Context en el backend. **TB2:** asumió el liderazgo de las actividades de integración y de completar el Bounded Context de Routes and Trip Schedule. <br><br> **Geronimo Puma, Kevin Joel:** **AV1:** desarrollo conjunto del Capítulo IV. **TB1:** liderazgo y desarrollo del Bounded Context de Billing & Subscriptions Management en el frontend. **AV2:** desarrollo e implementación del mismo Bounded Context en el backend. **TB2:** asumió la responsabilidad de actualizar la Landing Page y completar el Bounded Context de Subscription and Billing. <br><br> **Díaz Ramírez, Alejandro:** **AV1:** desarrollo conjunto del Capítulo IV. **TB1:** liderazgo y desarrollo del Bounded Context de Students Management en el frontend. **AV2:** desarrollo e implementación del mismo Bounded Context en el backend. | El equipo distribuyó el liderazgo de acuerdo con las responsabilidades y los Bounded Contexts asignados a cada integrante. Esta organización permitió mantener la continuidad del trabajo realizado en las entregas anteriores y establecer responsabilidades específicas para el TB2. En esta última entrega, las actividades se concentraron en completar los Bounded Contexts, corregir las interfaces del frontend, actualizar la Landing Page, realizar la integración de componentes y finalizar la documentación del proyecto. |
+| **Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos.** | **Barrientos Quispe, Marcelo — AV1:** colaboró en la elaboración del Project Report y en el desarrollo del Capítulo I. **TB1:** implementó y configuró el frontend de Vehicle & Credential Management utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend correspondientes a Vehicle & Credential Management. **TB2:** realizó correcciones en las interfaces del frontend y completó las funcionalidades correspondientes al Bounded Context de Vehicle. <br><br> **Meza Sosa, Alexandra Yamile — AV1:** colaboró en la elaboración del Project Report y en el desarrollo del Capítulo II. **TB1:** implementó y configuró los frontend de Notifications Management e Incidents and Delays Management utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend de ambos Bounded Contexts. **TB2:** realizó la documentación y actualización del Project Report, además de completar las funcionalidades correspondientes al Bounded Context de Alerting and Notifications. <br><br> **Lino Quispe, Leonardo Miguel — AV1:** colaboró en la elaboración de los Capítulos III y V y en la integración de evidencias. **TB1:** implementó y configuró el frontend de Routes & Trip Planning utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend de Routes & Trip Planning. **TB2:** realizó las actividades de integración del proyecto y completó las funcionalidades correspondientes al Bounded Context de Routes and Trip Schedule. <br><br> **Geronimo Puma, Kevin Joel — AV1:** colaboró en el desarrollo del Capítulo IV. **TB1:** implementó y configuró el frontend de Billing & Subscriptions Management utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend de Billing & Subscriptions Management. **TB2:** actualizó la Landing Page de Rumbo y completó las funcionalidades correspondientes al Bounded Context de Subscription and Billing. <br><br> **Díaz Ramírez, Alejandro — AV1:** colaboró en el desarrollo del Capítulo IV. **TB1:** implementó y configuró el frontend de Students Management utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend de Students Management. | La distribución de responsabilidades permitió que cada integrante contribuyera al cumplimiento de los objetivos establecidos para el proyecto, manteniendo la continuidad del trabajo desarrollado en las entregas anteriores. Durante el TB2, el equipo concentró sus esfuerzos en completar los Bounded Contexts asignados, corregir las interfaces existentes, actualizar la Landing Page, integrar los componentes desarrollados y consolidar la documentación del proyecto. Asimismo, la planificación de actividades permitió organizar el trabajo de los cuatro integrantes que participaron en esta entrega y dar seguimiento a sus respectivas responsabilidades. |
 ---
 
 # Capítulo I: Introducción
@@ -2516,7 +2515,7 @@ El workflow de deployment ejecuta la instalación de dependencias, la compilaci�
 <!-- PENDIENTE IMAGEN C5-03: Captura de GitHub Actions mostrando build y deploy exitosos. -->
 
 <div align="center">
-  <img src="./assets/chapter5/web-application.png" alt="Frontend Web Application de Rumbo desplegada públicamente en Vercel" width="95%">
+  <img src="./assets/chapter05/web-application.png" alt="Frontend Web Application de Rumbo desplegada públicamente en Vercel" width="95%">
 </div>
 
 ## 5.2. Landing Page, Services & Applications Implementation
@@ -2537,18 +2536,18 @@ La implementación actual de la Landing Page se traza contra las User Stories de
 
 #### 5.2.1.1. Sprint Planning 1
 
-En esta sección se registran los principales acuerdos del Sprint Planning Meeting de Sprint 1 utilizando la estructura indicada en el Final Project Statement.
+En esta sección se presentan los principales acuerdos del Sprint Planning Meeting del Sprint 1, en el cual se estableció como objetivo principal desarrollar la landing page de Rumbo, con la finalidad de que los usuarios objetivo (tutores, padres y conductores) puedan conocer la información, funcionalidades y beneficios del producto.
 
 <table>
   <tbody>
     <tr><th>Sprint #</th><td>Sprint 1</td></tr>
     <tr><th colspan="2">Sprint Planning Background</th></tr>
     <tr><td colspan="2">Primera iteración de implementación del producto. El alcance se concentra en la Landing Page pública de Rumbo.</td></tr>
-    <tr><th>Date</th><td>2026-09-09</td></tr>
-    <tr><th>Time</th><td>No registrado en la evidencia disponible.</td></tr>
-    <tr><th>Location</th><td>No registrado en la evidencia disponible.</td></tr>
-    <tr><th>Prepared By</th><td>Lino Quispe, Leonardo Miguel</td></tr>
-    <tr><th>Attendees (to planning meeting)</th><td>Díaz Ramírez, Alejandro / Geronimo Puma, Kevin Joel / Lino Quispe, Leonardo Miguel / Meza Soza, Alexandra Yamile / Pareja Caceres, Diana</td></tr>
+    <tr><th>Date</th><td>09/09/2026</td></tr>
+    <tr><th>Time</th><td>17:00 - 19:00</td></tr>
+    <tr><th>Location</th><td>Virtual, Google Meet</td></tr>
+    <tr><th>Prepared By</th><td>Barrientos Quispe, Marcelo</td></tr>
+    <tr><th>Attendees (to planning meeting)</th><td>Díaz Ramírez, Alejandro / Geronimo Puma, Kevin Joel / Lino Quispe, Leonardo Miguel / Meza Soza, Alexandra Yamile / Barrientos Quispe, Marcelo</td></tr>
     <tr><th>Sprint 0 Review Summary</th><td>No aplica.</td></tr>
     <tr><th>Sprint 0 Retrospective Summary</th><td>No aplica.</td></tr>
     <tr><th colspan="2">Sprint Goal &amp; User Stories</th></tr>
@@ -2558,11 +2557,23 @@ En esta sección se registran los principales acuerdos del Sprint Planning Meeti
   </tbody>
 </table>
 
-La equivalencia usada para la estimación es la indicada por el docente: **1 SP ≈ 1–2 días de trabajo** y **8 SP ≈ un Sprint completo de dos semanas**. Los Story Points no se calculan sumando horas de forma directa; las horas se utilizan para dimensionar las Tasks y comprobar que ninguna supere aproximadamente 8 horas.
-
 #### 5.2.1.2. Aspect Leaders and Collaborators
 
-La Leadership-and-Collaboration Matrix (LACX) identifica para cada aspecto del alcance del Sprint quién actúa como Leader (L) y quiénes participan como Collaborators (C). La asignación mantiene relación con las Tasks del Sprint Backlog.
+La Leadership-and-Collaboration Matrix (LACX) identifica, para cada aspecto del alcance del Sprint, al integrante que asume el rol de Leader (L) y a quienes participan como Collaborators (C). Esta asignación mantiene correspondencia con las Tasks definidas en el Sprint Backlog.
+
+En este sprint, las actividades se centraron principalmente en la investigación, documentación, diseño, desarrollo y despliegue del proyecto, organizándose en los siguientes aspectos:
+
+- **Project Report / Chapter V:** Elaboración y actualización de la documentación del proyecto, incluyendo la descripción de los avances, actividades realizadas y resultados obtenidos durante el sprint.
+
+- **Research & Interviews:** Investigación del público objetivo y recopilación de información mediante entrevistas para identificar sus necesidades, expectativas y principales problemáticas.
+
+- **Landing Page UX/UI:** Diseño de la experiencia e interfaz de usuario de la landing page, considerando la organización del contenido, la navegación y la presentación visual del producto.
+
+- **Landing Page Development:** Desarrollo e implementación de la landing page de Rumbo, incorporando las secciones, funcionalidades y elementos visuales definidos durante la etapa de diseño.
+
+- **Requirements & Product Design:** Identificación y definición de los requisitos del producto, así como la elaboración de los artefactos de análisis y diseño necesarios para orientar su desarrollo.
+
+- **Deployment & Evidence:** Despliegue de la landing page y recopilación de evidencias que permitan verificar su disponibilidad y correcto funcionamiento.
 
 <table>
   <thead>
@@ -2588,10 +2599,11 @@ La Leadership-and-Collaboration Matrix (LACX) identifica para cada aspecto del a
 
 #### 5.2.1.3. Sprint Backlog 1
 
-El objetivo del Sprint 1 es implementar y desplegar la primera versión responsive de la Landing Page de Rumbo. El Board público del Sprint se encuentra en:
+El objetivo del Sprint 1 es desarrollar e implementar la primera versión responsive de la Landing Page de Rumbo, permitiendo presentar el producto, comunicar su propuesta de valor y dar a conocer sus principales funcionalidades y beneficios a los usuarios objetivo. Asimismo, se busca desplegar esta primera versión para garantizar su disponibilidad y facilitar el acceso a través de la web. El Board público correspondiente al Sprint 1 se encuentra disponible en el siguiente enlace:
 
 **Sprint Board público:** https://trello.com/b/pZTeSjRE/rumbo-sprint-1
 
+![alt text](image-15.png)
 
 <table>
 <thead>
@@ -2639,14 +2651,10 @@ El objetivo del Sprint 1 es implementar y desplegar la primera versión responsi
 </tbody>
 </table>
 
-Todas las User Stories del Sprint cumplen la regla indicada por el docente de **mínimo dos Tasks por User Story**. Ninguna Task supera las 8 horas. Las Tasks S01 y S02 corresponden a constraints generales del Sprint y no generan Story Points.
-
 
 #### 5.2.1.4. Development Evidence for Sprint Review
 
-La evidencia histórica de Sprint 1 se mantiene en el repositorio `landing-page`. Para TB1 se agregó una nueva mejora al Landing Page, integrada mediante Pull Request.
-
-<!-- !TODO -->
+El historial de desarrollo del Sprint 1 se encuentra documentado en el repositorio `landing-page`, donde se registran los cambios y avances realizados durante la implementación de la Landing Page de Rumbo. A continuación, se presenta el detalle de los commits realizados en dicho repositorio como evidencia del trabajo desarrollado durante el sprint.
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on |
 |---|---|---|---|---|---|
@@ -2658,67 +2666,71 @@ La evidencia histórica de Sprint 1 se mantiene en el repositorio `landing-page`
 
 #### 5.2.1.5. Execution Evidence for Sprint Review
 
-La evidencia de ejecución del **Sprint 1** se presenta mediante diez capturas de la versión actualizada de la **Landing Page de Rumbo** en **Desktop Web Browser**. Las imágenes registran tanto la propuesta de valor como las secciones informativas, la presentación de las pantallas del producto, los planes, las preguntas frecuentes y el equipo de la startup. Las capturas corresponden a la versión pública mostrada en **https://aipaca-upc.github.io/landing-page/** (repositorio: [AIpaca-UPC/landing-page](https://github.com/AIpaca-UPC/landing-page/)) y se incorporan como evidencia visual del alcance implementado, no como prueba de funcionamiento del backend.
+En esta sección se presentan las capturas de pantalla que evidencian el trabajo realizado durante el Sprint 1, incluyendo el desarrollo y despliegue de la primera versión de la Landing Page de Rumbo.
 
-**Internacionalización (i18n) — US33.** Las Figuras **5.S1-01** y **5.S1-02** muestran el mismo bloque principal de la Landing Page en **español** e **inglés**, respectivamente, con el selector de idioma disponible. En el código de la versión documentada se observa un mecanismo de internacionalización mediante `js/i18n.js` y recursos de traducción `assets/i18n/es.json` y `assets/i18n/en.json`; se usan claves `data-i18n` para actualizar el contenido y `localStorage` para conservar la selección de idioma. Esta evidencia se relaciona con **US33: Consultar el contenido en inglés o español** y con el requisito de **Internationalization (i18n)** del Final Project Statement, que establece como idiomas de referencia **English (en_US)** y **Latin American Spanish (es_419)**.
+**URL pública de la Landing Page:** https://aipaca-upc.github.io/landing-page/
 
-**Observación de conformidad con la rúbrica:** el Final Project Statement establece **inglés como idioma predeterminado**. Sin embargo, la implementación revisada de `AIpaca-UPC/landing-page` utiliza `DEFAULT_LANGUAGE = "es"` y claves de idioma `es`/`en`. Por tanto, las capturas acreditan la presentación bilingüe, pero **no permiten afirmar todavía el cumplimiento completo de la configuración inicial solicitada**; queda pendiente cambiar el idioma predeterminado a inglés y revisar la correspondencia de las configuraciones regionales `en_US`/`es_419`. No se modifica el código de la Landing Page desde este capítulo documental.
+**URL pública del Repositorio de la Landing Page:** https://github.com/AIpaca-UPC/landing-page
 
-##### Capturas de la Landing Page — Sprint 1
-
-<div align="center">
-  <img src="./assets/chapter5/landing-1.png" alt="Portada de la Landing Page de Rumbo en español (es): sección principal o Hero y selector de idioma." width="90%">
-  <p><em>Figura 5.S1-01. Portada de la Landing Page de Rumbo en español (es): sección principal o Hero y selector de idioma.</em></p>
-</div>
+### Landing Page
 
 <div align="center">
-  <img src="./assets/chapter5/landing-2.png" alt="Portada de la Landing Page de Rumbo en inglés (en): versión equivalente del Hero y selector de idioma." width="90%">
-  <p><em>Figura 5.S1-02. Portada de la Landing Page de Rumbo en inglés (en): versión equivalente del Hero y selector de idioma.</em></p>
+  <img src="./assets/chapter05/sprint1/execution-evidence/landing-1.png" alt="Portada de la Landing Page de Rumbo en español (es): sección principal o Hero y selector de idioma." width="90%">
 </div>
+
+<br>
 
 <div align="center">
-  <img src="./assets/chapter5/landing-3.png" alt="Secciones de beneficios del servicio y explicación de su funcionamiento." width="90%">
-  <p><em>Figura 5.S1-03. Secciones de beneficios del servicio y explicación de su funcionamiento.</em></p>
+  <img src="./assets/chapter05/sprint1/execution-evidence/landing-2.png" alt="Portada de la Landing Page de Rumbo en inglés (en): versión equivalente del Hero y selector de idioma." width="90%">
 </div>
+
+<br>
 
 <div align="center">
-  <img src="./assets/chapter5/landing-4.png" alt="Sección de demostración del producto: vista del panel principal de Rumbo." width="90%">
-  <p><em>Figura 5.S1-04. Sección de demostración del producto: vista del panel principal de Rumbo.</em></p>
+  <img src="./assets/chapter05/sprint1/execution-evidence/landing-3.png" alt="Secciones de beneficios del servicio y explicación de su funcionamiento." width="90%">
 </div>
+
+<br>
 
 <div align="center">
-  <img src="./assets/chapter5/landing-5.png" alt="Sección de demostración del producto: vista de seguimiento del viaje." width="90%">
-  <p><em>Figura 5.S1-05. Sección de demostración del producto: vista de seguimiento del viaje.</em></p>
+  <img src="./assets/chapter05/sprint1/execution-evidence/landing-4.png" alt="Sección de demostración del producto: vista del panel principal de Rumbo." width="90%">
 </div>
+
+<br>
 
 <div align="center">
-  <img src="./assets/chapter5/landing-6.png" alt="Sección de demostración del producto: vista de notificaciones." width="90%">
-  <p><em>Figura 5.S1-06. Sección de demostración del producto: vista de notificaciones.</em></p>
+  <img src="./assets/chapter05/sprint1/execution-evidence/landing-5.png" alt="Sección de demostración del producto: vista de seguimiento del viaje." width="90%">
 </div>
+
+<br>
 
 <div align="center">
-  <img src="./assets/chapter5/landing-7.png" alt="Sección de demostración del producto: vista de gestión de rutas." width="90%">
-  <p><em>Figura 5.S1-07. Sección de demostración del producto: vista de gestión de rutas.</em></p>
+  <img src="./assets/chapter05/sprint1/execution-evidence/landing-6.png" alt="Sección de demostración del producto: vista de notificaciones." width="90%">
 </div>
+
+<br>
 
 <div align="center">
-  <img src="./assets/chapter5/landing-8.png" alt="Sección de planes de suscripción e indicadores presentados en la Landing Page." width="90%">
-  <p><em>Figura 5.S1-08. Sección de planes de suscripción e indicadores presentados en la Landing Page.</em></p>
+  <img src="./assets/chapter05/sprint1/execution-evidence/landing-7.png" alt="Sección de demostración del producto: vista de gestión de rutas." width="90%">
 </div>
+
+<br>
 
 <div align="center">
-  <img src="./assets/chapter5/landing-9.png" alt="Preguntas frecuentes (FAQ), llamada a la acción (CTA) y pie de página." width="90%">
-  <p><em>Figura 5.S1-09. Preguntas frecuentes (FAQ), llamada a la acción (CTA) y pie de página.</em></p>
+  <img src="./assets/chapter05/sprint1/execution-evidence/landing-8.png" alt="Sección de planes de suscripción e indicadores presentados en la Landing Page." width="90%">
 </div>
+
+<br>
 
 <div align="center">
-  <img src="./assets/chapter5/landing-10.png" alt="Sección «Nuestro equipo» con la presentación de los integrantes." width="90%">
-  <p><em>Figura 5.S1-10. Sección «Nuestro equipo» con la presentación de los integrantes.</em></p>
+  <img src="./assets/chapter05/sprint1/execution-evidence/landing-9.png" alt="Preguntas frecuentes (FAQ), llamada a la acción (CTA) y pie de página." width="90%">
 </div>
 
-**Alcance de la evidencia:** las diez capturas corresponden a vistas de escritorio. Para completar los requisitos de **Execution Evidence for Sprint Review**, aún corresponde incorporar **una captura de la vista Mobile Web Browser** y **el enlace al video de navegación del Sprint**, de acuerdo con el Final Project Statement. Las capturas de demostración del frontend (Figuras 5.S1-04 a 5.S1-07) corresponden al carrusel informativo de la Landing Page y no sustituyen las evidencias de funcionamiento independiente de la Frontend Web Application del Sprint 2.
+<br>
 
-<!-- Pendiente: agregar captura de Landing Page Mobile Web Browser y enlace al video de navegación de Sprint 1. -->
+<div align="center">
+  <img src="./assets/chapter05/sprint1/execution-evidence/landing-10.png" alt="Sección «Nuestro equipo» con la presentación de los integrantes." width="90%">
+</div>
 
 #### 5.2.1.6. Services Documentation Evidence for Sprint Review
 
@@ -2726,39 +2738,47 @@ Sprint 1 no incluye Web Services. La Landing Page utiliza HTML, CSS y JavaScript
 
 #### 5.2.1.7. Software Deployment Evidence for Sprint Review
 
-La Landing Page continúa publicada mediante GitHub Pages. El PR #1 de TB1 fue integrado en `main`, por lo que la evidencia debe mostrar la versión actual y no capturas antiguas de AV1.
+La Landing Page de Rumbo fue publicada mediante el servicio **GitHub Pages**. Inicialmente, el desarrollo se realizó en una rama independiente, donde se implementaron las secciones y los componentes de la página. Posteriormente, se realizaron las correcciones correspondientes y los cambios fueron integrados a la rama principal `main` mediante un proceso de integración.
 
-<!-- PENDIENTE IMAGEN C5-S1-03: GitHub Pages / Actions o Settings mostrando el deployment vigente. -->
+Finalmente, se configuró GitHub Pages desde el apartado **Settings > Pages** del repositorio, seleccionando la rama `main` como fuente de publicación y la carpeta raíz (`/`) como directorio de despliegue. De esta manera, GitHub Pages se encargó de generar y publicar automáticamente la página web, permitiendo acceder a la Landing Page de Rumbo mediante una URL pública.
+
 <div align="center">
-  <img src="./assets/chapter5/landing-public-deploy.jpg" alt="Landing Page desplegada públicamente en Vercel" width="95%">
+  <img src="./assets/chapter05/sprint1/deployment-evidence/landing-page-deploy.png" alt="Landing Page desplegada en Github Pages" width="95%">
+</div>
+
+### Landing desplegada
+
+<div align="center">
+  <img src="./assets/chapter05/sprint1/deployment-evidence/landing-public-deploy.jpg" alt="Landing Page desplegada públicamente en Vercel" width="95%">
 </div>
 
 #### 5.2.1.8. Team Collaboration Insights during Sprint
 
-Para Sprint 1 deben insertarse capturas reales de GitHub y no gráficos recreados:
+En esta sección se presentan las evidencias de colaboración y participación de los integrantes del equipo durante el Sprint 1, tomando como referencia la actividad registrada en el repositorio landing-page de GitHub. Para ello, se incluyen las visualizaciones de contribuciones (Contributors), el historial de integración de cambios mediante Pull Requests y la estructura de desarrollo de las ramas (Network). Estas evidencias permiten observar la participación de los integrantes y el trabajo colaborativo realizado durante el desarrollo de la Landing Page de Rumbo.
 
-- Commits: https://github.com/AIpaca-UPC/landing-page/commits/main/
-- Contributors: https://github.com/AIpaca-UPC/landing-page/graphs/contributors
-- Network: https://github.com/AIpaca-UPC/landing-page/network
-- Pull Request TB1 de mejora: https://github.com/AIpaca-UPC/landing-page/pull/1
+### Commits
 
-<!-- PENDIENTE IMAGEN C5-S1-05: Commits de landing-page. -->
-<!-- PENDIENTE IMAGEN C5-S1-06: Contributors de landing-page. -->
-<!-- PENDIENTE IMAGEN C5-S1-07: Network o PR #1 mostrando la integración de la mejora. -->
+<div align="center">
+  <img src="./assets/chapter05/sprint1/insights/commits.png" alt="Commits del Repositorio de la Landing Page" width="95%">
+</div>
+
+### Contributors
+
+<div align="center">
+  <img src="./assets/chapter05/sprint1/insights/contributors.png" alt="Contributors del Repositorio de la Landing Page" width="95%">
+</div>
+
+### Pulse
+
+<div align="center">
+  <img src="./assets/chapter05/sprint1/insights/pulse.png" alt="Pulse del Repositorio del Landing Page" width="95%">
+</div>
 
 ### 5.2.2. Sprint 2
 
 Sprint 2 corresponde a la primera versión integrada de la **Frontend Web Application**. El producto se implementa como SPA Vue, organizado por Bounded Contexts y con persistencia emulada. El Sprint no incorpora Web Services reales con ASP.NET Core.
 
 Los Bounded Contexts implementados en este Sprint mantienen trazabilidad con el **Design-Level Event Storming documentado en la sección 4.6.1**, cuyo tablero colaborativo se encuentra en Miro y cuyas exportaciones visuales evidencian el refinamiento del dominio previo a la implementación.
-
-Los aspectos implementados y visibles en el repositorio son:
-
-- Vehicle & Credential Management.
-- Profiles & Relationship Management.
-- Route & Trip Planning.
-- Alerting & Incident Management.
-- Subscriptions & Billing.
 
 #### 5.2.2.1. Sprint Planning 2
 
@@ -4262,7 +4282,7 @@ El Sprint Backlog 4 presenta las historias de usuario y tareas propuestas para l
 
 **Sprint Board público:** https://aipaca.atlassian.net/jira/software/projects/RMW/boards/1/backlog
 
-![Sprint Board 4](assets/report-images/sprint-4-board.png)
+![alt text](image-14.png)
 
 <table>
   <thead>
@@ -4371,7 +4391,7 @@ En esta sección se presentarán las evidencias de ejecución correspondientes a
 
 **URL pública del Repositorio de la Landing Page:** https://github.com/AIpaca-UPC/landing-page
 
-<!-- Incorporar capturas de la Landing Page y de su integración con la Web Application. -->
+![alt text](image-13.png)
 
 **URL pública del Frontend Web Application:** https://web-applications-web-app.vercel.app/access
 
@@ -4412,10 +4432,6 @@ En esta sección se presentarán las evidencias de ejecución correspondientes a
 
 ### Rumbo: Tutores
 
-#### Dashboard
-
-
-
 #### Perfiles de Estudiante
 
 ![alt text](image-8.png)
@@ -4434,6 +4450,7 @@ En esta sección se presentarán las evidencias de ejecución correspondientes a
 ![alt text](image-12.png)
 
 ![alt text](image-10.png)
+
 ![alt text](image-11.png)
 
 
@@ -4459,7 +4476,7 @@ En esta sección se documentarán los Web Services correspondientes a la versió
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
-En esta sección se presentarán las evidencias del despliegue de la versión final de los componentes de Rumbo.
+Durante este sprint no se desplegaron nuevos artefactos, sino que se realizaron actualizaciones sobre los componentes de Rumbo que ya se encontraban desplegados. En esta sección se presentan las evidencias de los despliegues actualizados correspondientes a la versión final de dichos componentes.
 
 ### Landing Page Deployment on GitHub Pages
 
