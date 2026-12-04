@@ -4155,14 +4155,7 @@ Finalmente, se verificó la disponibilidad de los endpoints mediante la document
 
 A continuación, se presentan las evidencias de los servicios desplegados en las plataformas correspondientes, incluyendo la instancia de base de datos MySQL alojada en AWS y la aplicación backend publicada en Render. Asimismo, se muestra la documentación de los Web Services mediante Swagger/Scalar, desde donde es posible visualizar los endpoints disponibles y consultar sus operaciones.
 
-<div align="center">
-  <img src="./assets/chapter5/deployed-services.png" alt="Servicios desplegados de Rumbo" width="95%">
-</div>
-
-<div align="center">
-  <img src="./assets/chapter5/backend-swagger.png" alt="Documentación de los Web Services de Rumbo" width="95%">
-</div>
-
+![holi](image-10.png)
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 
@@ -4509,7 +4502,7 @@ Por último, se presenta la versión final del Backend de Rumbo, completamente i
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
-En esta sección se documentarán los Web Services correspondientes a la versión final de Rumbo, considerando sus métodos HTTP, parámetros, cuerpos de solicitud y ejemplos de respuesta mediante Scalar.
+En esta sección se presenta la documentación de los Web Services correspondientes a la versión final de Rumbo, incluyendo los métodos HTTP disponibles, sus respectivos parámetros, los cuerpos de solicitud y los ejemplos de respuesta. Esta información se encuentra organizada y disponible mediante Scalar, lo que permite consultar de manera clara y detallada los endpoints implementados en el backend de la plataforma.
 
 ### Identity & Access Management
 
@@ -4541,14 +4534,13 @@ Durante este sprint no se desplegaron nuevos artefactos, sino que se realizaron 
 
 **URL:** https://web-applications-web-app.vercel.app/access
 
-<!-- Incorporar evidencia del despliegue final. -->
-
+![alt text](image-25.png)
 
 ### Backend Deployment on Render
 
 **URL de Scalar:** https://rumbo-api-b6hq.onrender.com/scalar/v1
 
-<!-- Incorporar evidencia actualizada del backend desplegado. -->
+![alt text](image-26.png)
 
 ### Deployed Services
 
@@ -4556,53 +4548,55 @@ Durante este sprint no se desplegaron nuevos artefactos, sino que se realizaron 
 
 ![landing](image.png)
 
-![landing](image.png)
+![landing](image-10.png)
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
-En esta sección se presentarán las evidencias de colaboración correspondientes al Sprint 4, considerando la actividad de los integrantes de AIpaca en los tres repositorios de software.
-
-**Frontend Web Application**
-
-**Resumen de actividad (Pulse)**
-
-<!-- Incorporar captura. -->
-
-**Colaboradores (Contributors)**
-
-<!-- Incorporar captura. -->
-
-**Gráfico de red (Network Graph)**
-
-<!-- Incorporar captura. -->
-
-**Web Services**
-
-**Resumen de actividad (Pulse)**
-
-<!-- Incorporar captura. -->
-
-**Colaboradores (Contributors)**
-
-<!-- Incorporar captura. -->
-
-**Gráfico de red (Network Graph)**
-
-<!-- Incorporar captura. -->
+En esta sección se presentan las evidencias de colaboración y participación de los integrantes del equipo Alpaca durante el Sprint 4, tomando como referencia la actividad registrada en los tres repositorios de software de Rumbo. Para ello, se incluyen las visualizaciones del Pulse, las contribuciones de los integrantes y la organización de las ramas de desarrollo (Network). Estas evidencias permiten apreciar la participación de cada miembro, el trabajo colaborativo realizado y la integración de los cambios implementados en los distintos componentes de la plataforma durante el sprint.
 
 **Landing Page**
 
 **Pulse**
 
-<!-- Incorporar captura. -->
+![alt text](image-27.png)
 
 **Colaboradores (Contributors)**
 
-<!-- Incorporar captura. -->
+![alt text](image-28.png)
 
 **Network**
 
-<!-- Incorporar captura. -->
+![alt text](image-29.png)
+
+**Frontend Web Application**
+
+**Resumen de actividad (Pulse)**
+
+![alt text](image-30.png)
+
+**Colaboradores (Contributors)**
+
+![alt text](image-31.png)
+![alt text](image-32.png)
+
+**Gráfico de red (Network Graph)**
+
+![alt text](image-33.png)
+
+**Web Services**
+
+**Resumen de actividad (Pulse)**
+
+![alt text](image-34.png)
+
+**Colaboradores (Contributors)**
+
+![alt text](image-35.png)
+![alt text](image-36.png)
+
+**Gráfico de red (Network Graph)**
+
+![alt text](image-37.png)
 
 ## 5.3. Validation Interviews
 
