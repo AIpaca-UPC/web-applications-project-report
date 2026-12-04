@@ -1108,11 +1108,11 @@ En esta sección se presentan las User Personas correspondientes a los dos segme
 
 ## Segmento — Padres y tutores
 
-<img width="1050" height="1438" alt="Gabriela Morales" src="https://github.com/user-attachments/assets/a1add856-d769-4711-a1ff-2767317ceb7a" />
+<img width="1050" height="1438" alt="Gabriela Morales" src="assets/chapter02/user-personas/user-persona-gabriela.png" />
 
 ## Segmento — Conductores
 
-<img width="1050" height="1228" alt="Carlos Rivas" src="https://github.com/user-attachments/assets/84b05149-9953-4fa3-9ebe-e7d30a1ed526" />
+<img width="1050" height="1228" alt="Carlos Rivas" src="assets/chapter02/user-personas/user-persona-carlos.png" />
 
 ### 2.3.2. User Task Matrix
 
@@ -1143,13 +1143,13 @@ Se presentan las versiones **As-Is**, que permiten analizar cómo se desarrolla 
 
 El journey del segmento Padre/Tutor inicia con la preparación del menor y la coordinación del servicio mediante WhatsApp. Durante la espera y el traslado, la principal necesidad es contar con información suficiente para confirmar el avance y la llegada sin depender de consultas constantes al conductor. Las entrevistas de Aplicaciones Web también muestran que la **privacidad de la ubicación del menor** y la **confianza en el conductor** son factores determinantes para adoptar una herramienta digital. Por ello, las oportunidades de mejora se concentran en ofrecer confirmaciones claras del traslado, información visible únicamente para usuarios autorizados y una experiencia que complemente —en lugar de complicar— la coordinación actual.
 
-<img width="1556" height="1086" alt="USER JOURNEY MAP - PADRE_TUTOR" src="https://github.com/user-attachments/assets/4bb04243-7f62-427a-80b3-590b55748984" />
+<img width="1556" height="1086" alt="USER JOURNEY MAP - PADRE_TUTOR" src="assets/chapter02/user-journey-maps/user-journey-map-padres.png" />
 
 ## Segmento — Conductores
 
 El recorrido diario del conductor inicia antes del viaje con una etapa neutral donde revisa chats de WhatsApp para corroborar asistencias de forma tediosa y repetitiva. Al pasar al durante el viaje de ida, la experiencia desciende hacia la molestia (annoyance) debido a lo estresante y peligroso que resulta manejar mientras responde mensajes constantes y llamadas sobre demoras. Posteriormente, en el después del viaje y la previa antes del viaje de retorno, el conductor se informa de cambios mediante chats fragmentados con una actitud serena y de anticipación. Al encontrarse en el colegio para la recogida, la experiencia se mantiene en un estado de vigilancia y neutralidad mientras cuenta y verifica la asistencia de los menores lidiando con llamadas de última hora. En el durante el viaje de regreso, vuelve a experimentar momentos neutrales al repartir a los estudiantes mientras responde chats y busca información de emergencia. Finalmente, la jornada concluye en el después del viaje de vuelta a casa con una sensación de serenidad al comunicarse individualmente con los padres para confirmar que los niños llegaron a sus domicilios.
 
-<img width="1556" height="1086" alt="USER JOURNEY MAP - CONDUCTOR" src="./assets/chapter02/user-journey-map-conductor.png" />
+<img width="1556" height="1086" alt="USER JOURNEY MAP - CONDUCTOR" src="assets/chapter02/user-journey-maps/user-journey-map-conductor.png" />
 
 ### 2.3.4. Empathy Mapping
 
@@ -1157,11 +1157,11 @@ En esta sección se presentan los **Empathy Maps** elaborados para cada uno de l
 
 ## Segmento — Padres y tutores
 
-<img width="1050" height="1318" alt="Empathy map (1)" src="https://github.com/user-attachments/assets/1add7ca8-41b3-40e0-9481-dbf693cb4642" />
+<p align="center"><img src="./assets/chapter02/empathy-mapping/user-empathy-map-padres.png" alt="Empathy Map Padres y/o Tutores" width="850"/></p>
 
 ## Segmento — Conductores
 
-<img width="1050" height="1318" alt="CARLOS RIVAS EMPATHY MAP" src="./assets/chapter02/user-empathy-map-conductor.png" />
+<p align="center"><img src="./assets/chapter02/empathy-mapping/user-empathy-map-conductor.png" alt="Empathy Map Conductores" width="850"/></p>
 
 ## 2.4. Big Picture Event Storming
 
@@ -1202,10 +1202,12 @@ Como resultado del Big Picture se reconocen ocho áreas de responsabilidad preli
 La siguiente captura presenta el **Big Picture Event Storming consolidado de Rumbo**, utilizado como referencia común del dominio para el proyecto de Aplicaciones Web.
 
 <div align="center">
-  <img src="./assets/chapter02/big-picture-event-storming.jpg" alt="Rumbo Big Picture Event Storming consolidado" width="95%">
+  <img src="./assets/chapter02/big-picture-event-storming.jpg" alt="Rumbo Big Picture Event Storming" width="95%">
 </div>
 
-**Artefacto colaborativo:** [Miro - Rumbo Big Picture Event Storming](https://miro.com/app/board/uXjVHr48KA8=/?share_link_id=942564800097)
+<br>
+
+**Artefacto colaborativo:** https://miro.com/app/board/uXjVHr48KA8=/?share_link_id=942564800097
 
 El Big Picture evidencia que el núcleo operativo de Rumbo se concentra en la planificación y ejecución del traslado escolar, mientras que identidad, perfiles, vehículos, incidencias, notificaciones y suscripciones aportan capacidades de soporte. Esta vista de alto nivel será refinada posteriormente en **4.6.1 Design-Level EventStorming**, donde se profundizará en Bounded Contexts, Aggregates, Commands, Events y Queries.
 
