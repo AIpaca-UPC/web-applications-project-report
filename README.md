@@ -2429,10 +2429,19 @@ La Landing Page se publica mediante GitHub Pages desde el repositorio `AIpaca-UP
 | Entry point | `index.html` |
 | URL pública | https://aipaca-upc.github.io/landing-page/ |
 
-Durante TB1 se integró además la mejora **`feat: add product showcase to landing page`** mediante el PR #1 del Landing Page, incorporando una sección de producto, pantallas reales y ajustes responsive.
+La Landing Page de Rumbo fue publicada mediante el servicio **GitHub Pages**. Inicialmente, el desarrollo se realizó en una rama independiente, donde se implementaron las secciones y los componentes de la página. Posteriormente, se realizaron las correcciones correspondientes y los cambios fueron integrados a la rama principal `main` mediante un proceso de integración.
 
-<!-- PENDIENTE IMAGEN C5-01: Captura de GitHub Pages mostrando la Landing Page publicada. -->
-<!-- PENDIENTE IMAGEN C5-02: Captura de la Landing Page pública con la sección "Conoce Rumbo en acción". -->
+Finalmente, se configuró GitHub Pages desde el apartado **Settings > Pages** del repositorio, seleccionando la rama `main` como fuente de publicación y la carpeta raíz (`/`) como directorio de despliegue. De esta manera, GitHub Pages se encargó de generar y publicar automáticamente la página web, permitiendo acceder a la Landing Page de Rumbo mediante una URL pública.
+
+<div align="center">
+  <img src="./assets/chapter05/sprint1/deployment-evidence/landing-page-deploy.png" alt="Landing Page desplegada en Github Pages" width="95%">
+</div>
+
+### Landing desplegada
+
+<div align="center">
+  <img src="./assets/chapter05/sprint1/deployment-evidence/landing-public-deploy.jpg" alt="Landing Page desplegada públicamente en Vercel" width="95%">
+</div>
 
 #### Frontend Web Application
 
@@ -2455,14 +2464,6 @@ El workflow de deployment ejecuta la instalación de dependencias, la compilaci�
 </div>
 
 ## 5.2. Landing Page, Services & Applications Implementation
-
-Para TB1 el trabajo implementado se divide en:
-
-- **Sprint 1:** Landing Page pública.
-- **Sprint 2:** primera versión de la Frontend Web Application con CRUD por Bounded Context y Fake REST APIs.
-- **Sprint posterior:** lógica de negocio de servidor y RESTful Web Services con ASP.NET Core.
-
-No se atribuye a Sprint 2 lógica de negocio compleja ni un backend ASP.NET Core. Los recursos MockAPI y JSON Server utilizados en TB1 son mecanismos de persistencia emulada para el Frontend.
 
 ### 5.2.1. Sprint 1
 
