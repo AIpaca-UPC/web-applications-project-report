@@ -4504,21 +4504,989 @@ Por último, se presenta la versión final del Backend de Rumbo, completamente i
 
 En esta sección se presenta la documentación de los Web Services correspondientes a la versión final de Rumbo, incluyendo los métodos HTTP disponibles, sus respectivos parámetros, los cuerpos de solicitud y los ejemplos de respuesta. Esta información se encuentra organizada y disponible mediante Scalar, lo que permite consultar de manera clara y detallada los endpoints implementados en el backend de la plataforma.
 
-### Identity & Access Management
+### Vehicles
 
-### Profiles & Relationship Management
+![alt text](image-38.png)
 
-### Vehicle & Credential Management
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/vehicles</code></td>
+      <td>GET</td>
+      <td>Obtener todos los vehículos</td>
+      <td><code>GET /api/v1/vehicles</code></td>
+      <td>Ninguno</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"licensePlate":"example","brand":"example","model":"example","capacity":1,"year":1,"status":"example","driverName":"example","hasAllCredentialsVerified":true,"credentials":[null]}]</code></td>
+      <td>Devuelve los datos del vehículo y el estado de sus credenciales.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/vehicles</code></td>
+      <td>POST</td>
+      <td>Registrar un vehículo</td>
+      <td><code>POST /api/v1/vehicles</code></td>
+      <td>Body: licensePlate, brand, model, capacity, year, status, driverName, credentials</td>
+      <td><code>{"licensePlate":"example","brand":"example","model":"example","capacity":1,"year":1,"status":"example","driverName":"example","credentials":[{"type":null,"number":null,"expiresAt":null}]}</code></td>
+      <td><code>{"id":1,"licensePlate":"example","brand":"example","model":"example","capacity":1,"year":1,"status":"example","driverName":"example","hasAllCredentialsVerified":true,"credentials":[{"type":null,"number":null,"expiresAt":null,"verificationStatus":null,"verificationSource":null,"verifiedAt":null,"displayStatus":null}]}</code></td>
+      <td>Devuelve los datos del vehículo y el estado de sus credenciales.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/vehicles/{vehicleId}</code></td>
+      <td>GET</td>
+      <td>Obtener un vehículo por ID</td>
+      <td><code>GET /api/v1/vehicles/1</code></td>
+      <td>Path: vehicleId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"licensePlate":"example","brand":"example","model":"example","capacity":1,"year":1,"status":"example","driverName":"example","hasAllCredentialsVerified":true,"credentials":[{"type":null,"number":null,"expiresAt":null,"verificationStatus":null,"verificationSource":null,"verifiedAt":null,"displayStatus":null}]}</code></td>
+      <td>Devuelve los datos del vehículo y el estado de sus credenciales.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/vehicles/{vehicleId}</code></td>
+      <td>PUT</td>
+      <td>Actualizar un vehículo</td>
+      <td><code>PUT /api/v1/vehicles/1</code></td>
+      <td>Path: vehicleId; Body: licensePlate, brand, model, capacity, year, status, driverName, credentials</td>
+      <td><code>{"licensePlate":"example","brand":"example","model":"example","capacity":1,"year":1,"status":"example","driverName":"example","credentials":[{"type":null,"number":null,"expiresAt":null}]}</code></td>
+      <td><code>{"id":1,"licensePlate":"example","brand":"example","model":"example","capacity":1,"year":1,"status":"example","driverName":"example","hasAllCredentialsVerified":true,"credentials":[{"type":null,"number":null,"expiresAt":null,"verificationStatus":null,"verificationSource":null,"verifiedAt":null,"displayStatus":null}]}</code></td>
+      <td>Devuelve los datos del vehículo y el estado de sus credenciales.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/vehicles/{vehicleId}</code></td>
+      <td>DELETE</td>
+      <td>Eliminar un vehículo</td>
+      <td><code>DELETE /api/v1/vehicles/1</code></td>
+      <td>Path: vehicleId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>N/A (Sin contenido de respuesta)</code></td>
+      <td>Confirma la operación y no devuelve contenido en el cuerpo de la respuesta.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/vehicles/{vehicleId}/credential-verifications</code></td>
+      <td>POST</td>
+      <td>Registrar la verificación de una credencial</td>
+      <td><code>POST /api/v1/vehicles/1/credential-verifications</code></td>
+      <td>Path: vehicleId; Body: type, answered, verified, source</td>
+      <td><code>{"type":"example","answered":true,"verified":true,"source":"example"}</code></td>
+      <td><code>{"id":1,"licensePlate":"example","brand":"example","model":"example","capacity":1,"year":1,"status":"example","driverName":"example","hasAllCredentialsVerified":true,"credentials":[{"type":null,"number":null,"expiresAt":null,"verificationStatus":null,"verificationSource":null,"verifiedAt":null,"displayStatus":null}]}</code></td>
+      <td>Devuelve los datos del vehículo y el estado de sus credenciales.</td>
+    </tr>
+  </tbody>
+</table>
 
-### Route & Schedule Management
+### Trips
 
-### Trip Execution & Monitoring
+![alt text](image-39.png)
 
-### Subscriptions & Billing
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/trips</code></td>
+      <td>GET</td>
+      <td>Obtener viajes</td>
+      <td><code>GET /api/v1/trips?driverProfileId=example&amp;studentId=example&amp;serviceDate=example</code></td>
+      <td>Query: driverProfileId; Query: studentId; Query: serviceDate</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"routeId":1,"routeName":"example","routeCode":"example","shift":"example","serviceDate":"example","status":"example","driverName":"example","vehiclePlate":"example","startedAt":"2026-12-04T08:00:00Z","completedAt":"2026-12-04T08:00:00Z","stops":[null]}]</code></td>
+      <td>Devuelve la información del viaje, su estado y las paradas asociadas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/trips</code></td>
+      <td>POST</td>
+      <td>Generar un viaje a partir de una ruta publicada</td>
+      <td><code>POST /api/v1/trips</code></td>
+      <td>Body: routeId, serviceDate</td>
+      <td><code>{"routeId":1,"serviceDate":"example"}</code></td>
+      <td><code>{"id":1,"routeId":1,"routeName":"example","routeCode":"example","shift":"example","serviceDate":"example","status":"example","driverName":"example","vehiclePlate":"example","startedAt":"2026-12-04T08:00:00Z","completedAt":"2026-12-04T08:00:00Z","stops":[{"id":null,"position":null,"address":null,"scheduledTime":null,"status":null,"confirmedAt":null,"students":null}]}</code></td>
+      <td>Devuelve la información del viaje, su estado y las paradas asociadas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/trips/{tripId}</code></td>
+      <td>GET</td>
+      <td>Obtener un viaje por ID</td>
+      <td><code>GET /api/v1/trips/1</code></td>
+      <td>Path: tripId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"routeId":1,"routeName":"example","routeCode":"example","shift":"example","serviceDate":"example","status":"example","driverName":"example","vehiclePlate":"example","startedAt":"2026-12-04T08:00:00Z","completedAt":"2026-12-04T08:00:00Z","stops":[{"id":null,"position":null,"address":null,"scheduledTime":null,"status":null,"confirmedAt":null,"students":null}]}</code></td>
+      <td>Devuelve la información del viaje, su estado y las paradas asociadas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/trips/{tripId}</code></td>
+      <td>PUT</td>
+      <td>Actualizar un viaje</td>
+      <td><code>PUT /api/v1/trips/1</code></td>
+      <td>Path: tripId; Body: status, stops</td>
+      <td><code>{"status":"example","stops":[{"id":null,"status":null}]}</code></td>
+      <td><code>{"id":1,"routeId":1,"routeName":"example","routeCode":"example","shift":"example","serviceDate":"example","status":"example","driverName":"example","vehiclePlate":"example","startedAt":"2026-12-04T08:00:00Z","completedAt":"2026-12-04T08:00:00Z","stops":[{"id":null,"position":null,"address":null,"scheduledTime":null,"status":null,"confirmedAt":null,"students":null}]}</code></td>
+      <td>Devuelve la información del viaje, su estado y las paradas asociadas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/trips/{tripId}/start</code></td>
+      <td>POST</td>
+      <td>Iniciar un viaje</td>
+      <td><code>POST /api/v1/trips/1/start</code></td>
+      <td>Path: tripId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"routeId":1,"routeName":"example","routeCode":"example","shift":"example","serviceDate":"example","status":"example","driverName":"example","vehiclePlate":"example","startedAt":"2026-12-04T08:00:00Z","completedAt":"2026-12-04T08:00:00Z","stops":[{"id":null,"position":null,"address":null,"scheduledTime":null,"status":null,"confirmedAt":null,"students":null}]}</code></td>
+      <td>Devuelve la información del viaje, su estado y las paradas asociadas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/trips/{tripId}/complete</code></td>
+      <td>POST</td>
+      <td>Completar un viaje</td>
+      <td><code>POST /api/v1/trips/1/complete</code></td>
+      <td>Path: tripId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"routeId":1,"routeName":"example","routeCode":"example","shift":"example","serviceDate":"example","status":"example","driverName":"example","vehiclePlate":"example","startedAt":"2026-12-04T08:00:00Z","completedAt":"2026-12-04T08:00:00Z","stops":[{"id":null,"position":null,"address":null,"scheduledTime":null,"status":null,"confirmedAt":null,"students":null}]}</code></td>
+      <td>Devuelve la información del viaje, su estado y las paradas asociadas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/trips/{tripId}/cancel</code></td>
+      <td>POST</td>
+      <td>Cancelar un viaje</td>
+      <td><code>POST /api/v1/trips/1/cancel</code></td>
+      <td>Path: tripId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"routeId":1,"routeName":"example","routeCode":"example","shift":"example","serviceDate":"example","status":"example","driverName":"example","vehiclePlate":"example","startedAt":"2026-12-04T08:00:00Z","completedAt":"2026-12-04T08:00:00Z","stops":[{"id":null,"position":null,"address":null,"scheduledTime":null,"status":null,"confirmedAt":null,"students":null}]}</code></td>
+      <td>Devuelve la información del viaje, su estado y las paradas asociadas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/trips/{tripId}/stops/{stopId}/confirm</code></td>
+      <td>PATCH</td>
+      <td>Confirmar una parada del viaje</td>
+      <td><code>PATCH /api/v1/trips/1/stops/1/confirm</code></td>
+      <td>Path: tripId; Path: stopId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"routeId":1,"routeName":"example","routeCode":"example","shift":"example","serviceDate":"example","status":"example","driverName":"example","vehiclePlate":"example","startedAt":"2026-12-04T08:00:00Z","completedAt":"2026-12-04T08:00:00Z","stops":[{"id":null,"position":null,"address":null,"scheduledTime":null,"status":null,"confirmedAt":null,"students":null}]}</code></td>
+      <td>Devuelve la información del viaje, su estado y las paradas asociadas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/trips/{tripId}/stops/{stopId}/skip</code></td>
+      <td>PATCH</td>
+      <td>Omitir una parada del viaje</td>
+      <td><code>PATCH /api/v1/trips/1/stops/1/skip</code></td>
+      <td>Path: tripId; Path: stopId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"routeId":1,"routeName":"example","routeCode":"example","shift":"example","serviceDate":"example","status":"example","driverName":"example","vehiclePlate":"example","startedAt":"2026-12-04T08:00:00Z","completedAt":"2026-12-04T08:00:00Z","stops":[{"id":null,"position":null,"address":null,"scheduledTime":null,"status":null,"confirmedAt":null,"students":null}]}</code></td>
+      <td>Devuelve la información del viaje, su estado y las paradas asociadas.</td>
+    </tr>
+  </tbody>
+</table>
 
-### Alerting & Incident Management
+### Plans
 
-<!-- Incorporar los endpoints definitivos siguiendo las tablas HTML del Sprint 3. -->
+![alt text](image-40.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/plans</code></td>
+      <td>GET</td>
+      <td>Obtener todos los planes de suscripción</td>
+      <td><code>GET /api/v1/plans</code></td>
+      <td>Ninguno</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"name":"example","description":"example","referencePrice":49.9,"currency":"example","billingPeriodMonths":1,"vehicleLimit":1,"active":true}]</code></td>
+      <td>Devuelve los datos del plan de suscripción.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/plans</code></td>
+      <td>POST</td>
+      <td>Crear un plan de suscripción</td>
+      <td><code>POST /api/v1/plans</code></td>
+      <td>Body: name, description, referencePrice, currency, billingPeriodMonths, vehicleLimit, active</td>
+      <td><code>{"name":"example","description":"example","referencePrice":49.9,"currency":"example","billingPeriodMonths":1,"vehicleLimit":1,"active":true}</code></td>
+      <td><code>{"id":1,"name":"example","description":"example","referencePrice":49.9,"currency":"example","billingPeriodMonths":1,"vehicleLimit":1,"active":true}</code></td>
+      <td>Devuelve los datos del plan de suscripción.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/plans/{planId}</code></td>
+      <td>GET</td>
+      <td>Obtener un plan de suscripción por ID</td>
+      <td><code>GET /api/v1/plans/1</code></td>
+      <td>Path: planId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"name":"example","description":"example","referencePrice":49.9,"currency":"example","billingPeriodMonths":1,"vehicleLimit":1,"active":true}</code></td>
+      <td>Devuelve los datos del plan de suscripción.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Subscriptions
+
+![alt text](image-41.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/subscriptions</code></td>
+      <td>GET</td>
+      <td>Obtener las suscripciones de conductores</td>
+      <td><code>GET /api/v1/subscriptions?driverProfileId=example&amp;includeCancelled=example</code></td>
+      <td>Query: driverProfileId; Query: includeCancelled</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"planId":1,"driverProfileId":"example","status":"example","startedAt":"2026-12-04","currentPeriodStart":"2026-12-04","currentPeriodEnd":"2026-12-04","autoRenew":true,"pausedAt":"2026-12-04T08:00:00Z","cancelledAt":"2026-12-04T08:00:00Z","createdAt":"2026-12-04T08:00:00Z"}]</code></td>
+      <td>Devuelve la información y el estado de la suscripción.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/subscriptions</code></td>
+      <td>POST</td>
+      <td>Activar una suscripción de conductor</td>
+      <td><code>POST /api/v1/subscriptions</code></td>
+      <td>Body: driverProfileId, planId, startedAt</td>
+      <td><code>{"driverProfileId":"example","planId":1,"startedAt":"2026-12-04"}</code></td>
+      <td><code>{"id":1,"planId":1,"driverProfileId":"example","status":"example","startedAt":"2026-12-04","currentPeriodStart":"2026-12-04","currentPeriodEnd":"2026-12-04","autoRenew":true,"pausedAt":"2026-12-04T08:00:00Z","cancelledAt":"2026-12-04T08:00:00Z","createdAt":"2026-12-04T08:00:00Z"}</code></td>
+      <td>Devuelve la información y el estado de la suscripción.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/subscriptions/{subscriptionId}</code></td>
+      <td>GET</td>
+      <td>Obtener una suscripción por ID</td>
+      <td><code>GET /api/v1/subscriptions/1</code></td>
+      <td>Path: subscriptionId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"planId":1,"driverProfileId":"example","status":"example","startedAt":"2026-12-04","currentPeriodStart":"2026-12-04","currentPeriodEnd":"2026-12-04","autoRenew":true,"pausedAt":"2026-12-04T08:00:00Z","cancelledAt":"2026-12-04T08:00:00Z","createdAt":"2026-12-04T08:00:00Z"}</code></td>
+      <td>Devuelve la información y el estado de la suscripción.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/subscriptions/{subscriptionId}</code></td>
+      <td>PUT</td>
+      <td>Actualizar el estado de una suscripción o cambiar de plan</td>
+      <td><code>PUT /api/v1/subscriptions/1</code></td>
+      <td>Path: subscriptionId; Body: driverProfileId, planId, status</td>
+      <td><code>{"driverProfileId":"example","planId":1,"status":"example"}</code></td>
+      <td><code>{"id":1,"planId":1,"driverProfileId":"example","status":"example","startedAt":"2026-12-04","currentPeriodStart":"2026-12-04","currentPeriodEnd":"2026-12-04","autoRenew":true,"pausedAt":"2026-12-04T08:00:00Z","cancelledAt":"2026-12-04T08:00:00Z","createdAt":"2026-12-04T08:00:00Z"}</code></td>
+      <td>Devuelve la información y el estado de la suscripción.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/subscriptions/{subscriptionId}</code></td>
+      <td>DELETE</td>
+      <td>Cancelar una suscripción</td>
+      <td><code>DELETE /api/v1/subscriptions/1</code></td>
+      <td>Path: subscriptionId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>N/A (Sin contenido de respuesta)</code></td>
+      <td>Confirma la operación y no devuelve contenido en el cuerpo de la respuesta.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Routes
+
+![alt text](image-42.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/routes</code></td>
+      <td>GET</td>
+      <td>Obtener rutas</td>
+      <td><code>GET /api/v1/routes?driverProfileId=example</code></td>
+      <td>Query: driverProfileId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"code":"example","name":"example","driverProfileId":1,"vehicleId":1,"shift":"example","status":"example","departureTime":"example","scheduleConfirmed":true,"stops":[null],"schedule":[null]}]</code></td>
+      <td>Devuelve los datos de la ruta, su horario y las paradas configuradas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/routes</code></td>
+      <td>POST</td>
+      <td>Crear una ruta</td>
+      <td><code>POST /api/v1/routes</code></td>
+      <td>Body: driverProfileId, name, shift, vehicleId, stops, schedule, scheduleConfirmed</td>
+      <td><code>{"driverProfileId":1,"name":"example","shift":"example","vehicleId":1,"stops":[{"id":null,"position":null,"address":null,"studentId":null}],"schedule":[{"day":null,"departureTime":null}],"scheduleConfirmed":true}</code></td>
+      <td><code>{"id":1,"code":"example","name":"example","driverProfileId":1,"vehicleId":1,"shift":"example","status":"example","departureTime":"example","scheduleConfirmed":true,"stops":[{"id":null,"position":null,"address":null,"studentId":null}],"schedule":[{"day":null,"departureTime":null}]}</code></td>
+      <td>Devuelve los datos de la ruta, su horario y las paradas configuradas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/routes/{routeId}</code></td>
+      <td>GET</td>
+      <td>Obtener una ruta por ID</td>
+      <td><code>GET /api/v1/routes/1</code></td>
+      <td>Path: routeId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"code":"example","name":"example","driverProfileId":1,"vehicleId":1,"shift":"example","status":"example","departureTime":"example","scheduleConfirmed":true,"stops":[{"id":null,"position":null,"address":null,"studentId":null}],"schedule":[{"day":null,"departureTime":null}]}</code></td>
+      <td>Devuelve los datos de la ruta, su horario y las paradas configuradas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/routes/{routeId}</code></td>
+      <td>PUT</td>
+      <td>Actualizar una ruta</td>
+      <td><code>PUT /api/v1/routes/1</code></td>
+      <td>Path: routeId; Body: name, shift, vehicleId, stops, schedule, scheduleConfirmed</td>
+      <td><code>{"name":"example","shift":"example","vehicleId":1,"stops":[{"id":null,"position":null,"address":null,"studentId":null}],"schedule":[{"day":null,"departureTime":null}],"scheduleConfirmed":true}</code></td>
+      <td><code>{"id":1,"code":"example","name":"example","driverProfileId":1,"vehicleId":1,"shift":"example","status":"example","departureTime":"example","scheduleConfirmed":true,"stops":[{"id":null,"position":null,"address":null,"studentId":null}],"schedule":[{"day":null,"departureTime":null}]}</code></td>
+      <td>Devuelve los datos de la ruta, su horario y las paradas configuradas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/routes/{routeId}</code></td>
+      <td>DELETE</td>
+      <td>Eliminar una ruta</td>
+      <td><code>DELETE /api/v1/routes/1</code></td>
+      <td>Path: routeId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>N/A (Sin contenido de respuesta)</code></td>
+      <td>Confirma la operación y no devuelve contenido en el cuerpo de la respuesta.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/routes/{routeId}/schedule</code></td>
+      <td>PUT</td>
+      <td>Actualizar el horario de una ruta</td>
+      <td><code>PUT /api/v1/routes/1/schedule</code></td>
+      <td>Path: routeId; Body: schedule, confirm</td>
+      <td><code>{"schedule":[{"day":null,"departureTime":null}],"confirm":true}</code></td>
+      <td><code>{"id":1,"code":"example","name":"example","driverProfileId":1,"vehicleId":1,"shift":"example","status":"example","departureTime":"example","scheduleConfirmed":true,"stops":[{"id":null,"position":null,"address":null,"studentId":null}],"schedule":[{"day":null,"departureTime":null}]}</code></td>
+      <td>Devuelve los datos de la ruta, su horario y las paradas configuradas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/routes/{routeId}/stops/{stopId}/student</code></td>
+      <td>PUT</td>
+      <td>Asignar un estudiante a una parada</td>
+      <td><code>PUT /api/v1/routes/1/stops/1/student</code></td>
+      <td>Path: routeId; Path: stopId; Body: studentId</td>
+      <td><code>{"studentId":1}</code></td>
+      <td><code>{"id":1,"code":"example","name":"example","driverProfileId":1,"vehicleId":1,"shift":"example","status":"example","departureTime":"example","scheduleConfirmed":true,"stops":[{"id":null,"position":null,"address":null,"studentId":null}],"schedule":[{"day":null,"departureTime":null}]}</code></td>
+      <td>Devuelve los datos de la ruta, su horario y las paradas configuradas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/routes/{routeId}/stops/{stopId}/student</code></td>
+      <td>DELETE</td>
+      <td>Retirar la asignación de un estudiante de una parada</td>
+      <td><code>DELETE /api/v1/routes/1/stops/1/student</code></td>
+      <td>Path: routeId; Path: stopId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"code":"example","name":"example","driverProfileId":1,"vehicleId":1,"shift":"example","status":"example","departureTime":"example","scheduleConfirmed":true,"stops":[{"id":null,"position":null,"address":null,"studentId":null}],"schedule":[{"day":null,"departureTime":null}]}</code></td>
+      <td>Devuelve los datos de la ruta, su horario y las paradas configuradas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/routes/{routeId}/assignments</code></td>
+      <td>PUT</td>
+      <td>Reemplazar las asignaciones de una ruta</td>
+      <td><code>PUT /api/v1/routes/1/assignments</code></td>
+      <td>Path: routeId; Body: assignments</td>
+      <td><code>{"assignments":[{"stopId":null,"studentId":null}]}</code></td>
+      <td><code>{"id":1,"code":"example","name":"example","driverProfileId":1,"vehicleId":1,"shift":"example","status":"example","departureTime":"example","scheduleConfirmed":true,"stops":[{"id":null,"position":null,"address":null,"studentId":null}],"schedule":[{"day":null,"departureTime":null}]}</code></td>
+      <td>Devuelve los datos de la ruta, su horario y las paradas configuradas.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/routes/{routeId}/publish</code></td>
+      <td>POST</td>
+      <td>Publicar una ruta</td>
+      <td><code>POST /api/v1/routes/1/publish</code></td>
+      <td>Path: routeId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"code":"example","name":"example","driverProfileId":1,"vehicleId":1,"shift":"example","status":"example","departureTime":"example","scheduleConfirmed":true,"stops":[{"id":null,"position":null,"address":null,"studentId":null}],"schedule":[{"day":null,"departureTime":null}]}</code></td>
+      <td>Devuelve los datos de la ruta, su horario y las paradas configuradas.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Data Deletion Requests
+
+![alt text](image-43.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/data-deletion-requests/{dataDeletionRequestId}</code></td>
+      <td>GET</td>
+      <td>Obtener una solicitud de eliminación de datos por ID</td>
+      <td><code>GET /api/v1/data-deletion-requests/1</code></td>
+      <td>Path: dataDeletionRequestId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"studentId":1,"requestedByTutorId":1,"status":"example"}</code></td>
+      <td>Devuelve los datos y el estado de la solicitud de eliminación.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/data-deletion-requests/requesters/{requestedByProfileId}</code></td>
+      <td>GET</td>
+      <td>Obtener las solicitudes de eliminación de datos de un solicitante</td>
+      <td><code>GET /api/v1/data-deletion-requests/requesters/1</code></td>
+      <td>Path: requestedByProfileId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"studentId":1,"requestedByTutorId":1,"status":"example"}]</code></td>
+      <td>Devuelve los datos y el estado de la solicitud de eliminación.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/data-deletion-requests</code></td>
+      <td>POST</td>
+      <td>Solicitar la eliminación de los datos de un estudiante</td>
+      <td><code>POST /api/v1/data-deletion-requests</code></td>
+      <td>Body: studentId, requestedByProfileId</td>
+      <td><code>{"studentId":1,"requestedByProfileId":1}</code></td>
+      <td><code>{"id":1,"studentId":1,"requestedByTutorId":1,"status":"example"}</code></td>
+      <td>Devuelve los datos y el estado de la solicitud de eliminación.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Profiles
+
+![alt text](image-44.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/profiles</code></td>
+      <td>GET</td>
+      <td>Obtener todos los perfiles</td>
+      <td><code>GET /api/v1/profiles</code></td>
+      <td>Ninguno</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"accountId":1,"fullName":"example","phoneNumber":"example","profileType":"example"}]</code></td>
+      <td>Devuelve la información del perfil registrado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/profiles</code></td>
+      <td>POST</td>
+      <td>Crear un perfil</td>
+      <td><code>POST /api/v1/profiles</code></td>
+      <td>Body: accountId, firstName, lastName, phoneNumber, profileType</td>
+      <td><code>{"accountId":1,"firstName":"example","lastName":"example","phoneNumber":"example","profileType":"example"}</code></td>
+      <td><code>{"id":1,"accountId":1,"fullName":"example","phoneNumber":"example","profileType":"example"}</code></td>
+      <td>Devuelve la información del perfil registrado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/profiles/{profileId}</code></td>
+      <td>GET</td>
+      <td>Obtener un perfil por ID</td>
+      <td><code>GET /api/v1/profiles/1</code></td>
+      <td>Path: profileId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"accountId":1,"fullName":"example","phoneNumber":"example","profileType":"example"}</code></td>
+      <td>Devuelve la información del perfil registrado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/profiles/{profileId}</code></td>
+      <td>PUT</td>
+      <td>Actualizar un perfil</td>
+      <td><code>PUT /api/v1/profiles/1</code></td>
+      <td>Path: profileId; Body: firstName, lastName, phoneNumber</td>
+      <td><code>{"firstName":"example","lastName":"example","phoneNumber":"example"}</code></td>
+      <td><code>{"id":1,"accountId":1,"fullName":"example","phoneNumber":"example","profileType":"example"}</code></td>
+      <td>Devuelve la información del perfil registrado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/profiles/accounts/{accountId}</code></td>
+      <td>GET</td>
+      <td>Obtener un perfil por ID de cuenta</td>
+      <td><code>GET /api/v1/profiles/accounts/1</code></td>
+      <td>Path: accountId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"accountId":1,"fullName":"example","phoneNumber":"example","profileType":"example"}</code></td>
+      <td>Devuelve la información del perfil registrado.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Students
+
+![alt text](image-45.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/students/{studentId}</code></td>
+      <td>GET</td>
+      <td>Obtener un estudiante por ID</td>
+      <td><code>GET /api/v1/students/1</code></td>
+      <td>Path: studentId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"fullName":"example","birthDate":"2026-12-04","schoolName":"example","status":"example"}</code></td>
+      <td>Devuelve la información del estudiante y su estado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/students/{studentId}</code></td>
+      <td>PUT</td>
+      <td>Actualizar un estudiante</td>
+      <td><code>PUT /api/v1/students/1</code></td>
+      <td>Path: studentId; Body: firstName, lastName, birthDate, schoolName, status</td>
+      <td><code>{"firstName":"example","lastName":"example","birthDate":"2026-12-04","schoolName":"example","status":1}</code></td>
+      <td><code>{"id":1,"fullName":"example","birthDate":"2026-12-04","schoolName":"example","status":"example"}</code></td>
+      <td>Devuelve la información del estudiante y su estado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/students</code></td>
+      <td>GET</td>
+      <td>Obtener todos los estudiantes</td>
+      <td><code>GET /api/v1/students</code></td>
+      <td>Ninguno</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"fullName":"example","birthDate":"2026-12-04","schoolName":"example","status":"example"}]</code></td>
+      <td>Devuelve la información del estudiante y su estado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/students</code></td>
+      <td>POST</td>
+      <td>Registrar un estudiante</td>
+      <td><code>POST /api/v1/students</code></td>
+      <td>Body: firstName, lastName, birthDate, schoolName</td>
+      <td><code>{"firstName":"example","lastName":"example","birthDate":"2026-12-04","schoolName":"example"}</code></td>
+      <td><code>{"id":1,"fullName":"example","birthDate":"2026-12-04","schoolName":"example","status":"example"}</code></td>
+      <td>Devuelve la información del estudiante y su estado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/students/tutors/{tutorId}</code></td>
+      <td>GET</td>
+      <td>Obtener todos los estudiantes de un tutor</td>
+      <td><code>GET /api/v1/students/tutors/1</code></td>
+      <td>Path: tutorId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"fullName":"example","birthDate":"2026-12-04","schoolName":"example","status":"example"}]</code></td>
+      <td>Devuelve la información del estudiante y su estado.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Tutor Student Relationships
+
+![alt text](image-46.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/tutor-student-relationships</code></td>
+      <td>GET</td>
+      <td>Listar las autorizaciones entre tutores y estudiantes</td>
+      <td><code>GET /api/v1/tutor-student-relationships?tutorId=example&amp;studentId=example</code></td>
+      <td>Query: tutorId; Query: studentId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"tutorId":1,"studentId":1,"relationshipType":1,"authorizationStatus":1,"authorizedAt":"2026-12-04T08:00:00Z","revokedAt":"2026-12-04T08:00:00Z"}]</code></td>
+      <td>Devuelve los datos y el estado de la autorización entre tutor y estudiante.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/tutor-student-relationships</code></td>
+      <td>POST</td>
+      <td>Autorizar a un tutor sobre un estudiante</td>
+      <td><code>POST /api/v1/tutor-student-relationships</code></td>
+      <td>Body: tutorId, studentId, relationshipType</td>
+      <td><code>{"tutorId":1,"studentId":1,"relationshipType":1}</code></td>
+      <td><code>{"id":1,"tutorId":1,"studentId":1,"relationshipType":1,"authorizationStatus":1,"authorizedAt":"2026-12-04T08:00:00Z","revokedAt":"2026-12-04T08:00:00Z"}</code></td>
+      <td>Devuelve los datos y el estado de la autorización entre tutor y estudiante.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/tutor-student-relationships/{relationshipId}</code></td>
+      <td>PUT</td>
+      <td>Revocar una autorización entre tutor y estudiante</td>
+      <td><code>PUT /api/v1/tutor-student-relationships/1</code></td>
+      <td>Path: relationshipId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"tutorId":1,"studentId":1,"relationshipType":1,"authorizationStatus":1,"authorizedAt":"2026-12-04T08:00:00Z","revokedAt":"2026-12-04T08:00:00Z"}</code></td>
+      <td>Devuelve los datos y el estado de la autorización entre tutor y estudiante.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Authentication
+
+![alt text](image-47.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/authentication/sign-up</code></td>
+      <td>POST</td>
+      <td>Registrar una cuenta</td>
+      <td><code>POST /api/v1/authentication/sign-up</code></td>
+      <td>Body: username, password</td>
+      <td><code>{"username":"example","password":"example"}</code></td>
+      <td><code>{"id":1,"username":"example"}</code></td>
+      <td>Devuelve los datos de la cuenta de usuario.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/authentication/sign-in</code></td>
+      <td>POST</td>
+      <td>Iniciar sesión</td>
+      <td><code>POST /api/v1/authentication/sign-in</code></td>
+      <td>Body: username, password</td>
+      <td><code>{"username":"example","password":"example"}</code></td>
+      <td><code>{"id":1,"username":"example","token":"example","profileId":1,"fullName":"example","profileType":"example"}</code></td>
+      <td>Devuelve los datos del usuario autenticado y el token de acceso.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Users
+
+![alt text](image-48.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/users</code></td>
+      <td>GET</td>
+      <td>Obtener los usuarios</td>
+      <td><code>GET /api/v1/users</code></td>
+      <td>Ninguno</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"username":"example"}]</code></td>
+      <td>Devuelve los datos de la cuenta de usuario.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/users/{userId}</code></td>
+      <td>GET</td>
+      <td>Obtener un usuario por ID</td>
+      <td><code>GET /api/v1/users/1</code></td>
+      <td>Path: userId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"username":"example"}</code></td>
+      <td>Devuelve los datos de la cuenta de usuario.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/users/{userId}/password</code></td>
+      <td>PUT</td>
+      <td>Cambiar la contraseña</td>
+      <td><code>PUT /api/v1/users/1/password</code></td>
+      <td>Path: userId; Body: currentPassword, newPassword</td>
+      <td><code>{"currentPassword":"example","newPassword":"example"}</code></td>
+      <td><code>{"id":1,"username":"example"}</code></td>
+      <td>Devuelve los datos de la cuenta de usuario.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Delays
+
+![alt text](image-49.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/delays</code></td>
+      <td>GET</td>
+      <td>Listar retrasos</td>
+      <td><code>GET /api/v1/delays</code></td>
+      <td>Ninguno</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"cause":"example","priority":1,"magnitude":1,"studentIds":[1],"createdAt":"2026-12-04T08:00:00Z"}]</code></td>
+      <td>Devuelve la información del retraso registrado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/delays</code></td>
+      <td>POST</td>
+      <td>Registrar un retraso</td>
+      <td><code>POST /api/v1/delays</code></td>
+      <td>Body: cause, priority, magnitude, studentIds</td>
+      <td><code>{"cause":"example","priority":1,"magnitude":1,"studentIds":[1]}</code></td>
+      <td><code>{"id":1,"cause":"example","priority":1,"magnitude":1,"studentIds":[1],"createdAt":"2026-12-04T08:00:00Z"}</code></td>
+      <td>Devuelve la información del retraso registrado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/delays/{delayId}</code></td>
+      <td>GET</td>
+      <td>Obtener un retraso por ID</td>
+      <td><code>GET /api/v1/delays/1</code></td>
+      <td>Path: delayId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"cause":"example","priority":1,"magnitude":1,"studentIds":[1],"createdAt":"2026-12-04T08:00:00Z"}</code></td>
+      <td>Devuelve la información del retraso registrado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/delays/{delayId}</code></td>
+      <td>PUT</td>
+      <td>Actualizar un retraso</td>
+      <td><code>PUT /api/v1/delays/1</code></td>
+      <td>Path: delayId; Body: cause, priority, magnitude, studentIds</td>
+      <td><code>{"cause":"example","priority":1,"magnitude":1,"studentIds":[1]}</code></td>
+      <td><code>{"id":1,"cause":"example","priority":1,"magnitude":1,"studentIds":[1],"createdAt":"2026-12-04T08:00:00Z"}</code></td>
+      <td>Devuelve la información del retraso registrado.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/delays/{delayId}</code></td>
+      <td>DELETE</td>
+      <td>Eliminar un retraso</td>
+      <td><code>DELETE /api/v1/delays/1</code></td>
+      <td>Path: delayId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>N/A (Sin contenido de respuesta)</code></td>
+      <td>Confirma la operación y no devuelve contenido en el cuerpo de la respuesta.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Incidents
+
+![alt text](image-50.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/incidents</code></td>
+      <td>GET</td>
+      <td>Listar incidencias</td>
+      <td><code>GET /api/v1/incidents</code></td>
+      <td>Ninguno</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"title":"example","message":"example","priority":1,"studentIds":[1],"resolved":true,"resolvedAt":"2026-12-04T08:00:00Z","createdAt":"2026-12-04T08:00:00Z"}]</code></td>
+      <td>Devuelve los datos de la incidencia y su estado de resolución.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/incidents</code></td>
+      <td>POST</td>
+      <td>Registrar una incidencia</td>
+      <td><code>POST /api/v1/incidents</code></td>
+      <td>Body: title, message, priority, studentIds</td>
+      <td><code>{"title":"example","message":"example","priority":1,"studentIds":[1]}</code></td>
+      <td><code>{"id":1,"title":"example","message":"example","priority":1,"studentIds":[1],"resolved":true,"resolvedAt":"2026-12-04T08:00:00Z","createdAt":"2026-12-04T08:00:00Z"}</code></td>
+      <td>Devuelve los datos de la incidencia y su estado de resolución.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/incidents/{incidentId}</code></td>
+      <td>GET</td>
+      <td>Obtener una incidencia por ID</td>
+      <td><code>GET /api/v1/incidents/1</code></td>
+      <td>Path: incidentId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"title":"example","message":"example","priority":1,"studentIds":[1],"resolved":true,"resolvedAt":"2026-12-04T08:00:00Z","createdAt":"2026-12-04T08:00:00Z"}</code></td>
+      <td>Devuelve los datos de la incidencia y su estado de resolución.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/incidents/{incidentId}</code></td>
+      <td>PUT</td>
+      <td>Actualizar una incidencia</td>
+      <td><code>PUT /api/v1/incidents/1</code></td>
+      <td>Path: incidentId; Body: title, message, priority, studentIds, resolved</td>
+      <td><code>{"title":"example","message":"example","priority":1,"studentIds":[1],"resolved":true}</code></td>
+      <td><code>{"id":1,"title":"example","message":"example","priority":1,"studentIds":[1],"resolved":true,"resolvedAt":"2026-12-04T08:00:00Z","createdAt":"2026-12-04T08:00:00Z"}</code></td>
+      <td>Devuelve los datos de la incidencia y su estado de resolución.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/incidents/{incidentId}</code></td>
+      <td>DELETE</td>
+      <td>Eliminar una incidencia</td>
+      <td><code>DELETE /api/v1/incidents/1</code></td>
+      <td>Path: incidentId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>N/A (Sin contenido de respuesta)</code></td>
+      <td>Confirma la operación y no devuelve contenido en el cuerpo de la respuesta.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Notifications
+
+![alt text](image-51.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/notifications</code></td>
+      <td>GET</td>
+      <td>Obtener todas las notificaciones</td>
+      <td><code>GET /api/v1/notifications</code></td>
+      <td>Ninguno</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"category":"example","type":"example","priority":"example","title":"example","message":"example","readAt":"2026-12-04T08:00:00Z","routeId":1,"tripId":1,"studentId":1,"recipientProfileId":1,"journeyEventType":"example"}]</code></td>
+      <td>Devuelve el contenido de la notificación y sus datos asociados.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/notifications</code></td>
+      <td>POST</td>
+      <td>Crear una notificación</td>
+      <td><code>POST /api/v1/notifications</code></td>
+      <td>Body: category, type, priority, title, message, routeId, tripId, studentId, recipientProfileId, journeyEventType</td>
+      <td><code>{"category":"example","type":"example","priority":"example","title":"example","message":"example","routeId":1,"tripId":1,"studentId":1,"recipientProfileId":1,"journeyEventType":"example"}</code></td>
+      <td><code>{"id":1,"category":"example","type":"example","priority":"example","title":"example","message":"example","readAt":"2026-12-04T08:00:00Z","routeId":1,"tripId":1,"studentId":1,"recipientProfileId":1,"journeyEventType":"example"}</code></td>
+      <td>Devuelve el contenido de la notificación y sus datos asociados.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/notifications/profile/{profileId}</code></td>
+      <td>GET</td>
+      <td>Obtener las notificaciones de un perfil</td>
+      <td><code>GET /api/v1/notifications/profile/1</code></td>
+      <td>Path: profileId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"category":"example","type":"example","priority":"example","title":"example","message":"example","readAt":"2026-12-04T08:00:00Z","routeId":1,"tripId":1,"studentId":1,"recipientProfileId":1,"journeyEventType":"example"}]</code></td>
+      <td>Devuelve el contenido de la notificación y sus datos asociados.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/notifications/student/{studentId}</code></td>
+      <td>GET</td>
+      <td>Obtener las notificaciones de un estudiante</td>
+      <td><code>GET /api/v1/notifications/student/1</code></td>
+      <td>Path: studentId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>[{"id":1,"category":"example","type":"example","priority":"example","title":"example","message":"example","readAt":"2026-12-04T08:00:00Z","routeId":1,"tripId":1,"studentId":1,"recipientProfileId":1,"journeyEventType":"example"}]</code></td>
+      <td>Devuelve el contenido de la notificación y sus datos asociados.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/notifications/{notificationId}/read</code></td>
+      <td>PATCH</td>
+      <td>Mark a notification as read</td>
+      <td><code>PATCH /api/v1/notifications/1/read</code></td>
+      <td>Path: notificationId</td>
+      <td><code>N/A (No requiere body)</code></td>
+      <td><code>{"id":1,"category":"example","type":"example","priority":"example","title":"example","message":"example","readAt":"2026-12-04T08:00:00Z","routeId":1,"tripId":1,"studentId":1,"recipientProfileId":1,"journeyEventType":"example"}</code></td>
+      <td>Devuelve el contenido de la notificación y sus datos asociados.</td>
+    </tr>
+  </tbody>
+</table>
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
