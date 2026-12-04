@@ -27,7 +27,6 @@
 | Apellidos y Nombres | Código de Alumno |
 |---|---|
 | Barrientos Quispe, Marcelo | U20221E646 |
-| Díaz Ramírez, Alejandro | U202423084 |
 | Geronimo Puma, Kevin Joel | U202423163 |
 | Lino Quispe, Leonardo Miguel | U202422298 |
 | Meza Soza, Alexandra Yamile | U20241b451 |
@@ -36,7 +35,9 @@
 
 </div>
 
----
+
+<div class="page"></div>
+
 
 ## Registro de Versiones del Informe
 
@@ -58,10 +59,10 @@
 **Frontend Web Application:** https://github.com/AIpaca-UPC/web-applications-web-app  
 **Web Service:** https://github.com/AIpaca-UPC/web-applications-web-service
 
-### AV1
+### AV1 — Collaboration Insights
 
 <div align="center">
-  <img src="./assets/collaboration/av1-project-report-insights.svg" alt="GitHub Pulse de colaboración del Project Report para AV1" width="95%">
+  <img src="./assets/insights/av1/av1-insight.svg" alt="GitHub Pulse de colaboración del Project Report para AV1" width="95%">
 </div>
 
 Durante el periodo mostrado por GitHub Insights (20 de agosto al 20 de septiembre de 2026), el Project Report registra **4 autores activos**, **109 commits en todas las ramas** y **6 pull requests fusionados**. La captura también muestra **0 pull requests abiertos** y **0 issues activos** al cierre del periodo.
@@ -80,20 +81,17 @@ Las siguientes imágenes son **capturas reales aportadas por el equipo** sobre l
 **Historial de commits**
 
 <div align="center">
-  <img src="./assets/chapter5/sprint2/commits.png" alt="Captura real de la actividad de commits del proyecto Web Applications Web App." width="95%">
-  <p><em>Figura TB1-C1. Evidencia de commits del repositorio de la Frontend Web Application de Rumbo.</em></p>
+  <img src="./assets/insights/tb1/tb1-commits.png" alt="Captura real de la actividad de commits del proyecto Web Applications Web App." width="95%">
 </div>
 
 **Network — ramas de trabajo**
 
 <div align="center">
-  <img src="./assets/chapter5/sprint2/network.png" alt="Captura real de Network del repositorio de la Frontend Web Application de Rumbo." width="95%">
-  <p><em>Figura TB1-C2. Historial visual de ramas en GitHub Network.</em></p>
+  <img src="./assets/insights/tb1/tb1-network.png" alt="Captura real de Network del repositorio de la Frontend Web Application de Rumbo." width="95%">
 </div>
 
 <div align="center">
-  <img src="./assets/chapter5/sprint2/network-web-2.png" alt="Segunda captura real de Network del repositorio de la Frontend Web Application de Rumbo." width="95%">
-  <p><em>Figura TB1-C3. Evidencia complementaria del flujo de ramas del repositorio.</em></p>
+  <img src="./assets/insights/tb1/tb1-network-2.png" alt="Segunda captura real de Network del repositorio de la Frontend Web Application de Rumbo." width="95%">
 </div>
 
 ### AV2 — Collaboration Insights
@@ -102,19 +100,30 @@ Las siguientes imágenes son **capturas reales aportadas por el equipo** sobre l
 
 **Commits**
 
-![alt text](assets/report-images/image-62.png)
+<div align="center">
+  <img src="./assets/insights/av2/av2-commits.png" alt="Captura real de Network del repositorio de la Frontend Web Application de Rumbo." width="95%">
+</div>
 
 **Contributors**
 
-![alt text](assets/report-images/image-59.png)
-![alt text](assets/report-images/image-60.png)
+<div align="center">
+  <img src="./assets/insights/av2/av2-contributors.png" alt="Captura real de Network del repositorio de la Frontend Web Application de Rumbo." width="95%">
+</div>
+
+<div align="center">
+  <img src="./assets/insights/av2/av2-contributors.png" alt="Segunda captura real de Network del repositorio de la Frontend Web Application de Rumbo." width="95%">
+</div>
 
 
 **Network — ramas de trabajo**
 
-![alt text](assets/report-images/image-61.png)
+<div align="center">
+  <img src="./assets/insights/av2/av2-network.png" alt="Captura real de Network del repositorio de la Frontend Web Application de Rumbo." width="95%">
+</div>
 
----
+
+<div class="page"></div>
+
 
 # Contenido
 
@@ -236,6 +245,7 @@ Las siguientes imágenes son **capturas reales aportadas por el equipo** sobre l
 
 ---
 
+
 # Student Outcome
 
 El curso contribuye al cumplimiento del **ABET – EAC – Student Outcome 5**: la capacidad de funcionar efectivamente en un equipo cuyos miembros proporcionan liderazgo de manera conjunta, crean un entorno colaborativo e inclusivo, establecen objetivos, planifican tareas y cumplen objetivos.
@@ -279,35 +289,35 @@ Alcance del proyecto: El alcance inicial de Rumbo está orientado a padres o tut
   </thead>
   <tbody>
     <tr>
-      <td align="center"><img src="assets/chapter01/marcelo.png" alt="Barrientos Quispe, Marcelo" width="120"/></td>
+      <td align="center"><img src="assets/chapter01/members/marcelo-barrientos.png" alt="Barrientos Quispe, Marcelo" width="120"/></td>
       <td>Barrientos Quispe, Marcelo</td>
       <td>U20221E646</td>
       <td>Ingeniería de Software</td>
       <td>Estudiante de Ingeniería de Software con capacidad de adaptación, aprendizaje rápido y trabajo colaborativo. Cuenta con conocimientos técnicos en tecnologías basadas en JavaScript y aporta al equipo en tareas de desarrollo frontend y organización del trabajo.</td>
     </tr>
     <tr>
-      <td align="center"><img src="https://raw.githubusercontent.com/AIpaca-OS/project-report/main/assets/chapter01/alejandro-diaz.png" alt="Alejandro Díaz Ramírez" width="120"/></td>
+      <td align="center"><img src="assets/chapter01/members/alejandro-diaz.png" alt="Alejandro Díaz Ramírez" width="120"/></td>
       <td>Díaz Ramírez, Alejandro</td>
       <td>U202423084</td>
       <td>Ingeniería de Software</td>
       <td>Estudiante de Ingeniería de Software con conocimientos en Python y C++, experiencia en prototipado con React Native y trabajo colaborativo con metodologías ágiles. Aporta principalmente en lógica del sistema, estructuración del código y desarrollo técnico.</td>
     </tr>
     <tr>
-      <td align="center"><img src="https://github.com/user-attachments/assets/8be17c32-7b22-466c-a91e-daf42a5b31ea" alt="Kevin Joel Geronimo Puma" width="120"/></td>
+      <td align="center"><img src="assets/chapter01/members/kevin-geronimo.png" alt="Kevin Joel Geronimo Puma" width="120"/></td>
       <td>Geronimo Puma, Kevin Joel</td>
       <td>U202423163</td>
       <td>Ingeniería de Software</td>
       <td>Estudiante de Ingeniería de Software con conocimientos en Python y C++. Se desempeña especialmente en arquitectura de software, diseño de bases de datos, lógica del sistema y organización técnica del desarrollo.</td>
     </tr>
     <tr>
-      <td align="center"><img src="./assets/chapter01/leonardo-lino.jpg" alt="Leonardo Miguel Lino Quispe" width="120"/></td>
+      <td align="center"><img src="assets/chapter01/members/leonardo-lino.jpg" alt="Leonardo Miguel Lino Quispe" width="120"/></td>
       <td>Lino Quispe, Leonardo Miguel</td>
       <td>U202422298</td>
       <td>Ingeniería de Software</td>
       <td>Soy estudiante de Ingeniería de Software del 5.º ciclo en la UPC. Tengo conocimientos en programación en C++ y Python, y experiencia desarrollando proyectos académicos donde analizo y organizo soluciones tecnológicas. Me gusta enfocarme en aprender de forma práctica y en construir soluciones que sean claras, funcionales y aplicadas a problemas reales.</td>
     </tr>
     <tr>
-      <td align="center"><img src="https://raw.githubusercontent.com/AIpaca-OS/project-report/main/assets/chapter01/alexandra-meza.png" alt="Alexandra Yamile Meza Soza" width="120"/></td>
+      <td align="center"><img src="assets/chapter01/members/alexandra-meza.png" alt="Alexandra Yamile Meza Soza" width="120"/></td>
       <td>Meza Soza, Alexandra Yamile</td>
       <td>U20241b451</td>
       <td>Ingeniería de Software</td>
@@ -661,20 +671,20 @@ El análisis competitivo se desarrolla mediante el **Competitive Analysis Landsc
     <tr>
       <th colspan="2">Competidores / Startup</th>
       <th>
-        <img src="./assets/chapter02/rumbo-logo.png" alt="Logo de Rumbo" width="120"/><br>
+        <img src="./assets/chapter02/logos/rumbo.png" alt="Logo de Rumbo" width="120"/><br>
         AIpaca / Rumbo
       </th>
       <th>
-        <img src="./assets/chapter02/bustracker.png" alt="Logo de SchoolBusTracker" width="110"/><br>
+        <img src="./assets/chapter02/logos/bustracker.png" alt="Logo de SchoolBusTracker" width="110"/><br>
         SchoolBusTracker
       </th>
       <th>
-        <img src="./assets/chapter02/busschool.png" alt="Logo de Bus esCool" width="100"/><br>
+        <img src="./assets/chapter02/logos/busschool.png" alt="Logo de Bus esCool" width="100"/><br>
         Bus esCool
       </th>
       <th>
-        <img src="./assets/chapter02/whatsapp.png" alt="Logo de WhatsApp" width="105"/><br>
-        <img src="./assets/chapter02/waze.png" alt="Logo de Waze" width="105"/><br>
+        <img src="./assets/chapter02/logos/whatsapp.png" alt="Logo de WhatsApp" width="105"/><br>
+        <img src="./assets/chapter02/logos/waze.png" alt="Logo de Waze" width="105"/><br>
         Canales informales (WhatsApp + Waze)
       </th>
     </tr>
@@ -888,7 +898,7 @@ Para cada entrevista se registra nombre completo, edad, distrito, segmento, capt
 - **Timing de inicio:** 00:00.
 - **Video:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221e646_upc_edu_pe/IQAidRav7C7uTanDv_bGmDR7AelCr3B6zxh1HNJcxzSEYkY?e=jnKSeK&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
 
-<p align="center"><img width="1433" height="657" alt="image" src="./assets/chapter02/interview-gisela-santi.png" /></p>
+<p align="center"><img src="./assets/chapter02/screenshots-interviews/interview-gisela-santi.png" alt="Captura de la entrevista a Leonel Adrián Mitma Garro" width="850" height="450"/></p>
 
 **Resumen:** 
 
@@ -908,7 +918,7 @@ Paola opina que lo que más le preocupa es el nivel de privacidad con respecto a
 - **Timing de inicio:** 00:00.
 - **Video:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221e646_upc_edu_pe/IQBZEYrCvz0UTYUAl1mpybc0AY7AkjTMQVY_AlCxp-8OP34?e=nc6MsX&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
   
-<p align="center"><img width="1433" height="657" alt="image" src="./assets/chapter02/interview-marleny-padilla.png" /></p>
+<p align="center"><img src="./assets/chapter02/screenshots-interviews/interview-marleny-padilla.png" alt="Captura de la entrevista a Leonel Adrián Mitma Garro" width="850" height="480"/></p>
   
 **Resumen:** 
 
@@ -928,7 +938,7 @@ Marleny opina que lo que más le preocupa es el nivel de privacidad con respecto
 - **Timing de inicio:** 00:00.
 - **Video:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u202423163_upc_edu_pe/IQAiG1Qiytv5T7nH1uVETjB1AbaTGE1RMaOf4cY4BH8dFkE?e=9F3PT4
   
-  <p align="center"><img width="1433" height="657" alt="image" src="https://github.com/user-attachments/assets/b7505480-b81b-4072-b269-6384d712d131" /> </p>
+<p align="center"><img src="./assets/chapter02/screenshots-interviews/interview-leonel-adrian.png" alt="Captura de la entrevista a Leonel Adrián Mitma Garro" width="850" height="450"/></p>
   
 **Resumen:** Leonel Adrián es un padre de familia de 24 años que reside en el distrito del Callao. Utiliza el servicio de movilidad escolar cinco días a la semana para que su hijo de 6 años asista al nido. Para comunicarse con el conductor, emplea principalmente WhatsApp. Por este medio, el chófer envía fotografías al grupo de padres como evidencia de que los niños han llegado a su destino, lo cual le genera tranquilidad. A pesar de no haber experimentado retrasos ni complicaciones con el servicio, Adrián admite sentir cierta incertidumbre durante el trayecto de su hijo debido a la inseguridad ciudadana que hay en su distrito. Si se implementara una herramienta digital para el servicio, considera que lo más útil sería poder visualizar la ubicación exacta del vehículo en tiempo real. Además, mencionó que sería ideal contar con cámaras de seguridad, aunque es consciente de que sería difícil de implementar. Por el momento, Adrián se encuentra completamente satisfecho con el servicio, siente que todo va acorde y no realizaría ningún cambio en la forma actual de coordinación.
 
@@ -943,7 +953,7 @@ Marleny opina que lo que más le preocupa es el nivel de privacidad con respecto
 - **Timing de inicio:** 00:00.
 - **Video:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u202422298_upc_edu_pe/IQC8MugJp8RuRYBv6-JB1JqxAa7zKfdSDfWOW6lMscwFzxg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MUf4ft
 
-<p align="center"><img src="./assets/chapter02/interview-gabriel-sosa.png" alt="Captura de la entrevista a Gabriel Alexandro Sosa Guevara" width="850"/></p>
+<p align="center"><img src="./assets/chapter02/screenshots-interviews/interview-gabriel-sosa.png" alt="Captura de la entrevista a Gabriel Alexandro Sosa Guevara" width="850"/></p>
 
 **Resumen:** Gabriel cuenta con 2 años de experiencia realizando transporte escolar. Utiliza diariamente su teléfono para trabajar y principalmente usa WhatsApp para comunicarse con las familias y Google Maps para organizar sus rutas. Comenta que uno de los problemas que presenta es tener la información fragmentada en distintos chats, lo que hace poco práctico buscar entre conversaciones para verificar si un estudiante será recogido o consultar la dirección de un punto de llegada alternativo. Además, menciona que es repetitivo responder diariamente las preguntas de los padres sobre cuánto falta para que llegue su hijo, si la movilidad se encuentra cerca o si el estudiante se encuentra bien, ya que esto puede distraerlo mientras conduce. También considera que, en caso de utilizar una aplicación, esta debería ser fácil y rápida de utilizar para no quitarle tiempo durante la conducción. Entre las funcionalidades que considera útiles se encuentran una lista de alumnos, el orden de recojo y la posibilidad de registrar rápidamente cuándo recoge o entrega a un estudiante. Asimismo, le gustaría que los padres puedan visualizar el estado de la ruta y su ubicación para mantenerse informados sin necesidad de comunicarse constantemente con él.
 
@@ -957,7 +967,7 @@ Marleny opina que lo que más le preocupa es el nivel de privacidad con respecto
 - **Timing de inicio:** 00:00.
 - **Video:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u202422298_upc_edu_pe/IQDViGOQ_7GOQYDKI1MqVAXNAacWQv3o8bRMqBJbKkhsKp8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=6tRx0m
 
-<p align="center"><img src="./assets/chapter02/interview-brayan-solorzano.png" alt="Captura de la entrevista a Brayan Solorzano Pineda" width="850"/></p>
+<p align="center"><img src="./assets/chapter02/screenshots-interviews/interview-brayan-solorzano.png" alt="Captura de la entrevista a Brayan Solorzano Pineda" width="850"/></p>
 
 **Resumen:** Brayan cuenta con 5 años de experiencia en el rubro. Comenzó trabajando en transporte personal, pero luego se trasladó al rubro del transporte escolar. Utiliza un grupo de WhatsApp para enviar avisos a los padres; sin embargo, los tutores prefieren escribirle por privado. Además, utiliza Waze para evitar el tráfico y el calendario de su teléfono para recordar horarios especiales. Ha tenido problemas para recordar cambios en las rutas debido a modificaciones en el recojo de un alumno, especialmente porque varios padres le escriben. Diariamente, los padres también le preguntan si ya se encuentra cerca o si los niños ya llegaron a la escuela, lo cual considera repetitivo. Comenta que durante la conducción no utilizaría una aplicación. Sin embargo, le sería útil contar con un registro del inicio del recorrido, la hora de recojo de cada alumno y la hora de llegada a la escuela. También considera útil registrar cuando un alumno no será recogido. En general, considera que una aplicación debería ayudarlo a organizar los cambios y permitir que los padres puedan seguir la ruta sin necesidad de preguntarle constantemente. No utilizaría una aplicación que lo obligue a realizar muchas acciones manualmente o que tenga un costo muy elevado. Como característica adicional, le gustaría que pudiera utilizarse en zonas donde existe poca señal.
 
@@ -971,7 +981,7 @@ Marleny opina que lo que más le preocupa es el nivel de privacidad con respecto
 - **Timing de inicio:** 00:06.
 - **Video:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241b451_upc_edu_pe/IQAarNiMmGEZT73ZVhSkpNMNAVFqyptTBINEQvTJU6AW7BY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=asjxgo
 
-<p align="center"><img src="./assets/chapter02/interview-vilma-hoyos.png" alt="Captura de la entrevista a Vilma Hoyos" width="850"/></p>
+<p align="center"><img src="./assets/chapter02/screenshots-interviews/interview-vilma-hoyos.png" alt="Captura de la entrevista a Vilma Hoyos" width="850"/></p>
 
 **Resumen:** Vilma cuenta con 25 años de experiencia en el rubro de la movilidad escolar. Empezó llevando a estudiantes del colegio San Toribio, en el Rímac, hace 10 años y actualmente está a cargo de 26 niños en San Miguel, a quienes lleva a los colegios Claretiano y Los Rosales. La señora Vilma cuenta con un ayudante, quien utiliza la aplicación WhatsApp para comunicarse con las familias, coordinar horarios, llamar para avisar que deben bajar, informar si el niño asistirá, si necesita esperar y compartir su ubicación en tiempo real. Ha presentado problemas con la puntualidad de los niños y con la coordinación con los padres respecto a si los niños serán recogidos o no. Comenta que tiene conocimientos casi nulos en tecnología. Los padres le han recomendado utilizar algunas aplicaciones para poder realizar un mejor seguimiento del recorrido de sus hijos, pero menciona que no sabe cómo utilizarlas y, por ese motivo, no las implementa.
 
