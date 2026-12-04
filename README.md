@@ -44,7 +44,8 @@
 | :--- | :--- | :--- | :--- |
 | **v.01.Avn1** | 11/09/2026 | Marcelo Barrientos Quispe<br>Alejandro Diaz Ramirez<br>Geronimo Puma, Kevin Joel<br>Leonardo Miguel Lino Quispe<br>Alexandra Yamile Meza Soza | Se agregaron los siguientes tópicos:<br><br>**Capítulo I: Introducción 1.1.Startup Profile**<br>1.1.1. Descripción de la Startup<br>1.1.2. Perfiles de integrantes del equipo<br>1.2. Solution Profile<br>1.2.1 Antecedentes y problemática<br>1.2.2 Lean UX Process.<br>1.2.2.1. Lean UX Problem Statements.<br>1.2.2.2. Lean UX Assumptions.<br>1.2.2.3. Lean UX Hypothesis Statements.<br>1.2.2.4. Lean UX Canvas.<br>1.3. Segmentos objetivo.<br><br>**Capítulo II: Requirements Elicitation & Analysis**<br>2.1. Competidores.<br>2.1.1. Análisis competitivo.<br>2.1.2. Estrategias y tácticas frente a competidores.<br>2.2. Entrevistas.<br>2.2.1. Diseño de entrevistas.<br>2.2.2. Registro de entrevistas.<br>2.2.3. Análisis de entrevistas.<br>2.3. Needfinding.<br>2.3.1. User Personas.<br>2.3.2. User Task Matrix.<br>2.3.3. User Journey Mapping.<br>2.3.4. Empathy Mapping.<br>2.4. Big Picture Event Storming.<br>2.5. Ubiquitous Language.<br><br>**Capítulo III: Requirements Specification**<br>3.1. User Stories.<br>3.2. Impact Mapping<br>3.3. Product Backlog.<br><br>**Capítulo IV: Product Design**<br>4.1. Style Guidelines.<br>4.1.1. General Style Guidelines.<br>4.1.2. Web Style Guidelines.<br>4.2. Information Architecture.<br>4.2.1. Organization Systems.<br>4.2.2. Labeling Systems.<br>4.2.3. SEO Tags and Meta Tags<br>4.2.4. Searching Systems.<br>4.2.5. Navigation Systems.<br>4.3. Landing Page UI Design.<br>4.3.1. Landing Page Wireframe.<br>4.3.2. Landing Page Mock-up.<br>4.4. Web Applications UX/UI Design.<br>4.4.1. Web Applications Wireframes.<br>4.4.2. Web Applications Wireflow Diagrams.<br>4.4.2. Web Applications Mock-ups.<br>4.4.3. Web Applications User Flow Diagrams.<br>4.5. Web Applications Prototyping.<br>4.6. Domain-Driven Software Architecture.<br>4.6.1. Design-Level Event Storming.<br>4.6.2. Software Architecture Context Diagram.<br>4.6.3. Software Architecture Container Diagrams.<br>4.6.4. Software Architecture Components Diagrams.<br>4.7. Software Object-Oriented Design.<br>4.7.1. Class Diagrams.<br>4.8. Database Design.<br>4.8.1. Database Diagrams.<br><br>**Capítulo V: Product Implementation, Validation & Deployment**<br>5.1. Software Configuration Management.<br>5.1.1. Software Development Environment Configuration.<br>5.1.2. Source Code Management.<br>5.1.3. Source Code Style Guide & Conventions.<br>5.1.4. Software Deployment Configuration.<br>5.2. Landing Page, Services & Applications Implementation.<br>5.2.X. Sprint n<br>5.2.X.1. Sprint Planning n.<br>5.2.X.2. Aspect Leaders and Collaborators.<br>5.2.X.3. Sprint Backlog n.<br>5.2.X.4. Development Evidence for Sprint Review.<br>5.2.X.5. Execution Evidence for Sprint Review.<br>5.2.X.6. Services Documentation Evidence for Sprint Review.<br>5.2.X.7. Software Deployment Evidence for Sprint Review.<br>5.2.X.8. Team Collaboration Insights during Sprint.
 | **v.02.TB1** | 12/05/2026 |  Marcelo Barrientos Quispe<br>Alejandro Diaz Ramirez<br>Geronimo Puma, Kevin Joel<br>Leonardo Miguel Lino Quispe<br>Alexandra Yamile Meza Soza  | Se agregaron los siguientes tópicos:<br><br>**Capítulo I: Introducción 1.1.Startup Profile**<br>1.1.1. Descripción de la Startup<br>1.1.2. Perfiles de integrantes del equipo<br>1.2. Solution Profile<br>1.2.1 Antecedentes y problemática<br>1.2.2 Lean UX Process.<br>1.2.2.1. Lean UX Problem Statements.<br>1.2.2.2. Lean UX Assumptions.<br>1.2.2.3. Lean UX Hypothesis Statements.<br>1.2.2.4. Lean UX Canvas.<br>1.3. Segmentos objetivo.<br><br>**Capítulo II: Requirements Elicitation & Analysis**<br>2.1. Competidores.<br>2.1.1. Análisis competitivo.<br>2.1.2. Estrategias y tácticas frente a competidores.<br>2.2. Entrevistas.<br>2.2.1. Diseño de entrevistas.<br>2.2.2. Registro de entrevistas.<br>2.2.3. Análisis de entrevistas.<br>2.3. Needfinding.<br>2.3.1. User Personas.<br>2.3.2. User Task Matrix.<br>2.3.3. User Journey Mapping.<br>2.3.4. Empathy Mapping.<br>2.4. Big Picture Event Storming.<br>2.5. Ubiquitous Language.<br><br>**Capítulo III: Requirements Specification**<br>3.1. User Stories.<br>3.2. Impact Mapping<br>3.3. Product Backlog.<br><br>**Capítulo IV: Product Design**<br>4.1. Style Guidelines.<br>4.1.1. General Style Guidelines.<br>4.1.2. Web Style Guidelines.<br>4.2. Information Architecture.<br>4.2.1. Organization Systems.<br>4.2.2. Labeling Systems.<br>4.2.3. SEO Tags and Meta Tags<br>4.2.4. Searching Systems.<br>4.2.5. Navigation Systems.<br>4.3. Landing Page UI Design.<br>4.3.1. Landing Page Wireframe.<br>4.3.2. Landing Page Mock-up.<br>4.4. Web Applications UX/UI Design.<br>4.4.1. Web Applications Wireframes.<br>4.4.2. Web Applications Wireflow Diagrams.<br>4.4.2. Web Applications Mock-ups.<br>4.4.3. Web Applications User Flow Diagrams.<br>4.5. Web Applications Prototyping.<br>4.6. Domain-Driven Software Architecture.<br>4.6.1. Design-Level Event Storming.<br>4.6.2. Software Architecture Context Diagram.<br>4.6.3. Software Architecture Container Diagrams.<br>4.6.4. Software Architecture Components Diagrams.<br>4.7. Software Object-Oriented Design.<br>4.7.1. Class Diagrams.<br>4.8. Database Design.<br>4.8.1. Database Diagrams.<br><br>**Capítulo V: Product Implementation, Validation & Deployment**<br>5.1. Software Configuration Management.<br>5.1.1. Software Development Environment Configuration.<br>5.1.2. Source Code Management.<br>5.1.3. Source Code Style Guide & Conventions.<br>5.1.4. Software Deployment Configuration.<br>5.2. Landing Page, Services & Applications Implementation.<br>5.2.X. Sprint n<br>5.2.X.1. Sprint Planning n.<br>5.2.X.2. Aspect Leaders and Collaborators.<br>5.2.X.3. Sprint Backlog n.<br>5.2.X.4. Development Evidence for Sprint Review.<br>5.2.X.5. Execution Evidence for Sprint Review.<br>5.2.X.6. Services Documentation Evidence for Sprint Review.<br>5.2.X.7. Software Deployment Evidence for Sprint Review.<br>5.2.X.8. Team Collaboration Insights during Sprint.<br>5.2.2. Sprint 2<br>5.2.2.1.Sprint Planning 2.<br>5.2.2.2. Aspect Leaders and Collaborators.<br>5.2.2.3.Sprint Backlog 2.<br>5.2.2.4.Development Evidence for Sprint Review.<br>5.2.2.5.Execution Evidence for Sprint Review.<br>5.2.2.6.Services Documentation Evidence for Sprint Review.<br>5.2.2.7.Software Deployment Evidence for Sprint Review.<br>5.2.2.8.Team Collaboration Insights during Sprint.  |
-| **v.03.AV2** | 15/06/2026 | Marcelo Barrientos Quispe<br>Alejandro Diaz Ramirez<br>Geronimo Puma, Kevin Joel<br>Leonardo Miguel Lino Quispe<br>Alexandra Yamile Meza Soza | Se agregaron los siguientes tópicos:<br><br>**Capítulo I: Introducción 1.1.Startup Profile**<br>1.1.1. Descripción de la Startup<br>1.1.2. Perfiles de integrantes del equipo<br>1.2. Solution Profile<br>1.2.1 Antecedentes y problemática<br>1.2.2 Lean UX Process.<br>1.2.2.1. Lean UX Problem Statements.<br>1.2.2.2. Lean UX Assumptions.<br>1.2.2.3. Lean UX Hypothesis Statements.<br>1.2.2.4. Lean UX Canvas.<br>1.3. Segmentos objetivo.<br><br>**Capítulo II: Requirements Elicitation & Analysis**<br>2.1. Competidores.<br>2.1.1. Análisis competitivo.<br>2.1.2. Estrategias y tácticas frente a competidores.<br>2.2. Entrevistas.<br>2.2.1. Diseño de entrevistas.<br>2.2.2. Registro de entrevistas.<br>2.2.3. Análisis de entrevistas.<br>2.3. Needfinding.<br>2.3.1. User Personas.<br>2.3.2. User Task Matrix.<br>2.3.3. User Journey Mapping.<br>2.3.4. Empathy Mapping.<br>2.4. Big Picture Event Storming.<br>2.5. Ubiquitous Language.<br><br>**Capítulo III: Requirements Specification**<br>3.1. User Stories.<br>3.2. Impact Mapping<br>3.3. Product Backlog.<br><br>**Capítulo IV: Product Design**<br>4.1. Style Guidelines.<br>4.1.1. General Style Guidelines.<br>4.1.2. Web Style Guidelines.<br>4.2. Information Architecture.<br>4.2.1. Organization Systems.<br>4.2.2. Labeling Systems.<br>4.2.3. SEO Tags and Meta Tags<br>4.2.4. Searching Systems.<br>4.2.5. Navigation Systems.<br>4.3. Landing Page UI Design.<br>4.3.1. Landing Page Wireframe.<br>4.3.2. Landing Page Mock-up.<br>4.4. Web Applications UX/UI Design.<br>4.4.1. Web Applications Wireframes.<br>4.4.2. Web Applications Wireflow Diagrams.<br>4.4.2. Web Applications Mock-ups.<br>4.4.3. Web Applications User Flow Diagrams.<br>4.5. Web Applications Prototyping.<br>4.6. Domain-Driven Software Architecture.<br>4.6.1. Design-Level Event Storming.<br>4.6.2. Software Architecture Context Diagram.<br>4.6.3. Software Architecture Container Diagrams.<br>4.6.4. Software Architecture Components Diagrams.<br>4.7. Software Object-Oriented Design.<br>4.7.1. Class Diagrams.<br>4.8. Database Design.<br>4.8.1. Database Diagrams.<br><br>**Capítulo V: Product Implementation, Validation & Deployment**<br>5.1. Software Configuration Management.<br>5.1.1. Software Development Environment Configuration.<br>5.1.2. Source Code Management.<br>5.1.3. Source Code Style Guide & Conventions.<br>5.1.4. Software Deployment Configuration.<br>5.2. Landing Page, Services & Applications Implementation.<br>5.2.1. Sprint n<br>5.2.1.1. Sprint Planning n.<br>5.2.1.2. Aspect Leaders and Collaborators.<br>5.2.1.3. Sprint Backlog n.<br>5.2.1.4. Development Evidence for Sprint Review.<br>5.2.1.5. Execution Evidence for Sprint Review.<br>5.2.1.6. Services Documentation Evidence for Sprint Review.<br>5.2.1.7. Software Deployment Evidence for Sprint Review.<br>5.2.1.8. Team Collaboration Insights during Sprint.<br>5.2.2. Sprint 2<br>5.2.2.1.Sprint Planning 2.<br>5.2.2.2. Aspect Leaders and Collaborators.<br>5.2.2.3.Sprint Backlog 2.<br>5.2.2.4.Development Evidence for Sprint Review.<br>5.2.2.5.Execution Evidence for Sprint Review.<br>5.2.2.6.Services Documentation Evidence for Sprint Review.<br>5.2.2.7.Software Deployment Evidence for Sprint Review.<br>5.2.2.8.Team Collaboration Insights during Sprint.<br>5.2.3. Sprint 3<br>5.2.3.1.Sprint Planning 3.<br>5.2.3.2. Aspect Leaders and Collaborators.<br>5.2.3.3.Sprint Backlog 3.<br>5.2.3.4.Development Evidence for Sprint Review.<br>5.2.3.5.Execution Evidence for Sprint Review.<br>5.2.3.6.Services Documentation Evidence for Sprint Review.<br>5.2.3.7.Software Deployment Evidence for Sprint Review.<br>5.2.3.8.Team Collaboration Insights during Sprint.<br>5.3. Validation Interviews.<br>5.3.1. Diseño de Entrevistas.<br>5.3.2. Registro de Entrevistas.<br>5.3.3. Evaluaciones según heurísticas.<br>5.4. Video About-the-Product.| 
+| **v.03.AV2** | 15/06/2026 | Marcelo Barrientos Quispe<br>Alejandro Diaz Ramirez<br>Geronimo Puma, Kevin Joel<br>Leonardo Miguel Lino Quispe<br>Alexandra Yamile Meza Soza | Se agregaron los siguientes tópicos:<br><br>**Capítulo I: Introducción 1.1.Startup Profile**<br>1.1.1. Descripción de la Startup<br>1.1.2. Perfiles de integrantes del equipo<br>1.2. Solution Profile<br>1.2.1 Antecedentes y problemática<br>1.2.2 Lean UX Process.<br>1.2.2.1. Lean UX Problem Statements.<br>1.2.2.2. Lean UX Assumptions.<br>1.2.2.3. Lean UX Hypothesis Statements.<br>1.2.2.4. Lean UX Canvas.<br>1.3. Segmentos objetivo.<br><br>**Capítulo II: Requirements Elicitation & Analysis**<br>2.1. Competidores.<br>2.1.1. Análisis competitivo.<br>2.1.2. Estrategias y tácticas frente a competidores.<br>2.2. Entrevistas.<br>2.2.1. Diseño de entrevistas.<br>2.2.2. Registro de entrevistas.<br>2.2.3. Análisis de entrevistas.<br>2.3. Needfinding.<br>2.3.1. User Personas.<br>2.3.2. User Task Matrix.<br>2.3.3. User Journey Mapping.<br>2.3.4. Empathy Mapping.<br>2.4. Big Picture Event Storming.<br>2.5. Ubiquitous Language.<br><br>**Capítulo III: Requirements Specification**<br>3.1. User Stories.<br>3.2. Impact Mapping<br>3.3. Product Backlog.<br><br>**Capítulo IV: Product Design**<br>4.1. Style Guidelines.<br>4.1.1. General Style Guidelines.<br>4.1.2. Web Style Guidelines.<br>4.2. Information Architecture.<br>4.2.1. Organization Systems.<br>4.2.2. Labeling Systems.<br>4.2.3. SEO Tags and Meta Tags<br>4.2.4. Searching Systems.<br>4.2.5. Navigation Systems.<br>4.3. Landing Page UI Design.<br>4.3.1. Landing Page Wireframe.<br>4.3.2. Landing Page Mock-up.<br>4.4. Web Applications UX/UI Design.<br>4.4.1. Web Applications Wireframes.<br>4.4.2. Web Applications Wireflow Diagrams.<br>4.4.2. Web Applications Mock-ups.<br>4.4.3. Web Applications User Flow Diagrams.<br>4.5. Web Applications Prototyping.<br>4.6. Domain-Driven Software Architecture.<br>4.6.1. Design-Level Event Storming.<br>4.6.2. Software Architecture Context Diagram.<br>4.6.3. Software Architecture Container Diagrams.<br>4.6.4. Software Architecture Components Diagrams.<br>4.7. Software Object-Oriented Design.<br>4.7.1. Class Diagrams.<br>4.8. Database Design.<br>4.8.1. Database Diagrams.<br><br>**Capítulo V: Product Implementation, Validation & Deployment**<br>5.1. Software Configuration Management.<br>5.1.1. Software Development Environment Configuration.<br>5.1.2. Source Code Management.<br>5.1.3. Source Code Style Guide & Conventions.<br>5.1.4. Software Deployment Configuration.<br>5.2. Landing Page, Services & Applications Implementation.<br>5.2.1. Sprint n<br>5.2.1.1. Sprint Planning n.<br>5.2.1.2. Aspect Leaders and Collaborators.<br>5.2.1.3. Sprint Backlog n.<br>5.2.1.4. Development Evidence for Sprint Review.<br>5.2.1.5. Execution Evidence for Sprint Review.<br>5.2.1.6. Services Documentation Evidence for Sprint Review.<br>5.2.1.7. Software Deployment Evidence for Sprint Review.<br>5.2.1.8. Team Collaboration Insights during Sprint.<br>5.2.2. Sprint 2<br>5.2.2.1.Sprint Planning 2.<br>5.2.2.2. Aspect Leaders and Collaborators.<br>5.2.2.3.Sprint Backlog 2.<br>5.2.2.4.Development Evidence for Sprint Review.<br>5.2.2.5.Execution Evidence for Sprint Review.<br>5.2.2.6.Services Documentation Evidence for Sprint Review.<br>5.2.2.7.Software Deployment Evidence for Sprint Review.<br>5.2.2.8.Team Collaboration Insights during Sprint.<br>5.2.3. Sprint 3<br>5.2.3.1.Sprint Planning 3.<br>5.2.3.2. Aspect Leaders and Collaborators.<br>5.2.3.3.Sprint Backlog 3.<br>5.2.3.4.Development Evidence for Sprint Review.<br>5.2.3.5.Execution Evidence for Sprint Review.<br>5.2.3.6.Services Documentation Evidence for Sprint Review.<br>5.2.3.7.Software Deployment Evidence for Sprint Review.<br>5.2.3.8.Team Collaboration Insights during Sprint.<br>5.3. Validation Interviews.<br>5.3.1. Diseño de Entrevistas.<br>5.3.2. Registro de Entrevistas.<br>5.3.3. Evaluaciones según heurísticas.<br>5.4. Video About-the-Product.|
+| **v.04.TB2** | 03/12/2026 | Leonardo Miguel Lino Quispe (actualización documental; aportes finales por verificar) | Reorganización de imágenes y corrección de referencias; actualización de Collaboration Insights, Student Outcome, estructura de Sprint 4, validación heurística, conclusiones, recomendaciones, bibliografía y enlaces de despliegue. La evidencia de ejecución final se incorpora después de su verificación. |
 
 
 ---
@@ -112,6 +113,28 @@ Las siguientes imágenes son **capturas reales aportadas por el equipo** sobre l
 **Network — ramas de trabajo**
 
 ![alt text](assets/report-images/image-61.png)
+
+### TB2 — Project Report Collaboration Insights
+
+La revisión del 3 de diciembre de 2026 toma como referencia las ramas integradas de los cuatro repositorios del proyecto. Los conteos de la tabla corresponden a los commits retornados por GitHub para cada rama desde el 19 de noviembre de 2026 (00:00, hora de Lima) hasta la consulta, antes de esta actualización documental. Este intervalo es un corte de seguimiento y no una declaración de las fechas oficiales del Sprint 4. Incluye commits de integración y no contabiliza las ramas feature que todavía no se han incorporado.
+
+| Repositorio | Rama consultada | Último commit del corte | Commits en el intervalo | Autor de commits en el intervalo |
+|---|---|---|---:|---|
+| Project Report | develop | [013ee45](https://github.com/AIpaca-UPC/web-applications-project-report/commit/013ee45443c1c3182d86fab559f26a8ee02f3321) | 1 | linolw |
+| Landing Page | main | [5b0d8b6](https://github.com/AIpaca-UPC/landing-page/commit/5b0d8b669f59024801e4414ae5eec12391516bcc) | 0 | — |
+| Web Application | develop | [8dcba3b](https://github.com/AIpaca-UPC/web-applications-web-app/commit/8dcba3b3dcdb477445e8a09c0a4636059299bb0e) | 2 | qebim18 |
+| Web Services | master | [758b11e](https://github.com/AIpaca-UPC/web-applications-web-service/commit/758b11e5b346f007d97c3341107acc91f57ef253) | 0 | — |
+
+**Interpretación.** En el corte se observa una actualización del informe orientada a mantener sus imágenes y referencias, y dos commits de integración asociados a Billing en el frontend. La ausencia de commits en el intervalo de una rama no demuestra ausencia de trabajo individual: las contribuciones de ramas no integradas y la actividad anterior quedan fuera de este conteo. Tampoco se utiliza el volumen de commits como medida única de calidad o participación.
+
+Para la revisión final, las vistas de Contributors, Pulse, Network y Pull Requests deben considerarse junto con la matriz de responsabilidades, los cambios de código y las evidencias de ejecución.
+
+| Repositorio | Evidencia verificable |
+|---|---|
+| Project Report | [Commits](https://github.com/AIpaca-UPC/web-applications-project-report/commits/develop/) · [Contributors](https://github.com/AIpaca-UPC/web-applications-project-report/graphs/contributors) · [Network](https://github.com/AIpaca-UPC/web-applications-project-report/network) · [Pull Requests](https://github.com/AIpaca-UPC/web-applications-project-report/pulls) |
+| Landing Page | [Commits](https://github.com/AIpaca-UPC/landing-page/commits/main/) · [Pulse](https://github.com/AIpaca-UPC/landing-page/pulse) · [Network](https://github.com/AIpaca-UPC/landing-page/network) |
+| Web Application | [Commits](https://github.com/AIpaca-UPC/web-applications-web-app/commits/develop/) · [Pulse](https://github.com/AIpaca-UPC/web-applications-web-app/pulse) · [Network](https://github.com/AIpaca-UPC/web-applications-web-app/network) |
+| Web Services | [Commits](https://github.com/AIpaca-UPC/web-applications-web-service/commits/master/) · [Pulse](https://github.com/AIpaca-UPC/web-applications-web-service/pulse) · [Network](https://github.com/AIpaca-UPC/web-applications-web-service/network) |
 
 ---
 
@@ -214,14 +237,24 @@ Las siguientes imágenes son **capturas reales aportadas por el equipo** sobre l
       - [5.2.3.6. Services Documentation Evidence for Sprint Review](#5236-services-documentation-evidence-for-sprint-review)
       - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5237-software-deployment-evidence-for-sprint-review)
       - [5.2.3.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
+    - [5.2.4. Sprint 4](#524-sprint-4)
+      - [5.2.4.1. Sprint Planning 4](#5241-sprint-planning-4)
+      - [5.2.4.2. Aspect Leaders and Collaborators](#5242-aspect-leaders-and-collaborators)
+      - [5.2.4.3. Sprint Backlog 4](#5243-sprint-backlog-4)
+      - [5.2.4.4. Development Evidence for Sprint Review](#5244-development-evidence-for-sprint-review)
+      - [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review)
+      - [5.2.4.6. Services Documentation Evidence for Sprint Review](#5246-services-documentation-evidence-for-sprint-review)
+      - [5.2.4.7. Software Deployment Evidence for Sprint Review](#5247-software-deployment-evidence-for-sprint-review)
+      - [5.2.4.8. Team Collaboration Insights during Sprint](#5248-team-collaboration-insights-during-sprint)
   - [5.3. Validation Interviews](#53-validation-interviews)
     - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
     - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
     - [5.3.3. Evaluaciones según heurísticas](#533-evaluaciones-según-heurísticas)
+      - [5.3.3.1. Seguimiento de hallazgos y reevaluación para TB2](#5331-seguimiento-de-hallazgos-y-reevaluación-para-tb2)
   - [5.4. Video About-the-Product](#54-video-about-the-product)
 - [Conclusiones](#conclusiones)
 - [Recomendaciones](#recomendaciones)
-  - [Video About-the-Team](#video-about-the-team)
+- [Video About-the-Team](#video-about-the-team)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
 
@@ -235,6 +268,22 @@ El curso contribuye al cumplimiento del **ABET – EAC – Student Outcome 5**: 
 |---|---|---|
 | Trabaja en equipo para proporcionar liderazgo en forma conjunta. | **Barrientos Quispe, Marcelo:** **AV1:** liderazgo y desarrollo del Capítulo I. **TB1:** liderazgo y desarrollo del Bounded Context de Vehicle & Credential Management en el frontend. **AV2:** desarrollo e implementación del Bounded Context de Vehicle & Credential Management en el backend. <br><br> **Meza Soza, Alexandra Yamile:** **AV1:** liderazgo y desarrollo del Capítulo II. **TB1:** liderazgo y desarrollo de los Bounded Contexts de Notifications Management e Incidents and Delays Management en el frontend. **AV2:** desarrollo e implementación de los mismos Bounded Contexts en el backend. <br><br> **Lino Quispe, Leonardo Miguel:** **AV1:** liderazgo de los Capítulos III y V e integración de evidencias. **TB1:** liderazgo y desarrollo del Bounded Context de Routes & Trip Planning en el frontend. **AV2:** desarrollo e implementación del mismo Bounded Context en el backend. <br><br> **Geronimo Puma, Kevin Joel:** **AV1:** desarrollo conjunto del Capítulo IV. **TB1:** liderazgo y desarrollo del Bounded Context de Billing & Subscriptions Management en el frontend. **AV2:** desarrollo e implementación del mismo Bounded Context en el backend. <br><br> **Díaz Ramírez, Alejandro:** **AV1:** desarrollo conjunto del Capítulo IV. **TB1:** liderazgo y desarrollo del Bounded Context de Students Management en el frontend. **AV2:** desarrollo e implementación del mismo Bounded Context en el backend. | El equipo distribuyó el liderazgo de acuerdo con las responsabilidades de cada integrante, tanto en la elaboración del Project Report como en el desarrollo de los Bounded Contexts. Esta organización permitió que cada miembro asumiera la responsabilidad de su propio contexto y contribuyera a la integración de los entregables. |
 | Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos. | **Barrientos Quispe, Marcelo — AV1:** colaboró en la elaboración del Project Report y en el desarrollo del Capítulo I. **TB1:** implementó y configuró el frontend de Vehicle & Credential Management utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend correspondientes a Vehicle & Credential Management. <br><br> **Meza Soza, Alexandra Yamile — AV1:** colaboró en la elaboración del Project Report y en el desarrollo del Capítulo II. **TB1:** implementó y configuró los frontend de Notifications Management e Incidents and Delays Management utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend de ambos Bounded Contexts. <br><br> **Lino Quispe, Leonardo Miguel — AV1:** colaboró en la elaboración de los Capítulos III y V y en la integración de evidencias. **TB1:** implementó y configuró el frontend de Routes & Trip Planning utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend de Routes & Trip Planning. <br><br> **Geronimo Puma, Kevin Joel — AV1:** colaboró en el desarrollo del Capítulo IV. **TB1:** implementó y configuró el frontend de Billing & Subscriptions Management utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend de Billing & Subscriptions Management. <br><br> **Díaz Ramírez, Alejandro — AV1:** colaboró en el desarrollo del Capítulo IV. **TB1:** implementó y configuró el frontend de Students Management utilizando Vue y Fake REST APIs. **AV2:** implementó y configuró los servicios backend de Students Management. | La distribución del trabajo por Bounded Context permitió que cada integrante desarrollara y configurara su propio módulo tanto en el frontend como en el backend. Asimismo, el uso de herramientas colaborativas, ramas feature, develop y Pull Requests facilitó la integración de los componentes, el seguimiento de las contribuciones y el cumplimiento de los objetivos establecidos para cada entrega. |
+
+### TB2 — Evidencias de Student Outcome 5
+
+La actualización conserva las responsabilidades de los avances anteriores y diferencia la planificación del cierre de los resultados comprobados. Los siguientes aportes previstos no sustituyen el informe individual de participación ni acreditan tareas aún pendientes.
+
+| Integrante | Responsabilidad documentada en los avances anteriores | Evidencia disponible y acción de cierre TB2 |
+|---|---|---|
+| Barrientos Quispe, Marcelo | Vehicle & Credential Management; participación en coordinación del equipo | Historial de Sprint 3 y matriz LACX. Verificar las reglas de vehículos y credenciales, integrar y documentar las contribuciones finales. |
+| Díaz Ramírez, Alejandro | Profiles & Relationship Management / Students | Historial de Sprint 3. Verificar la gestión de perfiles y estudiantes autorizados y registrar los commits de integración. |
+| Geronimo Puma, Kevin Joel | Subscription & Billing | [PR #28](https://github.com/AIpaca-UPC/web-applications-web-app/pull/28) de integración del backend C# en el frontend. Verificar el flujo final y sus evidencias. |
+| Lino Quispe, Leonardo Miguel | Route & Schedule Management y coordinación documental | [Commit 013ee45](https://github.com/AIpaca-UPC/web-applications-project-report/commit/013ee45443c1c3182d86fab559f26a8ee02f3321) de refactorización de evidencias del informe. Alcance de cierre comunicado: IAM, Routes y Trips; comprobar implementación e integración. |
+| Meza Soza, Alexandra Yamile | Alerting & Incident Management | Historial de Sprint 3. Verificar la entrega de avisos e incidencias al destinatario autorizado y registrar evidencia final. |
+
+**5.c1 — Liderazgo conjunto.** El reparto por contextos del Sprint 3 proporciona una base de responsabilidades. Para el cierre se requiere coordinar los contratos entre contextos y resolver incompatibilidades sin trasladar reglas de negocio al frontend.
+
+**5.c2 — Entorno colaborativo, objetivos y cumplimiento.** El seguimiento documental y los pull requests permiten relacionar tareas, responsables y resultados. El cumplimiento final del objetivo se acredita mediante la matriz de aceptación del Sprint 4, las evidencias de integración y el testimonio de cada integrante.
 
 ---
 
@@ -4174,6 +4223,110 @@ El repositorio Landing Page complementa la aplicación principal mediante la pre
 **Network**
 
 ![alt text](assets/report-images/image-48.png)
+
+### 5.2.4. Sprint 4
+
+El Sprint 4 corresponde al cierre de la solución y a la atención de las observaciones del AV2. Esta sección diferencia las actividades planificadas de los resultados que cuentan con evidencia. La fecha y hora de la reunión de planificación, asistencia efectiva, estimación y velocidad deben corresponder al registro real del equipo.
+
+#### 5.2.4.1. Sprint Planning 4
+
+| Campo | Descripción |
+|---|---|
+| Sprint | Sprint 4 — TB2 |
+| Sprint Planning Background | Consolidar los componentes de Rumbo, completar la integración de los servicios propios y corregir los hallazgos del AV2. |
+| Sprint 3 Review Summary | Se documentaron despliegues de frontend y backend, operaciones REST y una evaluación heurística inicial. El docente observó deficiencias en las evidencias de colaboración, entrevistas, integración de la Landing Page y presentación. |
+| Sprint 3 Retrospective Summary | Como medida propuesta de mejora, establecer criterios de aceptación comprobables, compartir evidencias por contexto y revisar el acceso a los entregables antes de la entrega. |
+| Sprint Goal | **Our focus is on** completing the integrated driver and tutor experiences using Rumbo's own web services. **We believe it delivers** consistent route planning, controlled trip execution and timely information for authorized families. **This will be confirmed when** a driver can configure and publish a route, execute a trip and an authorized tutor can follow the relevant student journey from the deployed application. |
+| Planning meeting, attendees and velocity | Pendientes de confirmar con el acta y el backlog real. No se declaran estimaciones ni velocidad sin registro. |
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+Matriz propuesta de cierre basada en las responsabilidades registradas en Sprint 3 y el alcance comunicado para TB2. La asignación definitiva se valida con el equipo.
+
+| Team Member | GitHub Username | IAM | Routes | Trips | Profiles | Vehicles | Billing | Alerting |
+|---|---|---|---|---|---|---|---|---|
+| Barrientos Quispe, Marcelo | MarceloBarrientosQ | — | — | C | — | L | — | — |
+| Díaz Ramírez, Alejandro | aleedr | C | C | C | L | — | — | — |
+| Geronimo Puma, Kevin Joel | qebim18 | — | — | — | — | — | L | — |
+| Lino Quispe, Leonardo Miguel | linolw | L | L | L | C | C | — | C |
+| Meza Soza, Alexandra Yamile | AlexandraYMS | — | — | C | — | — | — | L |
+
+L: Aspect Leader; C: Collaborator propuesto para las dependencias de integración. La matriz no implica que las tareas se hayan ejecutado.
+
+#### 5.2.4.3. Sprint Backlog 4
+
+El backlog de cierre toma las historias y tareas del Product Backlog y añade criterios de verificación para las observaciones del docente. Los identificadores H corresponden a hallazgos de la sección 5.3.3 y no son nuevas historias de usuario.
+
+| Alcance | Actividad de cierre | Criterio de aceptación | Estado de verificación |
+|---|---|---|---|
+| IAM | Registro, autenticación e identidad de conductor y tutor | JWT válido, perfil vinculado, acceso no autorizado rechazado | Pendiente |
+| US10–US13 | Configuración y publicación de rutas | Persistencia de paradas, estudiantes y horarios; publicación de una ruta válida | Pendiente |
+| US14 / T54 | Revisión de rutas publicadas | Las modificaciones no alteran los viajes previamente generados que deben conservar su configuración | Pendiente |
+| TS04 | Validación de direcciones | Dirección comprobada o estado de validación explícito cuando el servicio no esté disponible | Pendiente |
+| Trip Execution | Generación, inicio, paradas y cierre | Transiciones válidas, ausencia registrada y seguimiento del tutor autorizado | Pendiente |
+| Profiles / Vehicles | Integración de referencias | Los perfiles, estudiantes y vehículos se obtienen del servicio propio y respetan reglas de negocio | Pendiente |
+| Billing | Integración de servicios de suscripciones | Operaciones desde la Web App utilizando el backend C# | PR de integración disponible; prueba final pendiente |
+| Alerting | Integración de avisos e incidencias | Los eventos llegan al usuario autorizado sin duplicidad | Pendiente |
+| H01–H15 | Mejora de usabilidad | Criterios de aceptación y reevaluación de la sección 5.3.3 | Matriz documentada; ejecución pendiente |
+| Landing / Deployment | Navegación y publicación | URL pública accesible y flujo Landing → Web App → API | Pendiente |
+| Report / Validation | Informe y evaluación del producto | Evidencias reales, entrevistas exigidas, keynote y video con presentación | En actualización |
+
+No se asignan horas, story points ni estados Done sin comprobar el registro de trabajo del equipo.
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+La base de código identificada para el cierre es la siguiente:
+
+| Componente | Evidencia de código | Alcance del cambio |
+|---|---|---|
+| Project Report | [013ee45](https://github.com/AIpaca-UPC/web-applications-project-report/commit/013ee45443c1c3182d86fab559f26a8ee02f3321) | Traslado de imágenes y actualización de sus referencias conservando los archivos originales. |
+| Frontend | [8dcba3b](https://github.com/AIpaca-UPC/web-applications-web-app/commit/8dcba3b3dcdb477445e8a09c0a4636059299bb0e) | Integración del frontend de Billing con el backend C# mediante PR #28. |
+| Web Services | [758b11e](https://github.com/AIpaca-UPC/web-applications-web-service/commit/758b11e5b346f007d97c3341107acc91f57ef253) | Integración previa de conversiones de fechas para persistencia MySQL. |
+| Landing Page | [5b0d8b6](https://github.com/AIpaca-UPC/landing-page/commit/5b0d8b669f59024801e4414ae5eec12391516bcc) | Incorporación previa del video About-the-Team. |
+
+Se distingue la evidencia de cambios integrados de la evidencia de funcionalidad: un commit por sí solo no demuestra que el escenario de usuario haya superado sus pruebas.
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+| Escenario | Resultado esperado | Resultado observado / evidencia |
+|---|---|---|
+| E01. Acceder desde la Landing Page | La Web App abre la pantalla de acceso | No verificado |
+| E02. Registro y login | Cuenta válida, JWT y perfil asociado | No verificado |
+| E03. Crear y publicar ruta | Ruta persistida y recuperable con paradas, horario y estudiantes | No verificado |
+| E04. Generar viaje y atender paradas | Estados y eventos persistidos | No verificado |
+| E05. Seguimiento del tutor | Solo información del estudiante autorizado | No verificado |
+| E06. Modificar ruta publicada | Los viajes existentes conservan la configuración requerida | No verificado |
+| E07. Avisos e incidencias | Entrega al destinatario correspondiente | No verificado |
+| E08. Suscripción | Operaciones de Billing contra servicios propios | No verificado |
+| E09. Acceso indebido | El servidor rechaza la consulta o modificación ajena | No verificado |
+
+Las capturas y videos de ejecución se deben asociar con el escenario, fecha, versión probada y resultado. No se sustituyen con diseños del prototipo.
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+La API REST de Rumbo utiliza ASP.NET Core, EF Core y MySQL; la documentación interactiva de OpenAPI se presenta mediante Scalar [16].
+
+- URL registrada: https://rumbo-api-b6hq.onrender.com/scalar/v1
+- Repositorio: https://github.com/AIpaca-UPC/web-applications-web-service
+
+Para el cierre se debe contrastar cada endpoint de IAM, Routes y Trips con el contrato OpenAPI de la versión desplegada, documentando verbo HTTP, URL, parámetros, cuerpo, respuesta, código de estado y restricciones de autorización. Se conserva la documentación de servicios del Sprint 3 como evidencia histórica, no como certificación de la versión final.
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+| Componente | Plataforma | URL registrada | Verificación de cierre |
+|---|---|---|---|
+| Landing Page | GitHub Pages | https://aipaca-upc.github.io/landing-page/ | Pendiente |
+| Frontend Web Application | Vercel | https://web-applications-web-app.vercel.app/access | Pendiente |
+| Web Services / Scalar | Render | https://rumbo-api-b6hq.onrender.com/scalar/v1 | Pendiente |
+| Persistencia | MySQL en AWS, según configuración previa | No se publica la cadena de conexión | Pendiente de prueba de persistencia |
+
+En la revisión del código de la Landing Page se identificaron enlaces de demostración hacia la Web App y un enlace de inicio de sesión con destino `#`. El criterio de cierre requiere corregir ese acceso y verificar la navegación en el sitio publicado. Esta observación no implica que la integración ya esté corregida.
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+El corte de colaboración descrito en Project Report Collaboration Insights utiliza las ramas integradas y los identificadores de commit disponibles. Las evidencias deben complementarse con Pulse, Contributors y Network del intervalo oficial del Sprint 4, los pull requests efectivamente integrados y las contribuciones individuales.
+
+**Acciones de mejora continua.** Relacionar cada observación de AV2 con una tarea del backlog, el responsable, el commit de corrección y el resultado de reevaluación. Conservar capturas auténticas del producto y de GitHub, sin confundir actividades previstas con trabajo concluido.
 
 ## 5.3. Validation Interviews
 
