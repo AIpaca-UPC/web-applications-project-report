@@ -4215,11 +4215,11 @@ Para el Sprint 4 se plantea como objetivo completar la implementación de Rumbo,
     <tr><th>Sprint #</th><td>Sprint 4</td></tr>
     <tr><th colspan="2">Sprint Planning Background</th></tr>
     <tr><td colspan="2">Finalización de Rumbo, integración de los Bounded Contexts, corrección de los hallazgos del AV2 y consolidación de la Landing Page, Frontend Web Application y Web Services.</td></tr>
-    <tr><th>Date</th><td>Por confirmar</td></tr>
-    <tr><th>Time</th><td>Por confirmar</td></tr>
-    <tr><th>Location</th><td>Por confirmar</td></tr>
-    <tr><th>Prepared By</th><td>Por confirmar</td></tr>
-    <tr><th>Attendees (to planning meeting)</th><td>Por confirmar</td></tr>
+    <tr><th>Date</th><td>25/11/2026</td></tr>
+    <tr><th>Time</th><td>17:00 - 19:00</td></tr>
+    <tr><th>Location</th><td>Virtual, Google Meet</td></tr>
+    <tr><th>Prepared By</th><td>Barrientos Quispe, Marcelo</td></tr>
+    <tr><th>Attendees (to planning meeting)</th><td>Geronimo Puma, Kevin Joel / Lino Quispe, Leonardo Miguel / Meza Soza, Alexandra Yamile</td></tr>
     <tr><th>Sprint 3 Review Summary</th><td>Durante el Sprint 3 se avanzó en la implementación de los Web Services y en su integración con la aplicación web. Se incorporaron los videos About-the-Product y About-the-Team en la Landing Page. Quedaron pendientes funcionalidades de autenticación, ejecución de viajes e integración de los componentes.</td></tr>
     <tr><th>Sprint 3 Retrospective Summary</th><td>Las observaciones recibidas durante el AV2 señalan la necesidad de completar las evidencias de colaboración, las entrevistas de validación y la evaluación heurística, así como mejorar la integración de la Landing Page con la aplicación web. Para el Sprint 4 se propone priorizar la verificación de los flujos funcionales completos.</td></tr>
     <tr><th colspan="2">Sprint Goal &amp; User Stories</th></tr>
@@ -4326,11 +4326,42 @@ En esta sección se registrarán las contribuciones realizadas durante el Sprint
 
 ## Repositorio Frontend Web Application
 
-<!-- Incorporar tabla de commits siguiendo el formato del Sprint 3. -->
+Siii uwu. Te lo dejo con todos los commits que aparecen en la captura, utilizando el repositorio **AIpaca-UPC/web-applications-web-app**.
+
+| Repository                          | Branch | Commit Id | Commit Message                                                                       | Commit Message Body / alcance                                                                              | Committed on |
+| ----------------------------------- | ------ | --------- | ------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------- | ------------ |
+| AIpaca-UPC/web-applications-web-app | main   | `8ef23b9` | Merge pull request #33 from Alpaca-UPC/develop                                       | Integración de los cambios de la rama develop.                                                             | Dec 4, 2026  |
+| AIpaca-UPC/web-applications-web-app | main   | `02c8410` | fix(iam): import the profiles facade the registration relies on                      | Corrección de la importación de la fachada de perfiles requerida durante el registro de usuarios.          | Dec 4, 2026  |
+| AIpaca-UPC/web-applications-web-app | main   | `5305f15` | Merge pull request #32 from Alpaca-UPC/develop                                       | Integración de los cambios de la rama develop.                                                             | Dec 4, 2026  |
+| AIpaca-UPC/web-applications-web-app | main   | `b0bf491` | feat(iam): register accounts together with their profile                             | Implementación del registro conjunto de cuentas de usuario y sus respectivos perfiles.                     | Dec 4, 2026  |
+| AIpaca-UPC/web-applications-web-app | main   | `d25495d` | Merge pull request #31 from Alpaca-UPC/develop                                       | Integración de los cambios de la rama develop.                                                             | Dec 4, 2026  |
+| AIpaca-UPC/web-applications-web-app | main   | `929f932` | fix(platform): point production at the platform and register the theme once          | Corrección de la configuración de producción para utilizar la plataforma y registrar el tema una sola vez. | Dec 4, 2026  |
+| AIpaca-UPC/web-applications-web-app | main   | `8f2ded8` | Merge pull request #30 from Alpaca-UPC/develop                                       | Integración de los cambios de la rama develop.                                                             | Dec 4, 2026  |
+| AIpaca-UPC/web-applications-web-app | main   | `1f437a1` | feat(platform): consume profiles, relationships and alerting from the platform       | Integración del consumo de perfiles, relaciones y funcionalidades de alertas desde la plataforma.          | Dec 4, 2026  |
+| AIpaca-UPC/web-applications-web-app | main   | `7383835` | Merge pull request #29 from Alpaca-UPC/develop                                       | Integración de los cambios de la rama develop.                                                             | Dec 4, 2026  |
+| AIpaca-UPC/web-applications-web-app | main   | `df476d6` | feat(iam): add sign-in and carry the session into the access profile                 | Implementación del inicio de sesión y transferencia de la sesión al perfil de acceso.                      | Dec 3, 2026  |
+| AIpaca-UPC/web-applications-web-app | main   | `8dcba3b` | Merge pull request #28 from Alpaca-UPC/feature/subscriptions-and-billing             | Integración de las funcionalidades de suscripciones y facturación.                                         | Dec 3, 2026  |
+| AIpaca-UPC/web-applications-web-app | main   | `fcb2e81` | Merge remote-tracking branch 'origin/develop' into feature/subscriptions-and-billing | Sincron
 
 ## Repositorio Web Services
 
-<!-- Incorporar tabla de commits siguiendo el formato del Sprint 3. -->
+| Repository              | Branch | Commit Id | Commit Message                                                                    | Commit Message Body / alcance                                                                                            | Committed on |
+| ----------------------- | ------ | --------- | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ | ------------ |
+| AIpaca-UPC/web-services | master | `d377dc8` | Merge pull request #19 from Alpaca-UPC/develop                                    | Integración de los cambios de la rama develop.                                                                           | 04/12/2026   |
+| AIpaca-UPC/web-services | master | `166c232` | Merge pull request #18 from Alpaca-UPC/feature/trip-execution-and-identity-access | Integración de las funcionalidades de ejecución de viajes y gestión de identidad y acceso.                               | 04/12/2026   |
+| AIpaca-UPC/web-services | master | `7aef78a` | feat(alerting): add incidents and delays with the students they concern           | Implementación de incidentes y retrasos asociados a los estudiantes involucrados.                                        | 04/12/2026   |
+| AIpaca-UPC/web-services | master | `2dcc620` | feat(profiles): list profiles and manage tutor-student authorizations             | Implementación del listado de perfiles y la gestión de autorizaciones entre tutores y estudiantes.                       | 04/12/2026   |
+| AIpaca-UPC/web-services | master | `5daa222` | Merge pull request #17 from Alpaca-UPC/develop                                    | Integración de los cambios de la rama develop.                                                                           | 03/12/2026   |
+| AIpaca-UPC/web-services | master | `f02b745` | Merge pull request #16 from Alpaca-UPC/feature/trip-execution-and-identity-access | Integración de las funcionalidades de ejecución de viajes y gestión de identidad y acceso.                               | 03/12/2026   |
+| AIpaca-UPC/web-services | master | `f94cf35` | feat(vehicles): improved vehicle bounded context                                  | Mejoras en la estructura y funcionalidades del bounded context de vehículos.                                             | 03/12/2026   |
+| AIpaca-UPC/web-services | master | `2d8be22` | chore(db): add migration for trips, stops, passengers and users                   | Incorporación de migraciones de base de datos para viajes, paradas, pasajeros y usuarios.                                | 03/12/2026   |
+| AIpaca-UPC/web-services | master | `faa319c` | feat(platform): register the trip and identity bounded contexts                   | Registro e integración de los bounded contexts de viajes e identidad en la plataforma.                                   | 03/12/2026   |
+| AIpaca-UPC/web-services | master | `79215d9` | feat(iam): add identity and access management bounded context                     | Implementación del bounded context de gestión de identidad y acceso (IAM).                                               | 03/12/2026   |
+| AIpaca-UPC/web-services | master | `e386876` | feat(trips): add trip execution and monitoring bounded context                    | Implementación del bounded context para la ejecución y supervisión de viajes.                                            | 03/12/2026   |
+| AIpaca-UPC/web-services | master | `3ab5a0f` | fix(vehicles): move the vehicles facade into its own bounded context              | Reubicación de la fachada de vehículos dentro de su propio bounded context.                                              | 03/12/2026   |
+| AIpaca-UPC/web-services | master | `fd42341` | feat(vehicles): expose vehicles through an anti-corruption layer                  | Exposición de las funcionalidades de vehículos mediante una capa anticorrupción.                                         | 03/12/2026   |
+| AIpaca-UPC/web-services | master | `5d2bea2` | feat(routes): expose published routes through an anti-corruption layer            | Exposición de las rutas publicadas mediante una capa anticorrupción.                                                     | 03/12/2026   |
+| AIpaca-UPC/web-services | master | `87ba517` | feat(shared): map provider date types through value conversions                   | Implementación de conversiones de tipos de fecha proporcionados por servicios externos mediante conversiones de valores. | 03/12/2026   |
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
@@ -4348,31 +4379,50 @@ En esta sección se presentarán las evidencias de ejecución correspondientes a
 
 ### Identity & Access Management
 
-<!-- Incorporar capturas de registro e inicio de sesión una vez implementados. -->
+![alt text](image.png)
+
+![alt text](image-1.png)
 
 ### Rumbo: Conductores
 
 #### Dashboard
 
+![alt text](image-2.png)
+
 #### Estudiantes
 
+![alt text](image-3.png)
+
 #### Vehículos
+![alt text](image-4.png)
+
 
 #### Rutas
+![alt text](image-5.png)
 
 #### Viajes
+
+![alt text](image-6.png)
 
 #### Notificaciones
 
 #### Plan y facturación
 
+![alt text](image-7.png)
+
 ### Rumbo: Tutores
 
 #### Dashboard
 
+
+
 #### Perfiles de Estudiante
 
+![alt text](image-8.png)
+
 #### Información del Vehículo de movilidad
+
+![alt text](image-9.png)
 
 #### Viaje Actual
 
@@ -4381,8 +4431,11 @@ En esta sección se presentarán las evidencias de ejecución correspondientes a
 **URL pública de los Web Services:** https://rumbo-api-b6hq.onrender.com/scalar/v1
 
 **URL pública del Repositorio de los Web Services:** https://github.com/AIpaca-UPC/web-applications-web-service
+![alt text](image-12.png)
 
-<!-- Incorporar capturas de Scalar y pruebas de la versión final. -->
+![alt text](image-10.png)
+![alt text](image-11.png)
+
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
